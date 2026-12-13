@@ -39,7 +39,12 @@
       "inLanguage": "en",
       "dateModified": "2026-12-13",
       "publisher": { "@id": "https://ps5watcher.com/#studio" },
-      "author": { "@id": "https://ps5watcher.com/#creator" }
+      "author": { "@id": "https://ps5watcher.com/#creator" },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": { "@type": "EntryPoint", "urlTemplate": "https://ps5watcher.com/#game={search_term_string}" },
+        "query-input": "required name=search_term_string"
+      }
     },
     {
       "@type": "WebPage",
@@ -200,9 +205,33 @@
 
     <div class="wrap shell-in">
       <div id="hero-body" class="hero-grid">
-        <div class="hero-text">
+        <div class="hero-head">
           <h1 id="hero-h"><span id="hero-q">Can you play PS5 games on a PC yet?</span> <span class="hero-a" id="hero-a">Loading…</span></h1>
           <p class="hero-detail" id="hero-detail">Loading the latest answer…</p>
+        </div>
+
+        <div class="ask" id="ask">
+          <label class="ask-label" for="ask-q">Can I play it on PC?</label>
+          <div class="ask-box">
+            <input id="ask-q" class="ask-input" type="text" role="combobox" aria-expanded="false" aria-controls="ask-list" aria-autocomplete="list" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Search a PS5 game, e.g. Demon's Souls" disabled>
+            <ul id="ask-list" class="ask-list" role="listbox" aria-label="Matching games" hidden></ul>
+          </div>
+          <p class="ask-hint">Or <a href="#games">browse every game on the list</a>. Answers use only each project's own public lists.</p>
+          <p class="sr" id="ask-status" aria-live="polite"></p>
+        </div>
+
+        <section class="ask-card" id="ask-card" aria-labelledby="ask-title" hidden>
+          <div class="ac-head">
+            <div class="ac-cover" id="ask-cover"></div>
+            <div class="ac-ttl"><p class="ac-eyebrow">Can I play it on PC?</p><h2 id="ask-title"></h2></div>
+            <button type="button" class="ac-close" id="ask-close" aria-label="Close the answer"><span class="ac-ct">Close </span><span aria-hidden="true">×</span></button>
+          </div>
+          <div class="verdict" id="ask-verdict" aria-live="polite" aria-atomic="true"></div>
+          <div id="ask-body"></div>
+          <div class="ac-foot"><p id="ask-foot"></p><div class="ac-share"><button type="button" class="ac-copy" id="ask-copy" hidden>Copy link</button><input type="text" class="ac-url" id="ask-url" readonly hidden aria-label="Link to this answer"></div></div>
+        </section>
+
+        <div class="hero-more">
           <noscript><p class="noscript">This page needs JavaScript to show the live numbers, game lists and news. The explanations on it still work.</p></noscript>
         </div>
 

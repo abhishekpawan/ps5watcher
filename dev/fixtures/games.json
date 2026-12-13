@@ -874,6 +874,10 @@
     "Dark Keep": {
       "steam_appid": 1245620,
       "source": "https://example.com/a4"
+    },
+    "Spider Hero Tale": {
+      "steam_appid": 292030,
+      "source": "https://example.com/a5"
     }
   }
 }
