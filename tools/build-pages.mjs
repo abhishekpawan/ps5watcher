@@ -675,6 +675,22 @@ for (const t of gamePages) {
 write('sitemap.xml', sitemap(sitemapEntries));
 write('llms-full.txt', llmsFull());
 
+// ---------- 404 page (Netlify serves /404.html for any unknown path) ----------
+write('404.html', pageHtml({
+  title: 'Page not found | PS5 Watcher',
+  description: 'This page does not exist on PS5 Watcher. Search a game or browse every PS5 game we track.',
+  canonical: url('/'),
+  ldBlocks: [],
+  body: `<h1>That page isn’t here</h1>
+<p class="gp-lead">It may have moved, or the link has a typo.</p>
+<ul class="gp-list">
+<li><a href="/">Go to the home page</a> and use “Can I play it on PC?” to search a game</li>
+<li><a href="/games/">Browse every PS5 game we track, A to Z</a></li>
+<li>Projects: <a href="/projects/sharpemu/">SharpEmu</a>, <a href="/projects/kytyps5/">KytyPS5</a>, <a href="/projects/anyps5/">AnyPS5</a>, <a href="/projects/rpcsx/">RPCSX</a></li>
+</ul>
+<p>Looking for a download? We never link game files, firmware or emulator downloads, only each project’s official pages. <a href="/#safe">How to stay safe</a>.</p>`,
+}).replace(/<meta name="robots" content="[^"]*">/, '<meta name="robots" content="noindex">').replace(/<link rel="canonical"[^>]*>\n?/, ''));
+
 // ---------- cache busting ----------
 // Stamp the stylesheet and script links in every built page with a hash of the file, so a deploy
 // never pairs new HTML with a browser's cached old CSS/JS (asset names are not hashed).

@@ -1,0 +1,36 @@
+{
+  "template": "ladder",
+  "out": "site/assets/img/og.png",
+  "tag": "PS5 on PC tracker",
+  "q": "Can you play PS5 games on a PC yet?",
+  "ans": "Barely.",
+  "sub": "<b>2%</b> of the way · <b>79 games</b> playable on at least one project",
+  "steps": [
+    "Started",
+    "Boots",
+    "Starts games",
+    "In-game",
+    "Playable",
+    "Smooth"
+  ],
+  "chips": [
+    [
+      "RPCSX",
+      1
+    ],
+    [
+      "KytyPS5",
+      3
+    ],
+    [
+      "AnyPS5",
+      4
+    ],
+    [
+      "SharpEmu",
+      4,
+      true
+    ]
+  ],
+  "url": "ps5watcher.com"
+}

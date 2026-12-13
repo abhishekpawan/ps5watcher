@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<!-- PS5 Watcher share card, 1200 x 630: "the interface itself" concept (the site's six-step track rebuilt big).
+     Render from the repo root: node ../MarketingStudio/visuals/render.mjs marketing/thumbs/og.json
+     Spec fields: tag, q (question), ans (answer), sub (one data line), steps [names], chips [[label, stepIndex, lead?]],
+     big (number), bigLabel, url, logo (brand.json). No Sony/PlayStation marks, no console or game art (brand rule). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@600;800&display=swap" rel="stylesheet">
+<style>
+  :root { --ink: #0a0b0e; --core: #111318; --line: #252a35; --vio: #b3a1ff; --vio2: #7d63f0; --muted: #9ba2af; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; background: var(--ink); }
+  body { font-family: Inter, system-ui, sans-serif; color: #fff; }
+  .card { position: relative; width: 1200px; height: 630px; overflow: hidden;
+    background: radial-gradient(70% 90% at 78% 70%, #1b1830 0%, var(--ink) 62%); }
+  .grain { position: absolute; inset: 0; pointer-events: none; opacity: .13; mix-blend-mode: overlay; z-index: 20; }
+  .vignette { position: absolute; inset: 0; z-index: 19; background: radial-gradient(120% 100% at 50% 45%, transparent 55%, rgba(0,0,0,.55) 100%); }
+  /* the white "shell": two soft flowing curves, top right */
+  .shell { position: absolute; z-index: 1; right: -470px; top: -430px; width: 900px; height: 760px; border-radius: 50%;
+    background: radial-gradient(60% 60% at 40% 70%, #ffffff 0%, #e9ecf2 45%, #c9cfd9 100%);
+    box-shadow: 0 30px 90px rgba(179,161,255,.25); transform: rotate(-18deg); }
+  .shell2 { position: absolute; z-index: 2; right: -510px; top: -480px; width: 900px; height: 760px; border-radius: 50%;
+    background: var(--ink); transform: rotate(-18deg) translate(70px, -95px); }
+  .edge { position: absolute; z-index: 3; right: -510px; top: -480px; width: 900px; height: 760px; border-radius: 50%;
+    border: 2px solid rgba(255,255,255,.55); transform: rotate(-18deg) translate(70px, -95px); }
+  .tag { position: absolute; left: 64px; top: 58px; z-index: 5; display: inline-flex; align-items: center; gap: 10px;
+    font: 800 17px/1 Inter, sans-serif; letter-spacing: .18em; text-transform: uppercase; }
+  .tag i { width: 26px; height: 3px; background: var(--vio); }
+  .q { position: absolute; left: 64px; top: 100px; z-index: 5; font: 800 42px/1.08 Inter, sans-serif; letter-spacing: -.02em; white-space: nowrap; }
+  .a { position: absolute; left: 58px; top: 168px; z-index: 5; font-family: Anton, Impact, sans-serif; text-transform: uppercase;
+    font-size: 200px; line-height: .9; letter-spacing: .005em;
+    background: linear-gradient(95deg, #ffffff 0%, var(--vio) 55%, var(--vio2) 100%); -webkit-background-clip: text; background-clip: text; color: transparent;
+    filter: drop-shadow(0 8px 26px rgba(125,99,240,.35)); }
+  .sub { position: absolute; left: 64px; top: 362px; z-index: 5; font: 600 21px/1.3 Inter, sans-serif; color: var(--muted); }
+  .sub b { color: #fff; font-weight: 800; }
+  .big { position: absolute; right: 64px; top: 252px; z-index: 5; text-align: right; }
+  .big .n { font-family: Anton, Impact, sans-serif; font-size: 120px; line-height: .9; }
+  .big .l { margin-top: 8px; font: 800 14px/1.2 Inter, sans-serif; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+  /* the track */
+  .track { position: absolute; left: 64px; right: 64px; bottom: 58px; z-index: 6; }
+  .glow { position: absolute; left: 50%; bottom: -60px; width: 620px; height: 220px; transform: translateX(-10%); z-index: 4;
+    background: radial-gradient(50% 50% at 50% 50%, rgba(125,99,240,.45), transparent 70%); filter: blur(10px); }
+  .segs { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+  .seg { height: 14px; border-radius: 99px; background: #262a35; }
+  .seg.on { background: #5d6274; } .seg.on.l3 { background: #8b85cc; } .seg.on.l4 { background: var(--vio); box-shadow: 0 0 22px rgba(179,161,255,.7); }
+  .names { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin-top: 12px; }
+  .names span { text-align: center; font: 800 15px/1 Inter, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .names span.hi { color: #fff; }
+  .chips { position: absolute; left: 0; right: 0; bottom: 44px; height: 120px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+  .col { display: flex; flex-direction: column-reverse; align-items: center; gap: 8px; }
+  .chip { font: 800 17px/1 Inter, sans-serif; padding: 9px 15px; border-radius: 99px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.22); }
+  .chip.lead { background: var(--vio); color: #15102e; border-color: transparent; box-shadow: 0 8px 26px rgba(125,99,240,.55); }
+  .brand { position: absolute; right: 64px; top: 52px; z-index: 21; display: flex; align-items: center; gap: 10px; font: 800 18px/1 Inter, sans-serif; color: #fff; text-shadow: 0 2px 10px rgba(0,0,0,.6); }
+  .brand img { height: 30px; }
+  .url { position: absolute; left: 64px; bottom: 22px; z-index: 21; font: 600 12px/1 Inter, sans-serif; letter-spacing: .06em; color: rgba(255,255,255,.5); }
+</style>
+</head>
+<body>
+<div class="card" id="card"></div>
+<svg width="0" height="0" style="position:absolute"><filter id="noise"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter></svg>
+<script>
+  const s = JSON.parse(decodeURIComponent(location.hash.slice(1) || "%7B%7D"));
+  const esc = (t) => String(t ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const steps = s.steps || [];
+  const chips = s.chips || [];
+  const best = Math.max(...chips.map((c) => c[1]), 0);
+  const cols = steps.map((_, i) => `<div class="col">${chips.filter((c) => c[1] === i).map((c) => `<span class="chip${c[2] ? " lead" : ""}">${esc(c[0])}</span>`).join("")}</div>`).join("");
+  const segs = steps.map((_, i) => `<div class="seg${i <= best ? " on l" + Math.min(i, 4) : ""}"></div>`).join("");
+  const names = steps.map((n, i) => `<span class="${i === best ? "hi" : ""}">${esc(n)}</span>`).join("");
+  document.getElementById("card").innerHTML = `
+    <div class="shell"></div><div class="shell2"></div><div class="edge"></div>
+    <div class="tag"><i></i>${esc(s.tag)}</div>
+    <div class="q">${esc(s.q)}</div>
+    <div class="a">${esc(s.ans)}</div>
+    <div class="sub">${s.sub || ""}</div>
+    ${s.big ? `<div class="big"><div class="n">${esc(s.big)}</div><div class="l">${esc(s.bigLabel)}</div></div>` : ""}
+    <div class="glow"></div>
+    <div class="track"><div class="chips">${cols}</div><div class="segs">${segs}</div><div class="names">${names}</div></div>
+    ${s.logo ? `<div class="brand"><img src="${s.logo}" alt=""><span>PS5 Watcher</span></div>` : ""}
+    <div class="url">${esc(s.url)}</div>
+    <svg class="grain" width="1200" height="630"><rect width="1200" height="630" filter="url(#noise)"/></svg><div class="vignette"></div>`;
+</script>
+</body>
+</html>
