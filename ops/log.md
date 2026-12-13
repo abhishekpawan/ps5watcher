@@ -2,13 +2,14 @@
 
 ## Open items
 
-1. Hero search is live; next feature work starts from Open items below (v1.1 pre-rendered pages first, incl. one page per game with the same answer).
-2. **v1.1 pre-rendered pages** (`tools/build-pages.mjs`): home numbers in the HTML, one page per project and per notable game, sitemap, `llms-full.txt`; Netlify build command; daily rebuild hook. See PLAN.md "Being found".
-3. **At publish:** Search Console + Bing Webmaster Tools + Cloudflare Web Analytics (CSP host), 1200×630 share image `site/assets/img/og.png` (marketing studio `thumbnail` skill), keyboard tab-through and `prefers-reduced-motion` pass, a Core Web Vitals run on the live URL.
-4. Confirm auto-renew is on for ps5watcher.com in Cloudflare (not visible from RDAP).
-5. FAQ edits must change both the visible FAQ and its FAQPage JSON-LD in `site/index.html` (same strings).
-6. Weekly content pass: news, firmware, the dated "In short" sentence in `index.html`, game lists (refreshed by hand for now; automating the three official list imports is a later option).
-7. Launch round through the marketing studio (`marketing-onboard` first).
+1. **Share image** `site/assets/img/og.png` (rendered from `marketing/thumbs/og.json` + `ladder.html` with the studio engine): waiting for Abhishek's yes, then commit (uncommitted until then).
+2. **Bing Webmaster Tools:** Chrome is signed out of Bing; Abhishek signs in, then add ps5watcher.com (DNS or import) and submit the sitemap.
+3. **Quality passes on the live site:** Core Web Vitals (PageSpeed), `prefers-reduced-motion`, keyboard walk-through, a custom 404 page.
+4. **Daily rebuild:** Netlify build hook + scheduled GitHub Action (secret in the repo) so pre-rendered pages pick up data changes that only come through the live data (needs Abhishek's yes for the hook/secret). Editorial data pushes already rebuild.
+5. Confirm auto-renew is on for ps5watcher.com in Cloudflare.
+6. FAQ edits: change both the visible FAQ and its FAQPage JSON-LD in `site/index.html`.
+7. Weekly content pass: news, firmware, the dated "In short" sentence (About), game lists (by hand; automating the three official list imports is a later option).
+8. Launch round through the marketing studio (`marketing-onboard` first).
 
 ## 2026-12-13
 
@@ -29,4 +30,7 @@
 - **Hero trimmed** (Abhishek: three paragraphs too much): hero = question, answer, one ~30-word detail (`projects.json` headline.detail); "In short" and intro moved to the top of About (still static HTML for search/AI).
 - **"Can I play it on PC?" search live** (Abhishek's idea and yes): hero combobox over all 1,020 rows; answer card with a plain verdict by best step, "Where it runs" per project (source + official GitHub), "Before you try anything" (own copy from a PS5 on 13.60 or older, official GitHub only, malware warning), Steam link when a PC version exists, shareable `#game=<slug>` links + Copy link; SearchAction JSON-LD. Review fix: text from a shared link is capped at 60 chars and never echoed if it looks like a web address (scam-text links). Checked: keyboard (type, arrows, Enter, Tab focus ring), 375 px and desktop, no overflow, no console errors, live at https://ps5watcher.com/#game=demons-souls. CSS+JS now 103 KB.
 - **Cache bug found and fixed on the live site:** `/assets/*` was cached 1 h with unhashed names, so a returning browser got new HTML with old JS (search box dead). Now `max-age=0, must-revalidate` (304s via ETag). Rule for later: keep that, or add hashed/versioned asset names if caching is ever raised.
+- **Measurement live:** Cloudflare Web Analytics (no cookies; snippet in `index.html`, CSP allows static.cloudflareinsights.com / cloudflareinsights.com; About says so). Google Search Console domain property verified by a manual DNS TXT (declined Google's Cloudflare auto-connect, so Google has no DNS access), sitemap submitted (status Success). Bing pending sign-in.
+- **v1.1 live** (Sonnet agent, reviewed): `tools/build-pages.mjs` (no deps, Netlify build command, publish `build/`): 674 game pages `/games/<slug>/` ("Can you play X on PC?" with the same verdict as the hero card, sourced table, safety steps, FAQPage JSON-LD), 4 project pages, `/games/` A–Z, home page pre-filled (crawlers see "Barely." and the numbers), sitemap 680 URLs, `llms-full.txt`; runs `check-data.mjs` first and fails the deploy on bad data; deterministic output; < 1 s. Review fixes: titles without Latin letters (3) get no page (no percent-encoded folders); SharpEmu status text aligned with its stats (74 of 145). Live checks: game/project/index pages 200, unknown 404.
+- **Share image made** with the studio's thumbnail skill: concept "the interface itself" (the site's six-step track rebuilt big, "BARELY.", 2% · 79 games), product template `marketing/thumbs/ladder.html` (no Sony marks, no game art). Not committed yet (needs Abhishek's yes).
 
