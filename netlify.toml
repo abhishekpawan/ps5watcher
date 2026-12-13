@@ -1,6 +1,8 @@
-# Netlify: static site served from site/ (no build step yet; v1.1 adds tools/build-pages.mjs).
+# Netlify: tools/build-pages.mjs copies site/ into build/ and adds the pre-rendered pages
+# (one per game and project, /games/, sitemap, llms-full.txt). No dependencies to install.
 [build]
-  publish = "site"
+  command = "node tools/build-pages.mjs"
+  publish = "build"
   # Skip a deploy when a push changes nothing but the scout's github.json
   # (the page loads that file live from GitHub). Exit 0 = skip. The first
   # deploy has CACHED_COMMIT_REF == COMMIT_REF, so it always builds.

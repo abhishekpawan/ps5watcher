@@ -35,3 +35,23 @@ On a deployed site the page first tries the data files on GitHub (`data_live_bas
 
 - `serve.mjs`: the dev server.
 - `fixtures/`: sample data in the shape `DATA-CONTRACT.md` describes.
+
+## Build the pre-rendered pages
+
+Search engines and AI crawlers mostly do not run JavaScript, so a build step writes real HTML pages from the data files. It needs only Node 20 or newer and installs nothing.
+
+```
+node tools/build-pages.mjs            # writes to build/ (deleted and rebuilt each run)
+node tools/build-pages.mjs --out dist # another folder
+```
+
+What it does:
+
+- Runs `tools/check-data.mjs` first. If the data has errors it stops and writes nothing, so a bad data push cannot deploy a broken site.
+- Copies `site/` into `build/`, then adds `/games/<slug>/` (one page per notable game: best step 2 or higher), `/games/` (every game, A to Z), `/projects/<id>/`, `sitemap.xml` and `llms-full.txt`, and fills the numbers and lists in `build/index.html` (the page script still redraws them).
+- Reuses the `<head>`, header and footer of `site/index.html`, so a change there (for example the security policy or an analytics script) reaches every generated page at the next build. If those parts change shape, the build fails with a message instead of writing half a site.
+- Pages are plain HTML with no script. The same data always gives the same files. GitHub numbers (stars, commits) are never baked in, because they go stale; the pages link to the live home page for them.
+
+`site/` stays the hand-edited source and still works unbuilt: `node dev/serve.mjs` serves it as before. `dev/serve.mjs` does not serve `build/`; to look at the built site use any static file server on the `build/` folder (it needs folder URLs such as `/games/hades/` to open that folder's `index.html`).
+
+Netlify settings: build command `node tools/build-pages.mjs`, publish directory `build`. `build/` is git-ignored.

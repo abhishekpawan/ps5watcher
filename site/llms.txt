@@ -2,6 +2,12 @@
 
 > PS5 Watcher is a free, fan-made, open-source tracker that answers "Can you play PS5 games on a PC yet?" in plain English. It follows every project that runs PS5 games on a PC (the emulators SharpEmu, KytyPS5 and RPCSX, and the AnyPS5 port tool), shows how far each one has got on a six-step scale (Started, Boots, Starts games, In-game, Playable, Smooth), lists which games work on each project, and tracks the PS5 jailbreak scene by firmware version. Every fact carries a source link, claims from a single outlet are marked unconfirmed, and the site never hosts or links game files, firmware, keys or emulator download sites. It is not affiliated with Sony Interactive Entertainment or any project listed.
 
+## Start here
+
+- [Full current state, one file](https://ps5watcher.com/llms-full.txt): today's numbers, every project, the jailbreak status and recent news, dated
+- [Every game, A to Z](https://ps5watcher.com/games/): one page per game answering "Can you play <game> on PC?", e.g. [Demon's Souls](https://ps5watcher.com/games/demons-souls/)
+- Project pages: [SharpEmu](https://ps5watcher.com/projects/sharpemu/), [KytyPS5](https://ps5watcher.com/projects/kytyps5/), [AnyPS5](https://ps5watcher.com/projects/anyps5/), [RPCSX](https://ps5watcher.com/projects/rpcsx/)
+
 ## The page
 
 - [PS5 Watcher home page](https://ps5watcher.com/): the question, the answer, overall progress and where every project stands
