@@ -1,0 +1,149 @@
+{
+  "updated": "2026-12-13",
+  "items": [
+    {
+      "date": "2026-12-12",
+      "title": "AnyPS5 releases version 0.1.6",
+      "summary": "A new version of the AnyPS5 port tool is out. It is the seventh public release since the first one on 28 September.",
+      "project": "anyps5",
+      "tag": "release",
+      "source_name": "AnyPS5 on GitHub",
+      "source_url": "https://github.com/boykopovar/AnyPS5/releases/tag/v0.1.6"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "A developer claims the newest PS5 update is already jailbroken",
+      "summary": "A developer called Mansour says system software 14.40 is cracked and posted a short video of games starting. Nothing has been released and nobody has verified it, so treat it as a claim.",
+      "project": null,
+      "tag": "jailbreak",
+      "source_name": "GamesRadar+ (via Yahoo Tech)",
+      "source_url": "https://tech.yahoo.com/gaming/articles/ps5s-latest-firmware-jailbroken-claimed-152235025.html"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Sony ships PS5 update 14.40, its fourth in six weeks",
+      "summary": "Sony says only that it made security fixes and improved stability. The quick run of updates is widely read as a race against the jailbreak scene, but Sony has not said so.",
+      "project": null,
+      "tag": "industry",
+      "source_name": "SavePoint",
+      "source_url": "https://savepointmag.com/2026/12/04/ps5-firmware-14-40-security/"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "SharpEmu 0.0.9 released",
+      "summary": "The newest SharpEmu version came out. Its public list now has 142 games tested on Windows.",
+      "project": "sharpemu",
+      "tag": "release",
+      "source_name": "SharpEmu on GitHub",
+      "source_url": "https://github.com/sharpemu/sharpemu/releases/tag/v0.0.9-violet"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "New KytyPS5 build",
+      "summary": "KytyPS5 keeps putting out dated builds, and the 4 December one is the newest. Its list now covers 543 tested games.",
+      "project": "kytyps5",
+      "tag": "release",
+      "source_name": "KytyPS5 on GitHub",
+      "source_url": "https://github.com/KytyPS5/KytyPS5/releases/tag/KytyPS5-2026-12-04-d3e3251"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "Well-known hacker says he copied a game on PS5 update 14.22",
+      "summary": "Gezine says he dumped a game's program file on 14.22. That is not a full jailbreak, and he has not shared it. Only one outlet reported it.",
+      "project": null,
+      "tag": "jailbreak",
+      "source_name": "Notebookcheck",
+      "source_url": "https://www.notebookcheck.net/PS5-jailbreak-progress-made-on-latest-firmware-14-22-days-before-GTA-6-release-date.1451238.0.html"
+    },
+    {
+      "date": "2026-11-04",
+      "title": "A hoped-for jailbreak for PS5 updates 14.00 and 14.10 does not work",
+      "summary": "An exploit called Prolapse looked promising, but its author found it does not work on the PS5. Newer updates keep closing the older public hole.",
+      "project": null,
+      "tag": "jailbreak",
+      "source_name": "Notebookcheck",
+      "source_url": "https://www.notebookcheck.net/Promising-PS5-console-jailbreak-won-t-work-on-recent-firmware-as-Sony-combats-exploits.1442248.0.html"
+    },
+    {
+      "date": "2026-10-29",
+      "title": "Fake AnyPS5 and KytyPS5 pages on GitHub spread password-stealing malware",
+      "summary": "Security researchers at NordVPN found fake copies of both projects on GitHub. Their download installs a hidden program that steals saved passwords, then erases its own tracks. Only use the links on this site.",
+      "project": null,
+      "tag": "warning",
+      "source_name": "Tom's Hardware",
+      "source_url": "https://www.tomshardware.com/tech-industry/cyber-security/fake-ps5-emulators-are-being-used-to-infect-gamers-computers-with-password-scraping-malware-two-well-known-github-repos-including-anyps5-hit"
+    },
+    {
+      "date": "2026-10-20",
+      "title": "Hacker reaches PS5 debug menu on update 14.10",
+      "summary": "Gezine showed a video of the hidden debug settings on 14.10. Copying games was still blocked, and he has not shared his method.",
+      "project": null,
+      "tag": "jailbreak",
+      "source_name": "Notebookcheck",
+      "source_url": "https://www.notebookcheck.net/PS5-console-jailbreak-on-latest-14-10-firmware-shared-before-GTA-6-release-date.1428405.0.html"
+    },
+    {
+      "date": "2026-10-10",
+      "title": "AnyPS5 reaches 100% of its GPU instruction list, but games are far off",
+      "summary": "The project now recognises every graphics instruction on its list. Tom's Hardware stressed that this does not mean games run: the only verified playable game then was the simple 2D game Dreaming Sarah.",
+      "project": "anyps5",
+      "tag": "milestone",
+      "source_name": "Tom's Hardware",
+      "source_url": "https://www.tomshardware.com/video-games/playstation/anyps5-reaches-critical-gpu-milestone-with-100-percent-shader-instruction-coverage-ps5-games-running-natively-on-pc-still-far-off"
+    },
+    {
+      "date": "2026-09-29",
+      "title": "New public PS5 jailbreak, Relapse, works on nearly every update",
+      "summary": "Kotaku reported that Relapse works on every PS5 update except 14.00, which was under two weeks old. Later outlets said it works up to 13.60, and later updates blocked it.",
+      "project": null,
+      "tag": "jailbreak",
+      "source_name": "Kotaku",
+      "source_url": "https://kotaku.com/new-ps5-jailbreak-exploit-works-on-systems-running-july-2026-firmware-2000738283"
+    },
+    {
+      "date": "2026-09-28",
+      "title": "Big games start to show up on the two leading emulators",
+      "summary": "GamesRadar says neither emulator is yet a viable way to play, but SharpEmu has 6 small games at 60 fps and KytyPS5 has Demon's Souls at 40 to 50 fps on a top-end PC.",
+      "project": null,
+      "tag": "milestone",
+      "source_name": "GamesRadar+",
+      "source_url": "https://www.gamesradar.com/games/ps5-emulator-updates-have-6-games-fully-playable-at-60-fps-and-demons-souls-isnt-far-behind/"
+    },
+    {
+      "date": "2026-09-26",
+      "title": "SharpEmu says six games now run at 60 fps",
+      "summary": "Of 55 games tested, 12 reach gameplay and six run at 60 fps. They are small indie and retro games, and none has been finished start to end.",
+      "project": "sharpemu",
+      "tag": "milestone",
+      "source_name": "Notebookcheck",
+      "source_url": "https://www.notebookcheck.net/PS5-emulation-hits-new-milestone-SharpEmu-now-runs-six-games-at-60-FPS.1409228.0.html"
+    },
+    {
+      "date": "2026-09-26",
+      "title": "AnyPS5 appears: PS5 games as native PC programs, with no emulation",
+      "summary": "A new open-source project converts a PS5 game's program file so Windows or Linux can run it directly, like Proton does for Windows games on Linux. It was very early at launch.",
+      "project": "anyps5",
+      "tag": "release",
+      "source_name": "Tom's Hardware",
+      "source_url": "https://www.tomshardware.com/video-games/playstation/open-source-anyps5-dumps-emulation-to-run-playstation-5-console-games-natively-on-pc-amd-zen-2-architecture-enables-proton-like-binary-translation-for-windows-and-linux"
+    },
+    {
+      "date": "2026-07-31",
+      "title": "KytyPS5 runs 3D games at around 30 fps",
+      "summary": "Testers reported XIII at about 30 fps and another 3D game at about 24 fps. Both have visible glitches, but they take player input and run in real time.",
+      "project": "kytyps5",
+      "tag": "milestone",
+      "source_name": "Tom's Hardware",
+      "source_url": "https://www.tomshardware.com/video-games/playstation/ps5-emulation-hits-new-milestone-in-record-time-multiple-3d-games-now-playable-in-kyty-performance-and-support-steadily-improving-with-30-fps-gameplay-possible-today"
+    },
+    {
+      "date": "2026-07-15",
+      "title": "Sony ends disc production and PS5 emulators suddenly take off",
+      "summary": "Tom's Hardware ties a wave of new PS5 emulator projects to Sony's decision to stop physical discs and to GTA VI's coming launch. SharpEmu and KytyPS5 both started booting commercial games.",
+      "project": null,
+      "tag": "industry",
+      "source_name": "Tom's Hardware",
+      "source_url": "https://www.tomshardware.com/video-games/playstation/ps5-emulation-ramps-up-in-wake-of-sonys-end-to-physical-media-ps5-titles-now-booting-across-different-emulators-with-rapid-community-development-for-both-2d-and-3d-games"
+    }
+  ]
+}

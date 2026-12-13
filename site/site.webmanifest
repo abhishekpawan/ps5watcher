@@ -1,0 +1,13 @@
+{
+  "name": "PS5 Watcher",
+  "short_name": "PS5 Watcher",
+  "description": "A free tracker for every way of playing PS5 games on a PC.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#0a0b0e",
+  "theme_color": "#eef1f5",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

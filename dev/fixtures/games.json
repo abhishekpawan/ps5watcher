@@ -1,0 +1,879 @@
+{
+  "updated": "2026-12-12",
+  "source_note": "SAMPLE data. Real rows come from each project's own public list.",
+  "games": [
+    {
+      "title": "Sample Quest",
+      "project": "sampleemu",
+      "level": 5,
+      "fps": "60",
+      "notes": "SAMPLE note.",
+      "date": "2026-10-01",
+      "source": "https://example.com/g/0"
+    },
+    {
+      "title": "Sample Quest",
+      "project": "demoemu",
+      "level": 3,
+      "fps": "~12",
+      "notes": "SAMPLE note.",
+      "date": "2026-11-02",
+      "source": "https://example.com/g/1"
+    },
+    {
+      "title": "Sample Quest",
+      "project": "testemu",
+      "level": 2,
+      "fps": null,
+      "notes": "SAMPLE note.",
+      "date": "2026-12-03",
+      "source": "https://example.com/g/2"
+    },
+    {
+      "title": "Neon Racer",
+      "project": "sampleemu",
+      "level": 4,
+      "fps": "~45",
+      "notes": "SAMPLE note.",
+      "date": "2026-10-04",
+      "source": "https://example.com/g/3"
+    },
+    {
+      "title": "Neon Racer",
+      "project": "portkit",
+      "level": 1,
+      "fps": null,
+      "notes": "SAMPLE note.",
+      "date": "2026-11-05",
+      "source": "https://example.com/g/4"
+    },
+    {
+      "title": "Dark Keep",
+      "project": "sampleemu",
+      "level": 3,
+      "fps": "~20",
+      "notes": "SAMPLE note.",
+      "date": "2026-12-06",
+      "source": "https://example.com/g/5"
+    },
+    {
+      "title": "Dark Keep",
+      "project": "demoemu",
+      "level": 2,
+      "fps": null,
+      "notes": "SAMPLE note.",
+      "date": "2026-10-07",
+      "source": "https://example.com/g/6"
+    },
+    {
+      "title": "Spider Hero Tale",
+      "project": "sampleemu",
+      "level": 2,
+      "fps": null,
+      "notes": "SAMPLE note.",
+      "date": "2026-11-08",
+      "source": "https://example.com/g/7"
+    },
+    {
+      "title": "Space Marines",
+      "project": "sampleemu",
+      "level": 4,
+      "fps": "~40",
+      "notes": "SAMPLE note.",
+      "date": "2026-12-09",
+      "source": "https://example.com/g/8"
+    },
+    {
+      "title": "Space Marines",
+      "project": "demoemu",
+      "level": 3,
+      "fps": "~15",
+      "notes": "SAMPLE note.",
+      "date": "2026-10-01",
+      "source": "https://example.com/g/9"
+    },
+    {
+      "title": "Farm Valley",
+      "project": "sampleemu",
+      "level": 5,
+      "fps": "60",
+      "notes": "SAMPLE note.",
+      "date": "2026-11-02",
+      "source": "https://example.com/g/10"
+    },
+    {
+      "title": "Dragon Ring",
+      "project": "sampleemu",
+      "level": 1,
+      "fps": null,
+      "notes": "SAMPLE note.",
+      "date": "2026-12-03",
+      "source": "https://example.com/g/11"
+    },
+    {
+      "title": "Dragon Ring",
+      "project": "testemu",
+      "level": 0,
+      "fps": null,
+      "notes": "SAMPLE note.",
+      "date": "2026-10-04",
+      "source": "https://example.com/g/12"
+    },
+    {
+      "title": "Puzzle Cats",
+      "project": "sampleemu",
+      "level": 4,
+      "fps": "~50",
+      "notes": "SAMPLE note.",
+      "date": "2026-11-05",
+      "source": "https://example.com/g/13"
+    },
+    {
+      "title": "Puzzle Cats",
+      "project": "portkit",
+      "level": 1,
+      "fps": null,
+      "notes": "SAMPLE note.",
+      "date": "2026-12-06",
+      "source": "https://example.com/g/14"
+    },
+    {
+      "title": "Soccer Pro 27",
+      "project": "sampleemu",
+      "level": 2,
+      "fps": null,
+      "notes": "SAMPLE note.",
+      "date": "2026-10-07",
+      "source": "https://example.com/g/15"
+    },
+    {
+      "title": "Robot Garden",
+      "project": "demoemu",
+      "level": 3,
+      "fps": "~10",
+      "notes": "SAMPLE note.",
+      "date": "2026-11-08",
+      "source": "https://example.com/g/16"
+    },
+    {
+      "title": "Robot Garden",
+      "project": "testemu",
+      "level": 2,
+      "fps": null,
+      "notes": "SAMPLE note.",
+      "date": "2026-12-09",
+      "source": "https://example.com/g/17"
+    },
+    {
+      "title": "Pirate Seas",
+      "project": "sampleemu",
+      "level": 0,
+      "fps": null,
+      "notes": "SAMPLE note.",
+      "date": "2026-10-01",
+      "source": "https://example.com/g/18"
+    },
+    {
+      "title": "Moon Colony",
+      "project": "sampleemu",
+      "level": 3,
+      "fps": "~25",
+      "notes": "SAMPLE note.",
+      "date": "2026-11-02",
+      "source": "https://example.com/g/19"
+    },
+    {
+      "title": "Ninja Dojo",
+      "project": "sampleemu",
+      "level": 5,
+      "fps": "60",
+      "notes": "SAMPLE note.",
+      "date": "2026-12-03",
+      "source": "https://example.com/g/20"
+    },
+    {
+      "title": "Ninja Dojo",
+      "project": "demoemu",
+      "level": 4,
+      "fps": "~35",
+      "notes": "SAMPLE note.",
+      "date": "2026-10-04",
+      "source": "https://example.com/g/21"
+    },
+    {
+      "title": "Zombie Mall",
+      "project": "testemu",
+      "level": 1,
+      "fps": null,
+      "notes": "SAMPLE note.",
+      "date": "2026-11-05",
+      "source": "https://example.com/g/22"
+    },
+    {
+      "title": "Ice Kingdom",
+      "project": "demoemu",
+      "level": 2,
+      "fps": null,
+      "notes": "SAMPLE note.",
+      "date": "2026-12-06",
+      "source": "https://example.com/g/23"
+    },
+    {
+      "title": "Ice Kingdom",
+      "project": "sampleemu",
+      "level": 3,
+      "fps": "~18",
+      "notes": "SAMPLE note.",
+      "date": "2026-10-07",
+      "source": "https://example.com/g/24"
+    },
+    {
+      "title": "Aether Drift",
+      "project": "sampleemu",
+      "level": 0,
+      "fps": "~20",
+      "notes": null,
+      "date": null,
+      "source": null
+    },
+    {
+      "title": "Blue Harbor",
+      "project": "sampleemu",
+      "level": 1,
+      "fps": null,
+      "notes": "SAMPLE note 1.",
+      "date": "2026-11-02",
+      "source": "https://example.com/g/x1"
+    },
+    {
+      "title": "Crimson Tide",
+      "project": "sampleemu",
+      "level": 2,
+      "fps": null,
+      "notes": "SAMPLE note 2.",
+      "date": "2026-12-03",
+      "source": "https://example.com/g/x2"
+    },
+    {
+      "title": "Dusk Runner",
+      "project": "sampleemu",
+      "level": 2,
+      "fps": null,
+      "notes": "SAMPLE note 3.",
+      "date": "2026-10-04",
+      "source": "https://example.com/g/x3"
+    },
+    {
+      "title": "Echo Valley",
+      "project": "sampleemu",
+      "level": 3,
+      "fps": null,
+      "notes": "SAMPLE note 4.",
+      "date": "2026-11-05",
+      "source": "https://example.com/g/x4"
+    },
+    {
+      "title": "Frost Giants",
+      "project": "sampleemu",
+      "level": 3,
+      "fps": null,
+      "notes": null,
+      "date": "2026-12-06",
+      "source": "https://example.com/g/x5"
+    },
+    {
+      "title": "Golden Gate Racers",
+      "project": "sampleemu",
+      "level": 3,
+      "fps": null,
+      "notes": "SAMPLE note 6.",
+      "date": "2026-10-07",
+      "source": "https://example.com/g/x6"
+    },
+    {
+      "title": "Hollow Knights",
+      "project": "sampleemu",
+      "level": 4,
+      "fps": "~27",
+      "notes": "SAMPLE note 7.",
+      "date": "2026-11-08",
+      "source": "https://example.com/g/x7"
+    },
+    {
+      "title": "Iron Orchard",
+      "project": "sampleemu",
+      "level": 4,
+      "fps": null,
+      "notes": "SAMPLE note 8.",
+      "date": "2026-12-09",
+      "source": "https://example.com/g/x8"
+    },
+    {
+      "title": "Jade Empire Remix",
+      "project": "sampleemu",
+      "level": 5,
+      "fps": null,
+      "notes": "SAMPLE: a deliberately long note that explains in a lot of words what happens in this game, to test that notes are cut after two lines and never break the layout of the list on a small phone screen.",
+      "date": "2026-10-10",
+      "source": "https://example.com/g/x9"
+    },
+    {
+      "title": "Kite Season",
+      "project": "sampleemu",
+      "level": 0,
+      "fps": null,
+      "notes": null,
+      "date": "2026-11-11",
+      "source": "https://example.com/g/x10"
+    },
+    {
+      "title": "Lunar Mechanics",
+      "project": "sampleemu",
+      "level": 1,
+      "fps": null,
+      "notes": "SAMPLE note 11.",
+      "date": null,
+      "source": "https://example.com/g/x11"
+    },
+    {
+      "title": "Mossy Depths",
+      "project": "sampleemu",
+      "level": 2,
+      "fps": null,
+      "notes": "SAMPLE note 12.",
+      "date": "2026-10-13",
+      "source": "https://example.com/g/x12"
+    },
+    {
+      "title": "Neon Alley",
+      "project": "sampleemu",
+      "level": 2,
+      "fps": null,
+      "notes": "SAMPLE note 13.",
+      "date": "2026-11-14",
+      "source": null
+    },
+    {
+      "title": "Orbit Cafe",
+      "project": "sampleemu",
+      "level": 3,
+      "fps": "~34",
+      "notes": "SAMPLE note 14.",
+      "date": "2026-12-15",
+      "source": "https://example.com/g/x14"
+    },
+    {
+      "title": "Paper Thieves",
+      "project": "sampleemu",
+      "level": 3,
+      "fps": null,
+      "notes": null,
+      "date": "2026-10-16",
+      "source": "https://example.com/g/x15"
+    },
+    {
+      "title": "Quiet Quarry",
+      "project": "sampleemu",
+      "level": 3,
+      "fps": null,
+      "notes": "SAMPLE note 16.",
+      "date": "2026-11-17",
+      "source": "https://example.com/g/x16"
+    },
+    {
+      "title": "Rusty Skies",
+      "project": "sampleemu",
+      "level": 4,
+      "fps": null,
+      "notes": "SAMPLE note 17.",
+      "date": "2026-12-18",
+      "source": "https://example.com/g/x17"
+    },
+    {
+      "title": "Salt Flats",
+      "project": "sampleemu",
+      "level": 4,
+      "fps": null,
+      "notes": "SAMPLE: a deliberately long note that explains in a lot of words what happens in this game, to test that notes are cut after two lines and never break the layout of the list on a small phone screen.",
+      "date": "2026-10-19",
+      "source": "https://example.com/g/x18"
+    },
+    {
+      "title": "Tidal Hunters",
+      "project": "sampleemu",
+      "level": 5,
+      "fps": null,
+      "notes": "SAMPLE note 19.",
+      "date": "2026-11-20",
+      "source": "https://example.com/g/x19"
+    },
+    {
+      "title": "Umber Peak",
+      "project": "sampleemu",
+      "level": 0,
+      "fps": null,
+      "notes": null,
+      "date": "2026-12-21",
+      "source": "https://example.com/g/x20"
+    },
+    {
+      "title": "Velvet Siege",
+      "project": "sampleemu",
+      "level": 1,
+      "fps": "~41",
+      "notes": "SAMPLE note 21.",
+      "date": "2026-10-22",
+      "source": "https://example.com/g/x21"
+    },
+    {
+      "title": "Wild Orchard",
+      "project": "sampleemu",
+      "level": 2,
+      "fps": null,
+      "notes": "SAMPLE note 22.",
+      "date": null,
+      "source": "https://example.com/g/x22"
+    },
+    {
+      "title": "Xeno Farm",
+      "project": "sampleemu",
+      "level": 2,
+      "fps": null,
+      "notes": "SAMPLE note 23.",
+      "date": "2026-12-24",
+      "source": "https://example.com/g/x23"
+    },
+    {
+      "title": "Yarn Heroes",
+      "project": "sampleemu",
+      "level": 3,
+      "fps": null,
+      "notes": "SAMPLE note 24.",
+      "date": "2026-10-25",
+      "source": "https://example.com/g/x24"
+    },
+    {
+      "title": "Zephyr Rally",
+      "project": "sampleemu",
+      "level": 3,
+      "fps": null,
+      "notes": null,
+      "date": "2026-11-26",
+      "source": "https://example.com/g/x25"
+    },
+    {
+      "title": "Aether Drift 2",
+      "project": "sampleemu",
+      "level": 3,
+      "fps": null,
+      "notes": "SAMPLE note 26.",
+      "date": "2026-12-27",
+      "source": null
+    },
+    {
+      "title": "Blue Harbor 2",
+      "project": "sampleemu",
+      "level": 4,
+      "fps": null,
+      "notes": "SAMPLE: a deliberately long note that explains in a lot of words what happens in this game, to test that notes are cut after two lines and never break the layout of the list on a small phone screen.",
+      "date": "2026-10-01",
+      "source": "https://example.com/g/x27"
+    },
+    {
+      "title": "Crimson Tide 2",
+      "project": "sampleemu",
+      "level": 4,
+      "fps": "~48",
+      "notes": "SAMPLE note 28.",
+      "date": "2026-11-02",
+      "source": "https://example.com/g/x28"
+    },
+    {
+      "title": "Dusk Runner 2",
+      "project": "sampleemu",
+      "level": 5,
+      "fps": null,
+      "notes": "SAMPLE note 29.",
+      "date": "2026-12-03",
+      "source": "https://example.com/g/x29"
+    },
+    {
+      "title": "Echo Valley 2",
+      "project": "sampleemu",
+      "level": 0,
+      "fps": null,
+      "notes": null,
+      "date": "2026-10-04",
+      "source": "https://example.com/g/x30"
+    },
+    {
+      "title": "Frost Giants 2",
+      "project": "sampleemu",
+      "level": 1,
+      "fps": null,
+      "notes": "SAMPLE note 31.",
+      "date": "2026-11-05",
+      "source": "https://example.com/g/x31"
+    },
+    {
+      "title": "Golden Gate Racers 2",
+      "project": "sampleemu",
+      "level": 2,
+      "fps": null,
+      "notes": "SAMPLE note 32.",
+      "date": "2026-12-06",
+      "source": "https://example.com/g/x32"
+    },
+    {
+      "title": "Hollow Knights 2",
+      "project": "sampleemu",
+      "level": 2,
+      "fps": null,
+      "notes": "SAMPLE note 33.",
+      "date": null,
+      "source": "https://example.com/g/x33"
+    },
+    {
+      "title": "Iron Orchard 2",
+      "project": "sampleemu",
+      "level": 3,
+      "fps": null,
+      "notes": "SAMPLE note 34.",
+      "date": "2026-11-08",
+      "source": "https://example.com/g/x34"
+    },
+    {
+      "title": "Jade Empire Remix 2",
+      "project": "sampleemu",
+      "level": 3,
+      "fps": "~55",
+      "notes": null,
+      "date": "2026-12-09",
+      "source": "https://example.com/g/x35"
+    },
+    {
+      "title": "Kite Season 2",
+      "project": "sampleemu",
+      "level": 3,
+      "fps": null,
+      "notes": "SAMPLE: a deliberately long note that explains in a lot of words what happens in this game, to test that notes are cut after two lines and never break the layout of the list on a small phone screen.",
+      "date": "2026-10-10",
+      "source": "https://example.com/g/x36"
+    },
+    {
+      "title": "Lunar Mechanics 2",
+      "project": "sampleemu",
+      "level": 4,
+      "fps": null,
+      "notes": "SAMPLE note 37.",
+      "date": "2026-11-11",
+      "source": "https://example.com/g/x37"
+    },
+    {
+      "title": "Mossy Depths 2",
+      "project": "sampleemu",
+      "level": 4,
+      "fps": null,
+      "notes": "SAMPLE note 38.",
+      "date": "2026-12-12",
+      "source": "https://example.com/g/x38"
+    },
+    {
+      "title": "Neon Alley 2",
+      "project": "sampleemu",
+      "level": 5,
+      "fps": null,
+      "notes": "SAMPLE note 39.",
+      "date": "2026-10-13",
+      "source": null
+    },
+    {
+      "title": "Orbit Cafe 2",
+      "project": "sampleemu",
+      "level": 0,
+      "fps": null,
+      "notes": null,
+      "date": "2026-11-14",
+      "source": "https://example.com/g/x40"
+    },
+    {
+      "title": "Paper Thieves 2",
+      "project": "sampleemu",
+      "level": 1,
+      "fps": null,
+      "notes": "SAMPLE note 41.",
+      "date": "2026-12-15",
+      "source": "https://example.com/g/x41"
+    },
+    {
+      "title": "Quiet Quarry 2",
+      "project": "sampleemu",
+      "level": 2,
+      "fps": "~22",
+      "notes": "SAMPLE note 42.",
+      "date": "2026-10-16",
+      "source": "https://example.com/g/x42"
+    },
+    {
+      "title": "Rusty Skies 2",
+      "project": "sampleemu",
+      "level": 2,
+      "fps": null,
+      "notes": "SAMPLE note 43.",
+      "date": "2026-11-17",
+      "source": "https://example.com/g/x43"
+    },
+    {
+      "title": "Salt Flats 2",
+      "project": "sampleemu",
+      "level": 3,
+      "fps": null,
+      "notes": "SAMPLE note 44.",
+      "date": null,
+      "source": "https://example.com/g/x44"
+    },
+    {
+      "title": "Tidal Hunters 2",
+      "project": "sampleemu",
+      "level": 3,
+      "fps": null,
+      "notes": null,
+      "date": "2026-10-19",
+      "source": "https://example.com/g/x45"
+    },
+    {
+      "title": "Umber Peak 2",
+      "project": "sampleemu",
+      "level": 3,
+      "fps": null,
+      "notes": "SAMPLE note 46.",
+      "date": "2026-11-20",
+      "source": "https://example.com/g/x46"
+    },
+    {
+      "title": "Velvet Siege 2",
+      "project": "sampleemu",
+      "level": 4,
+      "fps": null,
+      "notes": "SAMPLE note 47.",
+      "date": "2026-12-21",
+      "source": "https://example.com/g/x47"
+    },
+    {
+      "title": "Wild Orchard 2",
+      "project": "sampleemu",
+      "level": 4,
+      "fps": null,
+      "notes": "SAMPLE note 48.",
+      "date": "2026-10-22",
+      "source": "https://example.com/g/x48"
+    },
+    {
+      "title": "Xeno Farm 2",
+      "project": "sampleemu",
+      "level": 5,
+      "fps": "~29",
+      "notes": "SAMPLE note 49.",
+      "date": "2026-11-23",
+      "source": "https://example.com/g/x49"
+    },
+    {
+      "title": "Yarn Heroes 2",
+      "project": "sampleemu",
+      "level": 0,
+      "fps": null,
+      "notes": null,
+      "date": "2026-12-24",
+      "source": "https://example.com/g/x50"
+    },
+    {
+      "title": "Zephyr Rally 2",
+      "project": "sampleemu",
+      "level": 1,
+      "fps": null,
+      "notes": "SAMPLE note 51.",
+      "date": "2026-10-25",
+      "source": "https://example.com/g/x51"
+    },
+    {
+      "title": "Aether Drift 3",
+      "project": "sampleemu",
+      "level": 2,
+      "fps": null,
+      "notes": "SAMPLE note 52.",
+      "date": "2026-11-26",
+      "source": null
+    },
+    {
+      "title": "Blue Harbor 3",
+      "project": "sampleemu",
+      "level": 2,
+      "fps": null,
+      "notes": "SAMPLE note 53.",
+      "date": "2026-12-27",
+      "source": "https://example.com/g/x53"
+    },
+    {
+      "title": "Crimson Tide 3",
+      "project": "sampleemu",
+      "level": 3,
+      "fps": null,
+      "notes": "SAMPLE: a deliberately long note that explains in a lot of words what happens in this game, to test that notes are cut after two lines and never break the layout of the list on a small phone screen.",
+      "date": "2026-10-01",
+      "source": "https://example.com/g/x54"
+    },
+    {
+      "title": "Dusk Runner 3",
+      "project": "sampleemu",
+      "level": 3,
+      "fps": null,
+      "notes": null,
+      "date": null,
+      "source": "https://example.com/g/x55"
+    },
+    {
+      "title": "Echo Valley 3",
+      "project": "sampleemu",
+      "level": 3,
+      "fps": "~36",
+      "notes": "SAMPLE note 56.",
+      "date": "2026-12-03",
+      "source": "https://example.com/g/x56"
+    },
+    {
+      "title": "Frost Giants 3",
+      "project": "sampleemu",
+      "level": 4,
+      "fps": null,
+      "notes": "SAMPLE note 57.",
+      "date": "2026-10-04",
+      "source": "https://example.com/g/x57"
+    },
+    {
+      "title": "Golden Gate Racers 3",
+      "project": "sampleemu",
+      "level": 4,
+      "fps": null,
+      "notes": "SAMPLE note 58.",
+      "date": "2026-11-05",
+      "source": "https://example.com/g/x58"
+    },
+    {
+      "title": "Hollow Knights 3",
+      "project": "sampleemu",
+      "level": 5,
+      "fps": null,
+      "notes": "SAMPLE note 59.",
+      "date": "2026-12-06",
+      "source": "https://example.com/g/x59"
+    },
+    {
+      "title": "Iron Orchard 3",
+      "project": "sampleemu",
+      "level": 0,
+      "fps": null,
+      "notes": null,
+      "date": "2026-10-07",
+      "source": "https://example.com/g/x60"
+    },
+    {
+      "title": "Jade Empire Remix 3",
+      "project": "sampleemu",
+      "level": 1,
+      "fps": null,
+      "notes": "SAMPLE note 61.",
+      "date": "2026-11-08",
+      "source": "https://example.com/g/x61"
+    },
+    {
+      "title": "Kite Season 3",
+      "project": "sampleemu",
+      "level": 2,
+      "fps": null,
+      "notes": "SAMPLE note 62.",
+      "date": "2026-12-09",
+      "source": "https://example.com/g/x62"
+    },
+    {
+      "title": "Lunar Mechanics 3",
+      "project": "sampleemu",
+      "level": 2,
+      "fps": "~43",
+      "notes": "SAMPLE: a deliberately long note that explains in a lot of words what happens in this game, to test that notes are cut after two lines and never break the layout of the list on a small phone screen.",
+      "date": "2026-10-10",
+      "source": "https://example.com/g/x63"
+    },
+    {
+      "title": "Mossy Depths 3",
+      "project": "sampleemu",
+      "level": 3,
+      "fps": null,
+      "notes": "SAMPLE note 64.",
+      "date": "2026-11-11",
+      "source": "https://example.com/g/x64"
+    },
+    {
+      "title": "Neon Alley 3",
+      "project": "sampleemu",
+      "level": 3,
+      "fps": null,
+      "notes": null,
+      "date": "2026-12-12",
+      "source": null
+    },
+    {
+      "title": "Orbit Cafe 3",
+      "project": "sampleemu",
+      "level": 3,
+      "fps": null,
+      "notes": "SAMPLE note 66.",
+      "date": null,
+      "source": "https://example.com/g/x66"
+    },
+    {
+      "title": "Paper Thieves 3",
+      "project": "sampleemu",
+      "level": 4,
+      "fps": null,
+      "notes": "SAMPLE note 67.",
+      "date": "2026-11-14",
+      "source": "https://example.com/g/x67"
+    },
+    {
+      "title": "Quiet Quarry 3",
+      "project": "sampleemu",
+      "level": 4,
+      "fps": null,
+      "notes": "SAMPLE note 68.",
+      "date": "2026-12-15",
+      "source": "https://example.com/g/x68"
+    },
+    {
+      "title": "Rusty Skies 3",
+      "project": "sampleemu",
+      "level": 5,
+      "fps": null,
+      "notes": "SAMPLE note 69.",
+      "date": "2026-10-16",
+      "source": "https://example.com/g/x69"
+    }
+  ],
+  "art": {
+    "Sample Quest": {
+      "steam_appid": 367520,
+      "source": "https://example.com/a1"
+    },
+    "Neon Racer": {
+      "steam_appid": 271590,
+      "source": "https://example.com/a2"
+    },
+    "Farm Valley": {
+      "steam_appid": 1,
+      "source": "https://example.com/a3"
+    },
+    "Dark Keep": {
+      "steam_appid": 1245620,
+      "source": "https://example.com/a4"
+    }
+  }
+}

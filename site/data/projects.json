@@ -1,0 +1,459 @@
+{
+  "updated": "2026-12-13",
+  "headline": {
+    "question": "Can you play PS5 games on a PC yet?",
+    "answer": "Barely.",
+    "detail": "Around 80 games, mostly smaller ones with a few bigger names like Grand Theft Auto V, are marked playable by at least one project, and a few run at 60 fps. Big 3D games such as Demon's Souls start but run slowly or break, and every game first has to be copied off a hacked PS5.",
+    "overall_progress": 2,
+    "progress_explainer": "100% would mean half of all 9,648 PS5 games play well on a PC. Today 79 are marked playable."
+  },
+  "ladder": [
+    {
+      "level": 0,
+      "name": "Started",
+      "plain": "Code exists, but nothing runs yet."
+    },
+    {
+      "level": 1,
+      "name": "Boots",
+      "plain": "The PS5's system software or menus start, but no games."
+    },
+    {
+      "level": 2,
+      "name": "Starts games",
+      "plain": "Games get as far as a logo or a title screen."
+    },
+    {
+      "level": 3,
+      "name": "In-game",
+      "plain": "You can move around in a game, but with bad glitches or very low speed."
+    },
+    {
+      "level": 4,
+      "name": "Playable",
+      "plain": "Games can be played through, with some problems."
+    },
+    {
+      "level": 5,
+      "name": "Smooth",
+      "plain": "Plays well at 60 frames per second on a normal gaming PC."
+    }
+  ],
+  "projects": [
+    {
+      "id": "sharpemu",
+      "name": "SharpEmu",
+      "kind": "emulator",
+      "tagline": "A PS5 emulator written from scratch for Windows and Linux, with the longest public compatibility list.",
+      "how_it_works": "SharpEmu pretends to be a PS5 on your PC. A PS5 and a PC use the same kind of main chip, so it runs the game's code directly and translates the console's graphics and system requests into ones a PC understands. It needs a game copied off a PS5.",
+      "repo": "sharpemu/sharpemu",
+      "official_links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sharpemu/sharpemu"
+        },
+        {
+          "label": "Website",
+          "url": "https://sharpemu.app"
+        },
+        {
+          "label": "Compatibility list",
+          "url": "https://sharpemu.app/compatibility/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/zdTuUU9Uwn"
+        }
+      ],
+      "level": 4,
+      "status_text": "Windows testers mark 73 of 142 tested games as playable, mostly smaller 2D and indie games, while big 3D games like Demon's Souls reach gameplay but run very slowly.",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "license": "GPL-2.0",
+      "started": "2026",
+      "stats": {
+        "tested": 145,
+        "in_game": 117,
+        "playable": 74,
+        "smooth": 1,
+        "as_of": "2026-12-13",
+        "source": "https://sharpemu.app/compatibility/"
+      },
+      "milestones": [
+        {
+          "date": "2026-12-04",
+          "text": "Version 0.0.9 came out. It is the newest release.",
+          "source": "https://github.com/sharpemu/sharpemu/releases/tag/v0.0.9-violet"
+        },
+        {
+          "date": "2026-11-26",
+          "text": "A tester reported Grand Theft Auto V playable on Windows at an average of 45 to 60 fps.",
+          "source": "https://sharpemu.app/game/PPSA03420/?os=windows"
+        },
+        {
+          "date": "2026-10-05",
+          "text": "Demon's Souls was listed as reaching gameplay, but it runs slowly.",
+          "source": "https://sharpemu.app/game/PPSA01342/?os=windows"
+        },
+        {
+          "date": "2026-09-26",
+          "text": "The developers said 6 of 55 tested games ran at 60 fps. They are small indie and retro games, and none had been finished from start to end.",
+          "source": "https://www.notebookcheck.net/PS5-emulation-hits-new-milestone-SharpEmu-now-runs-six-games-at-60-FPS.1409228.0.html"
+        },
+        {
+          "date": "2026-07-15",
+          "text": "The first public release, version 0.0.1, went online.",
+          "source": "https://github.com/sharpemu/sharpemu/releases/tag/v0.0.1"
+        }
+      ],
+      "watch_out": "Only sharpemu.app and the links on its GitHub page are official. Other sites that use the SharpEmu name are not.",
+      "active": true,
+      "tech": [
+        {
+          "label": "Games rated Playable",
+          "value": 74,
+          "total": 145,
+          "unit": "games",
+          "plain": "Out of the 145 test reports on its list, testers rate 74 as completable with minor or no issues.",
+          "as_of": "2026-12-13",
+          "source": "https://sharpemu.app/compatibility/"
+        },
+        {
+          "label": "PS5 games tracked",
+          "value": 9648,
+          "total": null,
+          "unit": "games",
+          "plain": "The size of the PS5 library the list covers, so you can see how small the tested part still is.",
+          "as_of": "2026-12-13",
+          "source": "https://sharpemu.app/compatibility/"
+        },
+        {
+          "label": "Graphics output",
+          "value": "Vulkan",
+          "total": null,
+          "unit": null,
+          "plain": "It draws the picture with Vulkan, a common PC graphics system (the Mac edition uses Metal).",
+          "as_of": "2026-12-13",
+          "source": "https://github.com/sharpemu/sharpemu"
+        },
+        {
+          "label": "Needs",
+          "value": "Vulkan-capable GPU",
+          "total": null,
+          "unit": null,
+          "plain": "You need a graphics card and driver that support Vulkan.",
+          "as_of": "2026-12-13",
+          "source": "https://github.com/sharpemu/sharpemu"
+        },
+        {
+          "label": "Runs on",
+          "value": "Windows x64, Linux x64",
+          "total": null,
+          "unit": null,
+          "plain": "It runs on normal 64-bit Windows and Linux PCs; macOS has a separate, experimental edition.",
+          "as_of": "2026-12-13",
+          "source": "https://github.com/sharpemu/sharpemu"
+        }
+      ]
+    },
+    {
+      "id": "kytyps5",
+      "name": "KytyPS5",
+      "kind": "emulator",
+      "tagline": "An older PS4/PS5 project, revived in 2026, with the most games tested and some big 3D games reaching gameplay.",
+      "how_it_works": "KytyPS5 sits between a PS5 game and your PC and translates the console's requests into ones Windows or Linux understand, drawing the picture with Vulkan, a common PC graphics system. It grew out of an older project called Kyty and was picked up again in 2026.",
+      "repo": "KytyPS5/KytyPS5",
+      "official_links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/KytyPS5/KytyPS5"
+        },
+        {
+          "label": "Website",
+          "url": "https://kytyps5.github.io/"
+        },
+        {
+          "label": "Compatibility list",
+          "url": "https://kytyps5.github.io/compatibility"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/UNrkMqGaBg"
+        }
+      ],
+      "level": 3,
+      "status_text": "347 of 543 tested games reach gameplay on at least one system, including big 3D games like Demon's Souls and Grand Theft Auto V, but they run slowly or crash.",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS (experimental)"
+      ],
+      "license": "GPL-2.0",
+      "started": "2026",
+      "stats": {
+        "tested": 542,
+        "in_game": 347,
+        "playable": null,
+        "smooth": null,
+        "as_of": "2026-12-13",
+        "source": "https://kytyps5.github.io/compatibility"
+      },
+      "milestones": [
+        {
+          "date": "2026-12-04",
+          "text": "The newest build, dated 4 December, came out. The project has put out dozens of dated builds since the start of November.",
+          "source": "https://github.com/KytyPS5/KytyPS5/releases/tag/KytyPS5-2026-12-04-d3e3251"
+        },
+        {
+          "date": "2026-11-20",
+          "text": "A tester reported Grand Theft Auto V reaching gameplay on Windows and running well, though some cutscenes crash it.",
+          "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/grand-theft-auto-v-playstation-5-windows.md"
+        },
+        {
+          "date": "2026-09-28",
+          "text": "Videos showed Demon's Souls at 40 to 50 fps, but only on a very powerful PC with an RTX 5090 graphics card.",
+          "source": "https://www.gamesradar.com/games/ps5-emulator-updates-have-6-games-fully-playable-at-60-fps-and-demons-souls-isnt-far-behind/"
+        },
+        {
+          "date": "2026-07-29",
+          "text": "Testers reported two 3D games running with glitches: XIII at around 30 fps and another game at about 24 fps.",
+          "source": "https://www.tomshardware.com/video-games/playstation/ps5-emulation-hits-new-milestone-in-record-time-multiple-3d-games-now-playable-in-kyty-performance-and-support-steadily-improving-with-30-fps-gameplay-possible-today"
+        },
+        {
+          "date": "2026-07-11",
+          "text": "Version 0.0.3 got Grand Theft Auto V as far as its loading screens and settings menu.",
+          "source": "https://www.tomshardware.com/video-games/playstation/ps5-emulation-ramps-up-in-wake-of-sonys-end-to-physical-media-ps5-titles-now-booting-across-different-emulators-with-rapid-community-development-for-both-2d-and-3d-games"
+        }
+      ],
+      "watch_out": "Fake KytyPS5 copies on GitHub have been used to spread password-stealing malware. The official repo is KytyPS5/KytyPS5; use only the links on this page and never run a download from another repo or site.",
+      "active": true,
+      "tech": [
+        {
+          "label": "Games reaching gameplay",
+          "value": 347,
+          "total": 543,
+          "unit": "games",
+          "plain": "Of the 543 games with a test report, 347 get into the game itself on at least one system; the list has no higher step.",
+          "as_of": "2026-12-13",
+          "source": "https://kytyps5.github.io/compatibility"
+        },
+        {
+          "label": "Graphics needed",
+          "value": "Vulkan 1.3",
+          "total": null,
+          "unit": null,
+          "plain": "You need a graphics card and driver that support Vulkan version 1.3.",
+          "as_of": "2026-12-13",
+          "source": "https://github.com/KytyPS5/KytyPS5"
+        },
+        {
+          "label": "CPU needed",
+          "value": "64-bit x86",
+          "total": null,
+          "unit": null,
+          "plain": "It needs a normal 64-bit Intel or AMD processor; on Macs it runs through Apple’s Rosetta 2 translation.",
+          "as_of": "2026-12-13",
+          "source": "https://github.com/KytyPS5/KytyPS5"
+        },
+        {
+          "label": "Operating systems",
+          "value": "Windows 10 (1803+), Linux, macOS",
+          "total": null,
+          "unit": null,
+          "plain": "Windows and Linux get the most testing; the Mac version is experimental.",
+          "as_of": "2026-12-13",
+          "source": "https://github.com/KytyPS5/KytyPS5"
+        }
+      ]
+    },
+    {
+      "id": "anyps5",
+      "name": "AnyPS5",
+      "kind": "port-tool",
+      "tagline": "Not an emulator: it turns a PS5 game into a normal Windows or Linux program.",
+      "how_it_works": "AnyPS5 takes a game's program file copied from a PS5 and rewrites it so Windows or Linux can open it directly. The PS5's built-in code libraries are replaced with the project's own versions, and the graphics code is translated for PCs. Each game still needs its own fixes.",
+      "repo": "boykopovar/AnyPS5",
+      "official_links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/boykopovar/AnyPS5"
+        },
+        {
+          "label": "Website",
+          "url": "https://anyps5.gg"
+        },
+        {
+          "label": "Compatibility list",
+          "url": "https://anyps5.gg/compatibility/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/x9naWVzC6A"
+        }
+      ],
+      "level": 4,
+      "status_text": "Its own list marks 10 smaller games as playable, such as Dreaming Sarah and Hades II, and 199 more reach gameplay, out of 333 tested games (its list also holds about 150 community-made apps, which we leave out).",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "license": "GPL-2.0",
+      "started": "2026",
+      "stats": {
+        "tested": 333,
+        "in_game": 209,
+        "playable": 10,
+        "smooth": 0,
+        "as_of": "2026-12-13",
+        "source": "https://anyps5.gg/compatibility/"
+      },
+      "milestones": [
+        {
+          "date": "2026-12-12",
+          "text": "Version 0.1.6 came out. It is the newest release.",
+          "source": "https://github.com/boykopovar/AnyPS5/releases/tag/v0.1.6"
+        },
+        {
+          "date": "2026-10-10",
+          "text": "The project said it now recognises every GPU instruction on its list. Tom's Hardware stressed this does not mean games run, and that only the simple 2D game Dreaming Sarah was verified playable.",
+          "source": "https://www.tomshardware.com/video-games/playstation/anyps5-reaches-critical-gpu-milestone-with-100-percent-shader-instruction-coverage-ps5-games-running-natively-on-pc-still-far-off"
+        },
+        {
+          "date": "2026-09-28",
+          "text": "The first public downloads, versions 0.1.0 and 0.1.1, were released.",
+          "source": "https://github.com/boykopovar/AnyPS5/releases/tag/v0.1.1"
+        },
+        {
+          "date": "2026-09-26",
+          "text": "Outlets first reported the project, describing it as a Proton-like way to run PS5 games on PC without emulating the console.",
+          "source": "https://www.tomshardware.com/video-games/playstation/open-source-anyps5-dumps-emulation-to-run-playstation-5-console-games-natively-on-pc-amd-zen-2-architecture-enables-proton-like-binary-translation-for-windows-and-linux"
+        }
+      ],
+      "watch_out": "A fake AnyPS5 page on GitHub was used to spread password-stealing malware. The real project is boykopovar/AnyPS5. Other sites using the AnyPS5 name could not be confirmed as official, so use only the links on this page.",
+      "active": true,
+      "tech": [
+        {
+          "label": "System library functions implemented",
+          "value": 20634,
+          "total": 40086,
+          "unit": "functions",
+          "plain": "The PS5 has built-in code libraries that games call; this is how many of the ones the project knows about it has rewritten (51.47%).",
+          "as_of": "2026-12-13",
+          "source": "https://boykopovar.github.io/AnyPS5/progress.html"
+        },
+        {
+          "label": "GPU instruction forms translated (RDNA 2 reference)",
+          "value": 1460,
+          "total": 1460,
+          "unit": "forms",
+          "plain": "Every graphics-chip instruction on its reference list is translated, but the project says this counts code, not whether games run.",
+          "as_of": "2026-12-13",
+          "source": "https://boykopovar.github.io/AnyPS5/progress.html"
+        },
+        {
+          "label": "GPU instruction forms decoded (gfx1013 reference)",
+          "value": 1484,
+          "total": 1560,
+          "unit": "forms",
+          "plain": "A second, stricter reference list of graphics instructions, about 95% understood.",
+          "as_of": "2026-12-13",
+          "source": "https://boykopovar.github.io/AnyPS5/progress.html"
+        },
+        {
+          "label": "Unsupported shader code paths left",
+          "value": 133,
+          "total": null,
+          "unit": "places",
+          "plain": "Places in the graphics translator that still say \"unsupported\", so some games can still hit a wall there.",
+          "as_of": "2026-12-13",
+          "source": "https://boykopovar.github.io/AnyPS5/progress.html"
+        },
+        {
+          "label": "Games tested",
+          "value": 487,
+          "total": 560,
+          "unit": "games",
+          "plain": "Its own list has 560 entries and 487 have a test report, but about 150 of them are community-made apps rather than PS5 games.",
+          "as_of": "2026-12-13",
+          "source": "https://anyps5.gg/compatibility/"
+        },
+        {
+          "label": "Graphics output",
+          "value": "Vulkan (SPIR-V shaders)",
+          "total": null,
+          "unit": null,
+          "plain": "The console’s graphics programs are translated into a form PC graphics cards using Vulkan can run.",
+          "as_of": "2026-10-10",
+          "source": "https://www.tomshardware.com/video-games/playstation/anyps5-reaches-critical-gpu-milestone-with-100-percent-shader-instruction-coverage-ps5-games-running-natively-on-pc-still-far-off"
+        }
+      ]
+    },
+    {
+      "id": "rpcsx",
+      "name": "RPCSX",
+      "kind": "emulator",
+      "tagline": "A research-style PS4 and PS5 emulator for Linux from the team behind the PS3 emulator RPCS3.",
+      "how_it_works": "RPCSX tries to recreate the PlayStation 4 and 5 system on a PC so console software can run on top of it. It reuses code from RPCS3, the PS3 emulator. Right now it works more as a research project to learn how the consoles' software behaves.",
+      "repo": "RPCSX/rpcsx",
+      "official_links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/RPCSX/rpcsx"
+        },
+        {
+          "label": "Website",
+          "url": "https://rpcsx.github.io/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/t6dzA4wUdG"
+        }
+      ],
+      "level": 1,
+      "status_text": "Its own FAQ says the PS4 and PS5 system menus start and both Safe Modes work, but running games from them is unfinished; that page dates from 2024 and the main code last changed in June 2026.",
+      "platforms": [
+        "Linux"
+      ],
+      "license": "GPL-2.0",
+      "started": "2023",
+      "stats": null,
+      "milestones": [
+        {
+          "date": "2026-07-15",
+          "text": "Tom's Hardware described RPCSX as more of a research project than a ready emulator, still working on starting games from its menus.",
+          "source": "https://www.tomshardware.com/video-games/playstation/ps5-emulation-ramps-up-in-wake-of-sonys-end-to-physical-media-ps5-titles-now-booting-across-different-emulators-with-rapid-community-development-for-both-2d-and-3d-games"
+        },
+        {
+          "date": "2026-06-06",
+          "text": "The last change to the project's main code was saved.",
+          "source": "https://github.com/RPCSX/rpcsx/commits/master"
+        },
+        {
+          "date": "2024-11-23",
+          "text": "The project wrote that PlayStation 5 support had been added, and that the PS4 and PS5 system menus start, with games from them still unfinished.",
+          "source": "https://github.com/RPCSX/wiki/blob/main/faq.md"
+        },
+        {
+          "date": "2023-07-21",
+          "text": "The first PS4 game was reported to start, but it only showed its main menu.",
+          "source": "https://tech4gamers.com/playstation-4-rpcsx-first-game/"
+        }
+      ],
+      "watch_out": null,
+      "active": false,
+      "tech": [
+        {
+          "label": "Runs on",
+          "value": "Linux (Windows only through WSL)",
+          "total": null,
+          "unit": null,
+          "plain": "It is built for Linux; on Windows it only works inside the Linux layer that Windows offers.",
+          "as_of": "2024-11-23",
+          "source": "https://github.com/RPCSX/wiki/blob/main/faq.md"
+        }
+      ]
+    }
+  ]
+}

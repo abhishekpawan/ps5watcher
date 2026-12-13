@@ -1,0 +1,1154 @@
+/* PS5 Watcher: renders the page from JSON files (see DATA-CONTRACT.md).
+   Plain ES, no dependencies. Data goes into the page through textContent / DOM APIs only. */
+(function () {
+  'use strict';
+
+  var FILES = ['projects', 'games', 'firmware', 'news', 'github'];
+  var CHECKS = {
+    projects: function (d) { return d && d.headline && Array.isArray(d.ladder) && Array.isArray(d.projects); },
+    games: function (d) { return d && Array.isArray(d.games); },
+    firmware: function (d) { return d && Array.isArray(d.entries); },
+    news: function (d) { return d && Array.isArray(d.items); },
+    github: function (d) { return d && d.repos && typeof d.repos === 'object'; }
+  };
+  // undefined = still loading, null = failed, object = loaded
+  var state = { site: null, projects: undefined, games: undefined, firmware: undefined, news: undefined, github: undefined };
+  var ui = { newsAll: false, gq: '', gshown: 24 };
+  var STEPS = ['Started', 'Boots', 'Starts games', 'In-game', 'Playable', 'Smooth'];
+  var STEAM = 'https://cdn.cloudflare.steamstatic.com/steam/apps/';
+  var DAY = 86400000;
+
+  var params = new URLSearchParams(location.search);
+  var skipLive = ['localhost', '127.0.0.1', '[::1]'].indexOf(location.hostname) !== -1 || params.get('local') === '1';
+  var reduce = !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+  /* ---------- small helpers ---------- */
+
+  function $(id) { return document.getElementById(id); }
+
+  function h(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+
+  function add(parent) {
+    for (var i = 1; i < arguments.length; i++) if (arguments[i]) parent.appendChild(arguments[i]);
+    return parent;
+  }
+
+  function attrs(el, o) { for (var k in o) el.setAttribute(k, o[k]); return el; }
+
+  function safeUrl(u) {
+    if (typeof u !== 'string' || u.indexOf('https://') !== 0) return null;
+    try { new URL(u); } catch (e) { return null; }
+    return u;
+  }
+
+  function link(label, url, cls) {
+    var u = safeUrl(url);
+    if (!u) return null;
+    var a = h('a', cls, label);
+    a.href = u;
+    a.rel = 'noopener noreferrer';
+    return a;
+  }
+
+  function msg(text, isErr) { return h('p', 'msg' + (isErr ? ' err' : ''), text); }
+  function num(n) { return typeof n === 'number' && isFinite(n) ? n.toLocaleString('en') : null; }
+  function plural(n, word) { return n + ' ' + word + (n === 1 ? '' : 's') + ' ago'; }
+  function clampLevel(n) { return typeof n === 'number' ? Math.min(5, Math.max(0, Math.round(n))) : 0; }
+
+  // "3 hours ago". Date-only values (YYYY-MM-DD) are counted in whole days.
+  function ago(ts) {
+    var t = Date.parse(ts);
+    if (isNaN(t)) return 'unknown';
+    var now = Date.now();
+    if (typeof ts === 'string' && ts.length === 10) {
+      var d = Math.floor(now / DAY) - Math.floor(t / DAY);
+      if (d <= 0) return 'today';
+      if (d === 1) return 'yesterday';
+      return d < 60 ? d + ' days ago' : plural(Math.round(d / 30), 'month');
+    }
+    var s = Math.max(0, Math.round((now - t) / 1000));
+    if (s < 60) return 'just now';
+    var m = Math.round(s / 60);
+    if (m < 60) return plural(m, 'minute');
+    var hr = Math.round(m / 60);
+    if (hr < 48) return plural(hr, 'hour');
+    var d2 = Math.round(hr / 24);
+    if (d2 < 60) return plural(d2, 'day');
+    return plural(Math.round(d2 / 30), 'month');
+  }
+
+  function absDate(ts) {
+    var t = new Date(ts);
+    if (isNaN(t)) return '';
+    return t.toLocaleDateString('en', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
+  }
+
+  function timeEl(ts) {
+    var e = h('time', null, ago(ts));
+    e.dateTime = ts;
+    e.title = absDate(ts);
+    e.setAttribute('data-rel', ts);
+    return e;
+  }
+
+  function refreshTimes() {
+    var list = document.querySelectorAll('time[data-rel]');
+    for (var i = 0; i < list.length; i++) list[i].textContent = ago(list[i].getAttribute('data-rel'));
+  }
+
+  // Run one section's renderer; a failure only affects that section.
+  function safe(host, fn) {
+    try { fn(); } catch (e) {
+      if (window.console) console.error(e);
+      if (host) host.replaceChildren(msg('This part could not be shown. The rest of the page still works.', true));
+    }
+  }
+
+  function levelName(level) {
+    var ladder = state.projects && state.projects.ladder || [];
+    for (var i = 0; i < ladder.length; i++) if (ladder[i].level === level) return ladder[i].name;
+    return STEPS[level] || 'Step ' + (level + 1);
+  }
+  // A game at step 0 simply does not run.
+  function gameStep(level) { return level === 0 ? 'Nothing yet' : levelName(level); }
+
+  function project(id) {
+    var list = state.projects && state.projects.projects || [];
+    for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i];
+    return null;
+  }
+  function projectName(id) { var p = project(id); return p ? p.name : id; }
+
+  function repoData(p) {
+    var gh = state.github;
+    var r = p && p.repo && gh && gh.repos ? gh.repos[p.repo] : null;
+    return r && r.ok === true ? r : null;
+  }
+
+  function plays(p) { return p.stats && typeof p.stats.playable === 'number' ? p.stats.playable : 0; }
+
+  // Highest step, then most playable games, then GitHub stars, then name.
+  function ranked() {
+    function stars(p) { var r = repoData(p); return r && typeof r.stars === 'number' ? r.stars : -1; }
+    return state.projects.projects.slice().sort(function (a, b) {
+      return (clampLevel(b.level) - clampLevel(a.level)) || (plays(b) - plays(a)) || (stars(b) - stars(a)) || String(a.name).localeCompare(String(b.name));
+    });
+  }
+
+  /* ---------- motion: all of it runs once, and not at all with reduced motion ---------- */
+
+  var seen = {};
+  var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (!en.isIntersecting) return;
+      io.unobserve(en.target);
+      if (en.target._onview) en.target._onview();
+    });
+  }, { threshold: 0.2 }) : null;
+
+  function onView(el, fn) { if (!io) { fn(); return; } el._onview = fn; io.observe(el); }
+
+  // Adds class "in" the first time the element scrolls into view (at once if seen before).
+  function revealOnce(el, key) {
+    if (reduce || seen[key]) { el.classList.add('in'); seen[key] = true; return; }
+    onView(el, function () { seen[key] = true; el.classList.add('in'); });
+  }
+
+  function countTo(el, v) {
+    el._v = v;
+    if (el._done || reduce || !io) { el.textContent = v.toLocaleString('en'); el._done = true; return; }
+    if (el._wait) return;
+    el._wait = true;
+    el.textContent = '0';
+    onView(el, function () {
+      var t0 = performance.now();
+      (function step(t) {
+        var k = Math.min(1, (t - t0) / 900);
+        el.textContent = Math.round(el._v * (1 - Math.pow(1 - k, 3))).toLocaleString('en');
+        if (k < 1) requestAnimationFrame(step); else el._done = true;
+      })(t0);
+    });
+  }
+
+  /* ---------- images (Steam covers, GitHub avatars) ---------- */
+
+  function initials(t) {
+    var w = String(t).replace(/[^A-Za-z0-9 ]+/g, ' ').trim().split(/\s+/);
+    return ((w[0] || '?')[0] + (w.length > 1 ? w[1][0] : (w[0] || '')[1] || '')).toUpperCase();
+  }
+
+  function hue(t) {
+    var n = 0;
+    for (var i = 0; i < t.length; i++) n = (n * 31 + t.charCodeAt(i)) % 360;
+    return n;
+  }
+
+  function tile(text, cls) {
+    var d = h('div', cls + ' ini', initials(text));
+    d.style.setProperty('--h', String(hue(text)));
+    d.setAttribute('aria-hidden', 'true');
+    return d;
+  }
+
+  function artId(title) {
+    var a = state.games && state.games.art && state.games.art[title];
+    return a && Number.isInteger(a.steam_appid) && a.steam_appid > 0 ? a.steam_appid : null;
+  }
+
+  // Official Steam header art if we know the game's app id, otherwise an initials tile.
+  function cover(title, cls) {
+    var id = artId(title);
+    if (!id) return tile(title, 'cover ' + cls);
+    var wrap = h('div', 'cover ' + cls);
+    var img = new Image();
+    img.addEventListener('error', function () { wrap.replaceWith(tile(title, 'cover ' + cls)); });
+    img.alt = title;
+    img.width = 460; img.height = 215;
+    img.loading = 'lazy'; img.decoding = 'async'; img.referrerPolicy = 'no-referrer';
+    img.src = STEAM + id + '/header.jpg';
+    wrap.appendChild(img);
+    return wrap;
+  }
+
+  function avatar(p, cls) {
+    var r = repoData(p);
+    var u = r && safeUrl(r.avatar_url);
+    if (!u) return tile(p.name || '?', 'logo ' + cls);
+    var wrap = h('span', 'logo ' + cls);
+    var img = new Image();
+    img.addEventListener('error', function () { wrap.replaceWith(tile(p.name || '?', 'logo ' + cls)); });
+    img.alt = '';
+    img.width = 96; img.height = 96;
+    img.loading = 'lazy'; img.decoding = 'async'; img.referrerPolicy = 'no-referrer';
+    img.src = u + (u.indexOf('?') > -1 ? '&' : '?') + 's=96';
+    wrap.appendChild(img);
+    return wrap;
+  }
+
+  /* ---------- loading ---------- */
+
+  function fetchJSON(url, ms) {
+    var ctl = new AbortController();
+    var timer = setTimeout(function () { ctl.abort(); }, ms || 10000);
+    return fetch(url, { cache: 'no-cache', signal: ctl.signal }).then(function (r) {
+      clearTimeout(timer);
+      if (!r.ok) throw new Error(url + ' ' + r.status);
+      return r.json();
+    }, function (e) { clearTimeout(timer); throw e; });
+  }
+
+  // Live copy first (so bot updates show without a redeploy), then the local copy.
+  function loadData(name) {
+    var base = !skipLive && state.site && typeof state.site.data_live_base === 'string' ? state.site.data_live_base : null;
+    var local = function () {
+      return fetchJSON('data/' + name + '.json').then(function (d) {
+        if (!CHECKS[name](d)) throw new Error(name + ' has the wrong shape');
+        return d;
+      });
+    };
+    if (!base || base.indexOf('https://') !== 0) return local();
+    return fetchJSON(base + name + '.json', 8000).then(function (d) {
+      if (!CHECKS[name](d)) throw new Error('live ' + name + ' has the wrong shape');
+      return d;
+    }).catch(local);
+  }
+
+  /* ---------- derived data ---------- */
+
+  var ixCache = { g: null, v: null };
+  // Game rows grouped by project and by title (built once per games.json).
+  function ix() {
+    var g = state.games;
+    if (!g) return null;
+    if (ixCache.g === g) return ixCache.v;
+    var byP = {}, byT = new Map();
+    g.games.forEach(function (r) {
+      if (!r || typeof r.title !== 'string' || typeof r.level !== 'number') return;
+      (byP[r.project] = byP[r.project] || []).push(r);
+      var t = byT.get(r.title);
+      if (!t) { t = { title: r.title, lc: r.title.toLowerCase(), rows: [], best: 0 }; byT.set(r.title, t); }
+      t.rows.push(r);
+      if (r.level > t.best) t.best = r.level;
+    });
+    var titles = Array.from(byT.values());
+    ixCache = { g: g, v: { byP: byP, byT: byT, titles: titles } };
+    return ixCache.v;
+  }
+
+  function newestUpdate() {
+    var dates = [];
+    ['projects', 'games', 'firmware', 'news'].forEach(function (k) { if (state[k] && state[k].updated) dates.push(state[k].updated); });
+    if (state.github && state.github.generated_at) dates.push(state.github.generated_at);
+    var best = null, bt = -Infinity;
+    dates.forEach(function (d) { var t = Date.parse(d); if (!isNaN(t) && t > bt) { bt = t; best = d; } });
+    return best;
+  }
+
+  /* ---------- top bar and hero ---------- */
+
+  function renderUpdated() {
+    var box = $('updated');
+    var ts = newestUpdate();
+    if (!ts) {
+      var pending = FILES.some(function (k) { return state[k] === undefined; });
+      box.textContent = pending ? 'Loading…' : 'Update time unknown';
+      return;
+    }
+    box.replaceChildren('Updated ', timeEl(ts));
+  }
+
+  function renderHero() {
+    var p = state.projects;
+    var a = $('hero-a'), detail = $('hero-detail');
+    if (p === null) {
+      a.textContent = 'Hmm.';
+      detail.textContent = 'We could not load the latest status. Please try again in a minute.';
+      $('progress-expl').textContent = '';
+    } else if (p) {
+      var hl = p.headline;
+      $('hero-q').textContent = hl.question || 'Can you play PS5 games on a PC yet?';
+      a.textContent = hl.answer || '';
+      detail.textContent = hl.detail || '';
+      var pct = typeof hl.overall_progress === 'number' ? Math.min(100, Math.max(0, hl.overall_progress)) : null;
+      if (pct !== null) {
+        $('progress-fill').style.setProperty('--p', String(Math.max(1, pct)));
+        $('progress').setAttribute('aria-valuenow', String(pct));
+        $('progress').setAttribute('aria-valuetext', pct + ' percent');
+        countTo($('progress-num'), pct);
+        revealOnce($('progress'), 'progress');
+      }
+      $('progress-expl').textContent = hl.progress_explainer || '';
+    }
+
+    var x = ix(), total = $('counter-total');
+    if (x) {
+      var c = { start: 0, play: 0, smooth: 0 };
+      x.titles.forEach(function (t) {
+        if (t.best >= 2) c.start++;
+        if (t.best >= 4) c.play++;
+        if (t.best === 5) c.smooth++;
+      });
+      countTo($('cnt-start'), c.start);
+      countTo($('cnt-play'), c.play);
+      countTo($('cnt-smooth'), c.smooth);
+      total.textContent = 'Out of ' + x.titles.length.toLocaleString('en') + ' games we track. A game counts once, at the best step any project reaches with it.';
+    } else if (state.games === null) {
+      total.textContent = 'The game counts could not be loaded right now.';
+    }
+    var sd = $('short-date'), nu = state.projects && state.projects.updated;
+    if (sd && nu && !isNaN(Date.parse(nu))) sd.textContent = new Date(nu).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+    var m = $('how-count-extra');
+    if (m) m.textContent = state.games && state.games.source_note ? state.games.source_note : '';
+  }
+
+  function fact(id, main, sub, accentPart, thumb) {
+    var dd = $(id);
+    dd.replaceChildren();
+    var box = thumb ? add(h('div', 'fact-row'), thumb, h('div', 'fact-text')) : dd;
+    var tx = thumb ? box.lastChild : dd;
+    tx.appendChild(document.createTextNode(main));
+    if (accentPart) { tx.appendChild(document.createTextNode(' · ')); tx.appendChild(h('span', 'accent', accentPart)); }
+    if (sub) tx.appendChild(h('span', 'sub', sub));
+    if (thumb) dd.appendChild(box);
+  }
+
+  // The game with the highest step; ties go to one with cover art, then one with an fps figure.
+  function bestGame(rows) {
+    var best = null;
+    function score(g) { return (g.level * 4) + (artId(g.title) ? 2 : 0) + (g.fps ? 1 : 0); }
+    rows.forEach(function (g) { if (!best || score(g) > score(best)) best = g; });
+    return best;
+  }
+
+  function renderNow() {
+    var p = state.projects, g = state.games, f = state.firmware;
+    if (p === null) fact('now-lead', 'Unavailable', 'The project list could not be loaded.');
+    else if (p) {
+      var lead = ranked()[0];
+      if (lead) {
+        var lv = clampLevel(lead.level);
+        fact('now-lead', lead.name, 'Step ' + (lv + 1) + ' of 6', levelName(lv), avatar(lead, 'sm'));
+      } else fact('now-lead', 'No projects yet', '');
+    }
+    var x = ix();
+    if (g === null || (g && p === null)) fact('now-game', 'Unavailable', 'The game list could not be loaded.');
+    else if (x && p) {
+      var rows = [];
+      x.titles.forEach(function (t) { t.rows.forEach(function (r) { rows.push(r); }); });
+      var b = bestGame(rows);
+      if (b) fact('now-game', b.title, gameStep(clampLevel(b.level)) + ' on ' + projectName(b.project) + (b.fps ? ', about ' + b.fps + ' fps' : ''), null, cover(b.title, 'thumb'));
+      else fact('now-game', 'No games yet', '');
+    }
+    if (f === null) fact('now-jb', 'Unavailable', 'The jailbreak data could not be loaded.');
+    else if (f) {
+      var full = null;
+      for (var i = 0; i < f.entries.length; i++) if (f.entries[i].status === 'full') { full = f.entries[i]; break; }
+      var latest = f.latest_firmware && f.latest_firmware.version ? 'Newest PS5 software: ' + f.latest_firmware.version : '';
+      if (full) fact('now-jb', 'Fully hacked: ' + full.firmware, latest);
+      else fact('now-jb', 'No full hack is public', latest);
+    }
+  }
+
+  /* ---------- the track (every project on the six steps) ---------- */
+
+  function renderTrack() {
+    var host = $('track'), p = state.projects;
+    if (p === undefined) return;
+    if (p === null) { host.replaceChildren(h('li', 'msg err', 'The steps could not be loaded right now.')); return; }
+    var list = ranked(), lead = list[0];
+    var maxLevel = lead ? clampLevel(lead.level) : -1;
+    var steps = p.ladder.slice().sort(function (a, b) { return a.level - b.level; });
+    host.replaceChildren.apply(host, steps.map(function (s) {
+      var li = h('li', 'step' + (s.level <= maxLevel ? ' reached' : ''));
+      li.setAttribute('data-level', String(s.level));
+      li.style.setProperty('--i', String(s.level));
+      var chips = h('div', 'chips');
+      list.forEach(function (x) {
+        if (clampLevel(x.level) === s.level) chips.appendChild(h('span', 'chip' + (x === lead ? ' lead' : ''), x.name));
+      });
+      var seg = h('span', 'seg');
+      seg.setAttribute('aria-hidden', 'true');
+      add(li, chips, seg, h('span', 'lbl', s.name));
+      return li;
+    }));
+    revealOnce(host, 'track');
+  }
+
+  /* ---------- leaderboard rows ---------- */
+
+  function sparkline(weekly) {
+    var NS = 'http://www.w3.org/2000/svg';
+    var n = weekly.length, W = 120, H = 36, gap = 2;
+    var bw = (W - gap * (n - 1)) / n;
+    var max = Math.max.apply(null, weekly.concat([1]));
+    var svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+    svg.setAttribute('preserveAspectRatio', 'none');
+    svg.setAttribute('class', 'spark');
+    svg.setAttribute('role', 'img');
+    svg.setAttribute('aria-label', 'Code changes per week over the last ' + n + ' weeks, oldest on the left');
+    var base = document.createElementNS(NS, 'line');
+    base.setAttribute('x1', '0'); base.setAttribute('x2', String(W)); base.setAttribute('y1', String(H - 0.5)); base.setAttribute('y2', String(H - 0.5));
+    svg.appendChild(base);
+    weekly.forEach(function (v, i) {
+      var ht = Math.max(2, (v / max) * (H - 3));
+      var r = document.createElementNS(NS, 'rect');
+      r.setAttribute('x', String(i * (bw + gap)));
+      r.setAttribute('y', String(H - 1 - ht));
+      r.setAttribute('width', String(bw));
+      r.setAttribute('height', String(ht));
+      r.setAttribute('rx', '1.5');
+      if (i === n - 1) r.setAttribute('class', 'last');
+      svg.appendChild(r);
+    });
+    return svg;
+  }
+
+  function metric(label, cls) {
+    var box = h('div', 'metric' + (cls ? ' ' + cls : ''));
+    box.appendChild(h('dt', null, label));
+    return box;
+  }
+
+  function metricsList(p) {
+    var dl = h('dl', 'metrics');
+    var gh = state.github, r = repoData(p), note = null;
+    if (!p.repo) note = 'No official code to track';
+    else if (gh === undefined) note = 'Loading code activity…';
+    else if (!r) note = 'GitHub data unavailable';
+
+    if (note) {
+      var n = metric('Code activity', 'wide');
+      n.appendChild(h('dd', 'metrics-note', note));
+      dl.appendChild(n);
+    } else {
+      var st = metric('GitHub stars');
+      st.appendChild(h('dd', 'mono', '★ ' + (num(r.stars) || '–')));
+      dl.appendChild(st);
+
+      var ch = metric('Code changes this week', 'mact');
+      var cd = h('dd', 'act');
+      if (Array.isArray(r.weekly_commits) && r.weekly_commits.length) {
+        cd.appendChild(sparkline(r.weekly_commits.map(function (v) { return typeof v === 'number' ? v : 0; })));
+      }
+      var c7 = num(r.commits_7d), box = h('span');
+      box.appendChild(h('span', 'mono', c7 !== null ? c7 : '–'));
+      var c4 = num(r.commits_30d);
+      if (c4 !== null) box.appendChild(h('span', 'small', c4 + ' in the last 4 weeks'));
+      cd.appendChild(box);
+      ch.appendChild(cd);
+      dl.appendChild(ch);
+
+      var last = metric('Last code change');
+      var ld = h('dd');
+      if (r.last_commit && r.last_commit.date) {
+        ld.appendChild(timeEl(r.last_commit.date));
+        if (r.last_commit.message) {
+          var m = h('span', 'small');
+          var ml = link('“' + r.last_commit.message + '”', r.last_commit.url);
+          if (ml) m.appendChild(ml); else m.textContent = '“' + r.last_commit.message + '”';
+          ld.appendChild(m);
+        }
+      } else ld.textContent = 'Unknown';
+      last.appendChild(ld);
+      dl.appendChild(last);
+
+      var rel = metric('Latest release');
+      var rd = h('dd');
+      if (r.latest_release && r.latest_release.tag) {
+        rd.appendChild(link(r.latest_release.tag, r.latest_release.url) || document.createTextNode(r.latest_release.tag));
+        if (r.latest_release.date) { var sm = h('span', 'small'); sm.appendChild(timeEl(r.latest_release.date)); rd.appendChild(sm); }
+      } else rd.textContent = 'No release yet';
+      rel.appendChild(rd);
+      dl.appendChild(rel);
+    }
+
+    if (p.stats && typeof p.stats.tested === 'number') {
+      var t = metric('Games tested');
+      var td = h('dd', 'mono', num(p.stats.tested));
+      var bits = [];
+      if (typeof p.stats.playable === 'number') bits.push(p.stats.playable + ' playable');
+      if (typeof p.stats.smooth === 'number') bits.push(p.stats.smooth + ' smooth');
+      if (bits.length) td.appendChild(h('span', 'small', bits.join(', ')));
+      t.appendChild(td);
+      dl.appendChild(t);
+    }
+    return dl;
+  }
+
+  function stepbar(level, key) {
+    var bar = h('div', 'stepbar');
+    bar.setAttribute('role', 'img');
+    bar.setAttribute('aria-label', 'Step ' + (level + 1) + ' of 6: ' + levelName(level));
+    for (var i = 0; i < 6; i++) {
+      var cell = h('div', 'sb' + (i <= level ? ' on' : '') + (i === level ? ' cur' : ''));
+      cell.setAttribute('data-l', String(i));
+      cell.style.setProperty('--i', String(i));
+      add(cell, h('i'), h('span', null, levelName(i)));
+      bar.appendChild(cell);
+    }
+    revealOnce(bar, key);
+    return bar;
+  }
+
+  /* technical figures a project publishes (hidden when there are none) */
+  function techFold(p) {
+    var list = Array.isArray(p.tech) ? p.tech.filter(function (t) { return t && t.label; }) : [];
+    if (!list.length) return null;
+    var d = h('details', 'tech');
+    d.appendChild(h('summary', null, 'Technical details (' + list.length + ')'));
+    var grid = h('div', 'tech-grid');
+    list.forEach(function (t) {
+      var item = h('div', 'tech-item');
+      item.appendChild(h('div', 'tech-label', t.label));
+      var hasTotal = typeof t.value === 'number' && typeof t.total === 'number' && t.total > 0;
+      var unit = t.unit ? (t.unit === '%' ? '%' : ' ' + t.unit) : '';
+      var val = typeof t.value === 'number' ? num(t.value) : String(t.value == null ? '–' : t.value);
+      item.appendChild(h('div', 'tech-val mono', hasTotal ? val + ' / ' + num(t.total) + unit : val + unit));
+      if (hasTotal) {
+        var m = h('div', 'tech-meter');
+        m.setAttribute('role', 'img');
+        m.setAttribute('aria-label', Math.round(t.value / t.total * 100) + ' percent');
+        var f = h('i');
+        f.style.width = Math.min(100, Math.max(0, t.value / t.total * 100)) + '%';
+        m.appendChild(f);
+        item.appendChild(m);
+      }
+      if (t.plain) item.appendChild(h('p', 'tech-plain', t.plain));
+      var foot = h('p', 'tech-src');
+      if (t.as_of) foot.appendChild(document.createTextNode('as of ' + absDate(t.as_of) + ' · '));
+      var sl = link('source', t.source);
+      if (sl) foot.appendChild(sl);
+      if (foot.firstChild) item.appendChild(foot);
+      grid.appendChild(item);
+    });
+    d.appendChild(grid);
+    return d;
+  }
+
+  /* ----- a project's full game list (built the first time its row is opened) ----- */
+
+  var FILTERS = [[5, 'Smooth'], [4, 'Playable'], [3, 'In-game'], [2, 'Starts games'], [1, 'Boots'], [0, 'Nothing yet']];
+
+  function projectRows(p) { var x = ix(); return x && x.byP[p.id] || []; }
+
+  function sortRows(rows, how) {
+    var a = rows.slice();
+    if (how === 'az') a.sort(function (x, y) { return x.title.localeCompare(y.title); });
+    else if (how === 'new') a.sort(function (x, y) { return String(y.date || '').localeCompare(String(x.date || '')) || x.title.localeCompare(y.title); });
+    else a.sort(function (x, y) { return (y.level - x.level) || (x.title.localeCompare(y.title)); });
+    return a;
+  }
+
+  function gameItem(g) {
+    var li = h('li', 'gitem');
+    li.appendChild(cover(g.title, 'sm'));
+    var body = h('div', 'gbody');
+    var top = h('div', 'gtop');
+    top.appendChild(h('strong', 'gtitle', g.title));
+    var sp = h('span', 'sp', gameStep(clampLevel(g.level)));
+    sp.setAttribute('data-l', String(clampLevel(g.level)));
+    top.appendChild(sp);
+    if (g.fps) top.appendChild(h('span', 'fps mono', g.fps + ' fps'));
+    body.appendChild(top);
+    if (g.notes) body.appendChild(h('p', 'gnotes', g.notes));
+    var meta = h('p', 'gmeta');
+    if (g.date) meta.appendChild(document.createTextNode(absDate(g.date)));
+    var sl = link('source', g.source);
+    if (sl) { if (meta.firstChild) meta.appendChild(document.createTextNode(' · ')); meta.appendChild(sl); }
+    if (meta.firstChild) body.appendChild(meta);
+    li.appendChild(body);
+    return li;
+  }
+
+  function buildPanel(r) {
+    var p = r.p, ui_ = r.ui, rows = projectRows(p);
+    var inner = r.panelIn;
+    inner.replaceChildren();
+    if (state.games === null) { inner.appendChild(msg('The game list could not be loaded right now.', true)); return; }
+    if (!rows.length) { inner.appendChild(msg('We have not listed any games for ' + p.name + ' yet.')); }
+    else {
+      // source note
+      var note = h('p', 'pnl-note');
+      note.appendChild(document.createTextNode('From ' + p.name + '’s own compatibility list · ' + rows.length.toLocaleString('en') + ' games'));
+      var asOf = (p.stats && p.stats.as_of) || (state.games && state.games.updated);
+      if (asOf) note.appendChild(document.createTextNode(' · as of ' + absDate(asOf)));
+      var sl = link('Open the list', p.stats && p.stats.source);
+      if (sl) { note.appendChild(document.createTextNode(' · ')); note.appendChild(sl); }
+      inner.appendChild(note);
+
+      var counts = [0, 0, 0, 0, 0, 0];
+      rows.forEach(function (g) { counts[clampLevel(g.level)]++; });
+
+      // stacked bar: how this project's games spread over the steps (each part filters the list)
+      var dist = h('div', 'dist');
+      dist.setAttribute('role', 'group');
+      dist.setAttribute('aria-label', 'Games by step. Choose a part to filter the list.');
+      var fbtns = [];
+      for (var lv = 0; lv <= 5; lv++) if (counts[lv]) {
+        var seg = h('button', 'dseg');
+        seg.type = 'button';
+        seg.setAttribute('data-l', String(lv));
+        seg.style.flexGrow = String(counts[lv]);
+        seg.title = gameStep(lv) + ': ' + counts[lv];
+        seg.setAttribute('aria-label', gameStep(lv) + ': ' + counts[lv] + ' games. Show only these.');
+        seg.setAttribute('aria-pressed', 'false');
+        seg.addEventListener('click', toggleFilter.bind(null, r, lv));
+        fbtns.push([lv, seg]);
+        dist.appendChild(seg);
+      }
+      inner.appendChild(dist);
+
+      // filter chips (they double as the legend)
+      var chips = h('div', 'fchips');
+      chips.setAttribute('role', 'group');
+      chips.setAttribute('aria-label', 'Filter by step');
+      var all = h('button', 'fc', 'All ' + rows.length.toLocaleString('en'));
+      all.type = 'button';
+      all.setAttribute('aria-pressed', 'true');
+      all.addEventListener('click', function () { ui_.lvl = -1; ui_.shown = 30; refreshList(r); });
+      chips.appendChild(all);
+      fbtns.push([-1, all]);
+      FILTERS.forEach(function (f) {
+        if (!counts[f[0]]) return;
+        var b = h('button', 'fc');
+        b.type = 'button';
+        b.setAttribute('data-l', String(f[0]));
+        b.setAttribute('aria-pressed', 'false');
+        b.appendChild(h('i', 'dot'));
+        b.appendChild(document.createTextNode(f[1] + ' ' + counts[f[0]].toLocaleString('en')));
+        b.addEventListener('click', toggleFilter.bind(null, r, f[0]));
+        fbtns.push([f[0], b]);
+        chips.appendChild(b);
+      });
+      inner.appendChild(chips);
+      r.fbtns = fbtns;
+
+      // search and sort
+      var ctl = h('div', 'pnl-ctl');
+      var sid = 'q-' + p.id, oid = 's-' + p.id;
+      var l1 = h('label', 'sr', 'Search ' + p.name + ' games'); l1.htmlFor = sid;
+      var q = h('input', 'gsearch');
+      attrs(q, { type: 'search', id: sid, placeholder: 'Search ' + rows.length.toLocaleString('en') + ' games…', autocomplete: 'off', spellcheck: 'false' });
+      q.value = ui_.q;
+      var timer = null;
+      q.addEventListener('input', function () {
+        clearTimeout(timer);
+        timer = setTimeout(function () { ui_.q = q.value.trim().toLowerCase(); ui_.shown = 30; refreshList(r); }, 120);
+      });
+      var l2 = h('label', 'sr', 'Sort the list'); l2.htmlFor = oid;
+      var sel = h('select', 'gsort'); sel.id = oid;
+      [['best', 'Best first'], ['az', 'A to Z'], ['new', 'Newest first']].forEach(function (o) {
+        var op = h('option', null, o[1]); op.value = o[0]; sel.appendChild(op);
+      });
+      sel.value = ui_.sort;
+      sel.addEventListener('change', function () { ui_.sort = sel.value; ui_.shown = 30; refreshList(r); });
+      add(ctl, l1, q, l2, sel);
+      inner.appendChild(ctl);
+
+      var cnt = h('p', 'pnl-count');
+      cnt.setAttribute('aria-live', 'polite');
+      var list = h('ul', 'glist');
+      var more = h('button', 'moreb', 'Show 30 more');
+      more.type = 'button';
+      more.addEventListener('click', function () { ui_.shown += 30; refreshList(r, true); });
+      add(inner, cnt, list, more);
+      r.cnt = cnt; r.list = list; r.more = more;
+      refreshList(r);
+    }
+    var tf = techFold(p);
+    if (tf) inner.appendChild(tf);
+  }
+
+  function toggleFilter(r, lv) {
+    r.ui.lvl = r.ui.lvl === lv ? -1 : lv;
+    r.ui.shown = 30;
+    refreshList(r);
+  }
+
+  function refreshList(r, keepScroll) {
+    var u = r.ui, rows = projectRows(r.p);
+    r.fbtns.forEach(function (f) { f[1].setAttribute('aria-pressed', String(f[0] === u.lvl)); });
+    var out = rows.filter(function (g) {
+      return (u.lvl < 0 || clampLevel(g.level) === u.lvl) && (!u.q || g.title.toLowerCase().indexOf(u.q) !== -1);
+    });
+    out = sortRows(out, u.sort);
+    var shown = out.slice(0, u.shown);
+    r.list.replaceChildren.apply(r.list, shown.map(gameItem));
+    var filtered = u.q || u.lvl >= 0;
+    if (!out.length) {
+      r.cnt.textContent = u.q ? 'No games match “' + u.q + '”. Try a shorter word or clear the filter.' : 'No games at this step yet.';
+    } else {
+      r.cnt.textContent = (filtered ? out.length.toLocaleString('en') + ' of ' + rows.length.toLocaleString('en') + ' games' : rows.length.toLocaleString('en') + ' games') +
+        (out.length > shown.length ? ', showing ' + shown.length : '');
+    }
+    r.more.hidden = out.length <= shown.length;
+    r.more.textContent = 'Show ' + Math.min(30, out.length - shown.length) + ' more';
+  }
+
+  function setOpen(r, open) {
+    r.open = open;
+    r.el.classList.toggle('open', open);
+    r.btn.setAttribute('aria-expanded', String(open));
+    r.panel.inert = !open;
+    r.btnText.textContent = open ? 'Hide the game list' : r.label;
+    if (open && !r.built) { r.built = true; buildPanel(r); }
+  }
+
+  function gamesLabel(p) {
+    var n = projectRows(p).length;
+    if (state.games === undefined) return 'Loading games…';
+    if (!n) return 'Game list';
+    return 'See all ' + n.toLocaleString('en') + ' games';
+  }
+
+  var rowEls = {};
+
+  function makeRow(p) {
+    var level = clampLevel(p.level);
+    var art = h('article', 'row');
+    art.setAttribute('data-level', String(level));
+    var hid = 'proj-' + p.id, pid = 'pnl-' + p.id;
+    art.id = p.id; // stable anchor, e.g. /#anyps5
+    art.setAttribute('aria-labelledby', hid);
+    var r = { p: p, el: art, ui: { lvl: -1, q: '', sort: 'best', shown: 30 }, open: false, built: false };
+
+    r.rank = h('div', 'row-rank mono');
+    art.appendChild(r.rank);
+
+    var head = h('div', 'row-head');
+    var nameLine = h('div', 'name-line');
+    r.logo = h('span', 'logo-slot');
+    var title = h('h3', null, p.name || 'Unnamed project');
+    title.id = hid;
+    add(nameLine, r.logo, title);
+    head.appendChild(nameLine);
+    head.appendChild(h('p', 'repo', p.repo || 'No official repository confirmed'));
+    var pills = h('ul', 'pills');
+    var isPort = p.kind === 'port-tool';
+    var kind = h('li', 'pill kind', isPort ? 'Port tool' : 'Emulator');
+    kind.title = isPort ? 'Rewrites a game so it runs on a PC.' : 'Pretends to be a PS5 on your PC.';
+    pills.appendChild(kind);
+    (Array.isArray(p.platforms) ? p.platforms : []).forEach(function (pl) { pills.appendChild(h('li', 'pill', pl)); });
+    if (p.active === false) pills.appendChild(h('li', 'pill inactive', 'Not active'));
+    head.appendChild(pills);
+    head.appendChild(h('p', 'kind-help', isPort ? 'Rewrites a game so it runs on a PC.' : 'Pretends to be a PS5 on your PC.'));
+    art.appendChild(head);
+
+    art.appendChild(add(h('div', 'row-result'), h('span', 'result-name', levelName(level)), h('span', 'result-count', 'Step ' + (level + 1) + ' of 6')));
+
+    var body = h('div', 'row-body');
+    body.appendChild(stepbar(level, 'bar-' + p.id));
+    if (p.status_text) body.appendChild(h('p', 'status', p.status_text));
+    r.metrics = h('div', 'metrics-slot');
+    body.appendChild(r.metrics);
+    if (p.watch_out) body.appendChild(add(h('p', 'warn'), h('strong', null, 'Watch out: '), document.createTextNode(p.watch_out)));
+    if (Array.isArray(p.official_links) && p.official_links.length) {
+      var ul = h('ul', 'btns');
+      p.official_links.forEach(function (l) {
+        var a = l && link(l.label || 'Link', l.url);
+        if (a) ul.appendChild(add(h('li'), a));
+      });
+      if (ul.children.length) { ul.setAttribute('aria-label', 'Official links for ' + p.name); body.appendChild(ul); }
+    }
+    if (p.how_it_works) {
+      var d = h('details', 'how');
+      d.appendChild(h('summary', null, 'How it works'));
+      d.appendChild(h('p', null, p.how_it_works));
+      body.appendChild(d);
+    }
+
+    // the expand control and the panel it opens
+    r.btn = h('button', 'expand');
+    r.btn.type = 'button';
+    attrs(r.btn, { 'aria-expanded': 'false', 'aria-controls': pid });
+    r.btnText = h('span', 'expand-text', 'Loading games…');
+    add(r.btn, r.btnText, h('span', 'chev'));
+    r.btn.querySelector('.chev').setAttribute('aria-hidden', 'true');
+    r.panel = h('div', 'panel');
+    r.panel.id = pid;
+    r.panel.inert = true;
+    r.panelIn = h('div', 'panel-in');
+    r.panel.appendChild(r.panelIn);
+    add(body, r.btn, r.panel);
+    art.appendChild(body);
+
+    r.btn.addEventListener('click', function () { setOpen(r, !r.open); });
+    // the whole top of the row opens it too (links and buttons keep their own job)
+    [r.rank, head, art.querySelector('.row-result')].forEach(function (z) {
+      z.addEventListener('click', function (e) { if (!e.target.closest('a, button, summary')) setOpen(r, !r.open); });
+    });
+    return r;
+  }
+
+  function fillRow(r) {
+    var p = r.p;
+    r.logo.replaceChildren(avatar(p, 'md'));
+    r.metrics.replaceChildren(metricsList(p));
+    r.label = gamesLabel(p);
+    if (!r.open) r.btnText.textContent = r.label;
+    var n = projectRows(p).length;
+    r.btn.disabled = state.games !== undefined && !n && state.games !== null && false;
+    if (r.built && r.gamesRef !== state.games) { buildPanel(r); }
+    r.gamesRef = state.games;
+  }
+
+  function renderRace() {
+    var host = $('race-body'), p = state.projects;
+    if (p === undefined) return;
+    if (p === null) { host.replaceChildren(msg('The list of projects could not be loaded right now. Please try again later.', true)); return; }
+    var list = ranked();
+    var els = list.map(function (x, i) {
+      var r = rowEls[x.id];
+      if (!r) r = rowEls[x.id] = makeRow(x);
+      r.rank.textContent = String(i + 1);
+      r.el.classList.toggle('first', i === 0);
+      fillRow(r);
+      return r.el;
+    });
+    var cur = Array.prototype.slice.call(host.children);
+    var same = cur.length === els.length && els.every(function (e, i) { return e === cur[i]; });
+    if (!same) host.replaceChildren.apply(host, els);
+  }
+
+  /* ---------- the six steps, explained ---------- */
+
+  function renderLadder() {
+    var host = $('ladder-body'), p = state.projects;
+    if (p === undefined) return;
+    if (p === null) { host.replaceChildren(h('li', 'msg err', 'The steps could not be loaded right now.')); return; }
+    var steps = p.ladder.slice().sort(function (a, b) { return a.level - b.level; });
+    host.replaceChildren.apply(host, steps.map(function (s) {
+      var li = h('li', 'rung');
+      li.setAttribute('data-level', String(s.level));
+      var bar = h('span', 'rung-bar');
+      bar.setAttribute('aria-hidden', 'true');
+      add(li, bar, h('div', 'rung-num', 'Step ' + (s.level + 1) + ' of 6'), h('div', 'rung-name', s.name), h('p', 'rung-plain', s.plain));
+      var here = p.projects.filter(function (x) { return clampLevel(x.level) === s.level; }).map(function (x) { return x.name; });
+      if (here.length) li.appendChild(h('p', 'rung-here', 'Right now: ' + here.join(', ')));
+      return li;
+    }));
+  }
+
+  /* ---------- game search (every game, every project) ---------- */
+
+  function stepChip(row) {
+    var lv = clampLevel(row.level);
+    var txt = projectName(row.project) + ' · ' + gameStep(lv) + (row.fps ? ' · ' + row.fps + ' fps' : '');
+    var a = link(txt, row.source, 'pchip');
+    if (!a) a = h('span', 'pchip', txt);
+    a.setAttribute('data-l', String(lv));
+    if (row.notes) a.title = row.notes;
+    return a;
+  }
+
+  function gameCard(t) {
+    var li = h('li', 'gcard');
+    li.appendChild(cover(t.title, 'lg'));
+    var b = h('div', 'gcard-b');
+    b.appendChild(h('h4', null, t.title));
+    var chips = h('div', 'pchips');
+    t.rows.slice().sort(function (a, c) { return c.level - a.level; }).forEach(function (r) { chips.appendChild(stepChip(r)); });
+    b.appendChild(chips);
+    li.appendChild(b);
+    return li;
+  }
+
+  function searchTitles(q) {
+    var toks = q.toLowerCase().split(/\s+/).filter(Boolean);
+    var hits = [];
+    ix().titles.forEach(function (t) {
+      for (var i = 0; i < toks.length; i++) if (t.lc.indexOf(toks[i]) === -1) return;
+      var score = t.lc.indexOf(toks[0]) === 0 ? 0 : (t.lc.indexOf(' ' + toks[0]) !== -1 ? 1 : 2);
+      hits.push({ t: t, s: score });
+    });
+    hits.sort(function (a, b) { return (a.s - b.s) || (b.t.best - a.t.best) || a.t.title.localeCompare(b.t.title); });
+    return hits.map(function (x) { return x.t; });
+  }
+
+  function promising() {
+    return ix().titles.slice().sort(function (a, b) {
+      return (b.best - a.best) || ((artId(b.title) ? 1 : 0) - (artId(a.title) ? 1 : 0)) || (b.rows.length - a.rows.length) || a.title.localeCompare(b.title);
+    }).slice(0, 12);
+  }
+
+  var gamesBuilt = false;
+  function renderGames() {
+    var host = $('games-body');
+    if (state.games === undefined) return;
+    if (state.games === null) { host.replaceChildren(msg('The game list could not be loaded right now. The rest of the page still works.', true)); gamesBuilt = false; return; }
+    if (!gamesBuilt) {
+      gamesBuilt = true;
+      host.replaceChildren();
+      var lab = h('label', 'sr', 'Search all games'); lab.htmlFor = 'gq';
+      var q = h('input', 'gsearch big');
+      attrs(q, { type: 'search', id: 'gq', placeholder: 'Type a game name, for example “Elden”…', autocomplete: 'off', spellcheck: 'false' });
+      q.value = ui.gq;
+      var timer = null;
+      q.addEventListener('input', function () {
+        clearTimeout(timer);
+        timer = setTimeout(function () { ui.gq = q.value.trim(); ui.gshown = 24; renderGames(); }, 140);
+      });
+      host.appendChild(h('div', 'gbar'));
+      host.firstChild.appendChild(lab); host.firstChild.appendChild(q);
+      var cnt = h('p', 'pnl-count'); cnt.id = 'gcount'; cnt.setAttribute('aria-live', 'polite');
+      var out = h('ul', 'gcards'); out.id = 'gout';
+      var more = h('button', 'moreb', 'Show more'); more.type = 'button'; more.id = 'gmore';
+      more.addEventListener('click', function () { ui.gshown += 24; renderGames(); });
+      add(host, h('h3', 'gh', ''), cnt, out, more);
+      host.querySelector('.gh').id = 'ghead';
+    }
+    var x = ix(), cnt2 = $('gcount'), out2 = $('gout'), more2 = $('gmore'), head = $('ghead');
+    var list, total = x.titles.length.toLocaleString('en');
+    if (!ui.gq) {
+      list = promising();
+      head.textContent = 'Most promising games';
+      cnt2.textContent = 'Searching across ' + total + ' games from every project. Here are the ones that get furthest today.';
+      more2.hidden = true;
+      out2.replaceChildren.apply(out2, list.map(gameCard));
+      return;
+    }
+    var all = searchTitles(ui.gq);
+    list = all.slice(0, ui.gshown);
+    head.textContent = 'Results';
+    cnt2.textContent = all.length ? all.length.toLocaleString('en') + ' game' + (all.length === 1 ? '' : 's') + ' match “' + ui.gq + '”, best first.' : 'No game matches “' + ui.gq + '”. It may not be on any project’s list yet. Try a shorter word.';
+    more2.hidden = all.length <= list.length;
+    out2.replaceChildren.apply(out2, list.map(gameCard));
+  }
+
+  /* ---------- jailbreak watch ---------- */
+
+  var JB = {
+    full: ['Full', 'Game backups can run', 'full'],
+    partial: ['Partial', 'Some access, no backups', 'partial'],
+    none: ['Nothing public', 'No public hack', 'none'],
+    claimed: ['Claimed', 'Announced, not proven or released', 'claimed']
+  };
+
+  function renderJailbreak() {
+    var host = $('jb-body'), f = state.firmware;
+    if (f === undefined) return;
+    if (f === null) { host.replaceChildren(msg('The jailbreak data could not be loaded right now. The rest of the page still works.', true)); return; }
+    var box = document.createDocumentFragment();
+    var top = h('div', 'jb-top');
+    top.appendChild(h('p', 'jb-explain', f.explainer || ''));
+    var lf = f.latest_firmware;
+    if (lf && lf.version) {
+      var card = h('div', 'jb-latest');
+      card.appendChild(h('span', 'label', 'Newest PS5 software'));
+      card.appendChild(h('strong', 'jb-ver mono', lf.version));
+      var meta = h('span', 'small');
+      if (lf.date) meta.appendChild(document.createTextNode('Released ' + absDate(lf.date)));
+      var sl = link('source', lf.source);
+      if (sl) { if (meta.firstChild) meta.appendChild(document.createTextNode(' · ')); meta.appendChild(sl); }
+      card.appendChild(meta);
+      top.appendChild(card);
+    }
+    box.appendChild(top);
+    if (f.summary) box.appendChild(h('p', 'jb-summary', f.summary));
+    var ol = h('ol', 'timeline');
+    ol.setAttribute('aria-label', 'PS5 software versions, newest first');
+    f.entries.forEach(function (e) {
+      var st = JB[e.status] || JB.none;
+      var li = h('li', 'tl-item');
+      li.setAttribute('data-st', st[2]);
+      var c = h('div', 'tl-card');
+      var row = h('div', 'tl-head');
+      row.appendChild(h('h3', 'tl-fw mono', e.firmware));
+      var b = h('span', 'badge', st[0]);
+      b.title = st[1];
+      row.appendChild(b);
+      if (e.confirmed === false) row.appendChild(h('span', 'badge unc', 'Unconfirmed'));
+      c.appendChild(row);
+      c.appendChild(h('p', 'tl-state', st[1]));
+      if (e.plain) c.appendChild(h('p', 'tl-plain', e.plain));
+      var m = h('p', 'tl-meta');
+      var bits = [];
+      if (e.exploit) bits.push('Exploit: ' + e.exploit);
+      if (e.date) bits.push(absDate(e.date));
+      m.appendChild(document.createTextNode(bits.join(' · ')));
+      var s2 = link('source', e.source);
+      if (s2) { if (bits.length) m.appendChild(document.createTextNode(' · ')); m.appendChild(s2); }
+      if (m.firstChild) c.appendChild(m);
+      li.appendChild(c);
+      ol.appendChild(li);
+    });
+    box.appendChild(ol);
+    host.replaceChildren(box);
+  }
+
+  /* ---------- news ---------- */
+
+  var TAGS = { milestone: 'Milestone', release: 'New release', jailbreak: 'Jailbreak', warning: 'Warning', industry: 'Industry' };
+
+  function renderNews() {
+    var host = $('news-body'), n = state.news;
+    if (n === undefined) return;
+    if (n === null) { host.replaceChildren(msg('The news could not be loaded right now. The rest of the page still works.', true)); return; }
+    var items = n.items.slice().sort(function (a, b) { return String(b.date).localeCompare(String(a.date)); });
+    var shown = ui.newsAll ? items : items.slice(0, 6);
+    var grid = h('ul', 'ncards');
+    shown.forEach(function (it) {
+      var li = h('li', 'ncard');
+      var top = h('div', 'n-top');
+      top.appendChild(h('span', 'tag', TAGS[it.tag] || 'News'));
+      top.lastChild.setAttribute('data-tag', it.tag || '');
+      var p = it.project ? project(it.project) : null;
+      if (p) top.appendChild(add(h('span', 'pchip2'), avatar(p, 'xs'), h('span', null, p.name)));
+      if (it.date) top.appendChild(h('span', 'n-date', absDate(it.date)));
+      li.appendChild(top);
+      li.appendChild(h('h3', null, it.title));
+      if (it.summary) li.appendChild(h('p', 'n-sum', it.summary));
+      var a = link('Read at ' + (it.source_name || 'the source'), it.source_url, 'n-read');
+      if (a) li.appendChild(a);
+      grid.appendChild(li);
+    });
+    var box = document.createDocumentFragment();
+    box.appendChild(grid);
+    if (items.length > 6) {
+      var b = h('button', 'moreb', ui.newsAll ? 'Show fewer' : 'Show all ' + items.length + ' news items');
+      b.type = 'button';
+      b.addEventListener('click', function () { ui.newsAll = !ui.newsAll; renderNews(); });
+      box.appendChild(b);
+    }
+    host.replaceChildren(box);
+  }
+
+  /* ---------- stay safe: official links straight from the data ---------- */
+
+  function renderSafe() {
+    var host = $('safe-links'), p = state.projects;
+    if (p === undefined) return;
+    if (p === null) { host.replaceChildren(msg('The official links could not be loaded right now. Please do not search for them; try this page again later.', true)); return; }
+    host.replaceChildren.apply(host, p.projects.map(function (x) {
+      var d = h('div', 'off');
+      var head = h('div', 'off-head');
+      add(head, avatar(x, 'sm'), h('h4', null, x.name));
+      d.appendChild(head);
+      var ul = h('ul', 'btns');
+      (x.official_links || []).forEach(function (l) {
+        var a = l && link(l.label || 'Link', l.url);
+        if (a) ul.appendChild(add(h('li'), a));
+      });
+      if (ul.children.length) d.appendChild(ul); else d.appendChild(h('p', 'muted', 'No official links confirmed.'));
+      if (x.watch_out) d.appendChild(h('p', 'off-warn', x.watch_out));
+      return d;
+    }));
+  }
+
+  /* ---------- footer ---------- */
+
+  function renderFooter() {
+    var s = state.site;
+    if (!s) return;
+    var c = s.creator || {};
+    var credit = $('foot-credit');
+    credit.replaceChildren();
+    var parts = [];
+    var me = link(c.name || 'the author', c.github);
+    parts.push(me ? add(h('span'), document.createTextNode((c.role || 'Built by') + ' '), me) : null);
+    parts.push(link(c.studio_name || 'Studio', c.studio_url));
+    parts.push(link('Open source on GitHub', s.repo_url));
+    parts.filter(Boolean).forEach(function (n, i) {
+      if (i) credit.appendChild(h('span', 'dot', '·'));
+      credit.appendChild(n);
+    });
+    $('foot-license').textContent = 'Code: ' + (s.license_code || 'MIT') + ' · Data: ' + (s.license_data || 'CC BY 4.0');
+    var data = $('foot-data');
+    data.replaceChildren('Raw data: ');
+    FILES.forEach(function (f, i) {
+      var a = h('a', null, f + '.json');
+      a.href = 'data/' + f + '.json';
+      if (i) data.appendChild(h('span', 'dot', '·'));
+      data.appendChild(a);
+    });
+  }
+
+  /* ---------- main ---------- */
+
+  function renderAll() {
+    safe(null, renderUpdated);
+    safe(null, renderHero);
+    safe(null, renderNow);
+    safe($('track'), renderTrack);
+    safe($('race-body'), renderRace);
+    safe($('ladder-body'), renderLadder);
+    safe($('games-body'), renderGames);
+    safe($('jb-body'), renderJailbreak);
+    safe($('news-body'), renderNews);
+    safe($('safe-links'), renderSafe);
+  }
+
+  var queued = false;
+  function schedule() {
+    if (queued) return;
+    queued = true;
+    setTimeout(function () { queued = false; renderAll(); }, 30);
+  }
+
+  // The top bar turns into a compact dark bar once the white hero is scrolled away.
+  function setupNav() {
+    if (!io) return;
+    var bar = $('site-top');
+    new IntersectionObserver(function (e) { bar.classList.toggle('compact', !e[0].isIntersecting); }, { rootMargin: '-72px 0px 0px 0px' }).observe($('top'));
+  }
+
+  function start() {
+    renderFooter();
+    setupNav();
+    FILES.forEach(function (name) {
+      loadData(name).then(function (d) { state[name] = d; }, function (e) {
+        if (window.console) console.warn('Could not load ' + name, e);
+        state[name] = null;
+      }).then(schedule);
+    });
+    setInterval(refreshTimes, 60000);
+  }
+
+  fetchJSON('data/site.json').then(function (s) { state.site = s; }, function () { state.site = null; }).then(start);
+})();

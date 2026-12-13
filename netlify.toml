@@ -1,0 +1,36 @@
+# Netlify: static site served from site/ (no build step yet; v1.1 adds tools/build-pages.mjs).
+[build]
+  publish = "site"
+  # Skip a deploy when a push changes nothing but the scout's github.json
+  # (the page loads that file live from GitHub). Exit 0 = skip. The first
+  # deploy has CACHED_COMMIT_REF == COMMIT_REF, so it always builds.
+  ignore = "[ \"$CACHED_COMMIT_REF\" != \"$COMMIT_REF\" ] && git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)site/data/github.json'"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "DENY"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), interest-cohort=()"
+    Strict-Transport-Security = "max-age=31536000"
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+# Assets have no hashed names, so cache them briefly.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, must-revalidate"
+
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Cache-Control = "public, max-age=300, must-revalidate"
+    Access-Control-Allow-Origin = "*"
+
+# www -> apex
+[[redirects]]
+  from = "https://www.ps5watcher.com/*"
+  to = "https://ps5watcher.com/:splat"
+  status = 301
+  force = true

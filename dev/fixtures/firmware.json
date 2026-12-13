@@ -1,0 +1,12 @@
+{
+  "updated": "2026-12-12",
+  "explainer": "SAMPLE. A jailbreak lets people run their own code on a PS5. For PC play it matters because games have to be copied off a hacked console first.",
+  "latest_firmware": { "version": "14.40", "date": "2026-12-03", "source": "https://example.com/fw" },
+  "summary": "SAMPLE: consoles on old software can be fully hacked. Newer ones cannot.",
+  "entries": [
+    { "firmware": "14.00 and newer", "status": "none", "exploit": null, "date": null, "plain": "No public hack.", "confirmed": true, "source": "https://example.com/fw/1" },
+    { "firmware": "13.20 to 13.99", "status": "claimed", "exploit": "Rumoured exploit", "date": "2026-11-28", "plain": "Someone says they have a hack. Nothing proven.", "confirmed": false, "source": "https://example.com/fw/2" },
+    { "firmware": "12.01 to 13.19", "status": "partial", "exploit": "SampleKit", "date": "2026-10-05", "plain": "Some access, but you cannot copy games yet.", "confirmed": true, "source": "https://example.com/fw/3" },
+    { "firmware": "up to 12.00", "status": "full", "exploit": "SampleChain", "date": "2026-09-10", "plain": "Game backups can be made.", "confirmed": true, "source": "https://example.com/fw/4" }
+  ]
+}

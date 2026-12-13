@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://raw.githubusercontent.com; img-src 'self' data: https://cdn.cloudflare.steamstatic.com https://avatars.githubusercontent.com; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<title>PS5 Watcher: PS5 games on PC yet? Emulator &amp; port tracker</title>
+<meta name="description" content="Can you play PS5 games on PC yet? Track SharpEmu, KytyPS5, AnyPS5 and RPCSX, see which games work, and follow the PS5 jailbreak watch. Plain English.">
+<link rel="canonical" href="https://ps5watcher.com/">
+<meta name="theme-color" content="#eef1f5">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PS5 Watcher">
+<meta property="og:title" content="PS5 Watcher: Can you play PS5 games on PC?">
+<meta property="og:description" content="A free tracker for every PS5 emulator and port tool: SharpEmu, KytyPS5, AnyPS5, RPCSX. Which games work, how far each project is, and the jailbreak status.">
+<meta property="og:url" content="https://ps5watcher.com/">
+<meta property="og:image" content="https://ps5watcher.com/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PS5 Watcher: Can you play PS5 games on PC?">
+<meta name="twitter:description" content="A free tracker for every PS5 emulator and port tool: which games work, how far each project is, and the jailbreak status.">
+<meta name="twitter:image" content="https://ps5watcher.com/assets/img/og.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/app.js" defer></script>
+<!-- Structured data (not executed). dateModified: static for now, the build step will fill it from the newest data date. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://ps5watcher.com/#website",
+      "name": "PS5 Watcher",
+      "url": "https://ps5watcher.com/",
+      "description": "A free, fan-made tracker for every way of playing PS5 games on a PC: emulators (SharpEmu, KytyPS5, RPCSX), the AnyPS5 port tool and the PS5 jailbreak scene, in plain English.",
+      "inLanguage": "en",
+      "dateModified": "2026-12-13",
+      "publisher": { "@id": "https://ps5watcher.com/#studio" },
+      "author": { "@id": "https://ps5watcher.com/#creator" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://ps5watcher.com/#webpage",
+      "url": "https://ps5watcher.com/",
+      "name": "PS5 Watcher: Can you play PS5 games on PC?",
+      "isPartOf": { "@id": "https://ps5watcher.com/#website" },
+      "dateModified": "2026-12-13"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ps5watcher.com/#studio",
+      "name": "Novarex Studios",
+      "url": "https://novarexstudios.com"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ps5watcher.com/#creator",
+      "name": "Abhishek",
+      "sameAs": ["https://github.com/abhishekpawan"],
+      "worksFor": { "@id": "https://ps5watcher.com/#studio" }
+    },
+    {
+      "@type": "Dataset",
+      "name": "PS5 Watcher: PS5-on-PC emulator and port tracker data",
+      "description": "Sourced, plain-English data on every project that runs PS5 games on a PC: how far each emulator and port tool has got, per-game compatibility ratings from each project's own list, GitHub activity, PS5 jailbreak status by firmware version, and news.",
+      "url": "https://ps5watcher.com/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "keywords": ["PS5 emulator", "PS5 games on PC", "PS5 port tool", "SharpEmu", "KytyPS5", "AnyPS5", "RPCSX", "PS5 jailbreak", "game compatibility"],
+      "dateModified": "2026-12-13",
+      "creator": { "@id": "https://ps5watcher.com/#creator" },
+      "publisher": { "@id": "https://ps5watcher.com/#studio" },
+      "distribution": [
+        { "@type": "DataDownload", "name": "Projects and ladder", "encodingFormat": "application/json", "contentUrl": "https://ps5watcher.com/data/projects.json" },
+        { "@type": "DataDownload", "name": "Game compatibility", "encodingFormat": "application/json", "contentUrl": "https://ps5watcher.com/data/games.json" },
+        { "@type": "DataDownload", "name": "PS5 jailbreak status by firmware", "encodingFormat": "application/json", "contentUrl": "https://ps5watcher.com/data/firmware.json" },
+        { "@type": "DataDownload", "name": "News", "encodingFormat": "application/json", "contentUrl": "https://ps5watcher.com/data/news.json" },
+        { "@type": "DataDownload", "name": "GitHub activity", "encodingFormat": "application/json", "contentUrl": "https://ps5watcher.com/data/github.json" }
+      ]
+    }
+  ]
+}
+</script>
+<!-- FAQ structured data: the questions and answers must match the visible FAQ below word for word. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is a PS5 emulator?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An emulator is a program that makes your PC act like a different machine, so software made for that machine can run on your PC. A PS5 emulator pretends to be the console's chips and system software. It is very hard to build, because the PS5 is a custom, locked-down computer and every part has to be copied exactly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a port tool, and how is it different from an emulator?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A port tool takes one game and converts it so it runs directly on Windows or Linux, without a pretend console. An emulator tries to run many games on one pretend PS5. Port tools need work for each game; emulators aim to work for all of them. AnyPS5 is the port tool we track. SharpEmu, KytyPS5 and RPCSX are emulators."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does it take years?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Because the PS5 is a custom, locked-down computer and almost nothing is published about how it works. It has its own processor design, graphics chip and system software. Developers have to find out by testing, then rebuild every part so that thousands of different games behave correctly. Emulators for earlier consoles also took years, so slow progress is normal. That is not a promise of how long this one will take."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a PS5 to play PS5 games on a PC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In practice, yes. These projects need the game files, which have to be copied from a console you own, and only a hacked (jailbroken) PS5 allows that. Consoles on newer system software cannot be hacked in public today: see the jailbreak section above. Hacking a console can also get it banned from PlayStation online services. We do not link to any jailbreak, firmware or game files."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it legal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Emulators are generally legal to make and use in many countries, but downloading games you do not own is not. This is general information, not legal advice. Copying a game you own can still break the law in some countries, because it can involve getting around copy protection. Laws differ, so check the rules where you live."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will it run on my PC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends, and it is early days. Most of these projects need a strong, modern PC with a recent graphics card, and many games still fail to start or run slowly. Check the project's own page and its game list for the game you want before you try anything. We do not yet estimate speed for your PC."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will GTA 6 run on a PS5 emulator?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No project we track lists GTA 6 as working. Be careful: websites and videos that offer \"GTA 6 on PC\", or a download for it, are scams or malware bait. We never link to them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When will PS5 games be ready to play on PC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nobody knows. It could take years, and some games may never run well. The GitHub numbers here update by themselves every few hours, and we check the game lists and news by hand every week, so you can check back to see how things move."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="top" id="site-top">
+  <div class="wrap top-row">
+    <a class="brand" href="#top" aria-label="PS5 Watcher, back to top">
+      <svg class="brand-mark" viewBox="0 0 28 20" width="28" height="20" aria-hidden="true" focusable="false">
+        <rect x="0" y="14" width="4" height="6" rx="2"/>
+        <rect x="6" y="11" width="4" height="9" rx="2"/>
+        <rect x="12" y="7" width="4" height="13" rx="2"/>
+        <rect x="18" y="3" width="4" height="17" rx="2"/>
+        <rect x="24" y="0" width="4" height="20" rx="2" class="lit"/>
+      </svg>
+      <span class="brand-name">PS5 Watcher</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#race">The race</a>
+      <a href="#games">Games</a>
+      <a href="#jailbreak">Jailbreak</a>
+      <a href="#news">News</a>
+      <a href="#safe">Stay safe</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <p class="updated"><span class="status-dot" aria-hidden="true"></span><span id="updated">Loading…</span></p>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="shell" id="top" aria-labelledby="hero-h">
+    <svg class="shell-art" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="sa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3e8ef"/></linearGradient>
+        <linearGradient id="sb" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dde3ea"/></linearGradient>
+      </defs>
+      <path class="art-a" fill="url(#sa)" d="M1440 0V560C1250 610 1060 470 990 290C940 160 830 50 690 0Z"/>
+      <path class="art-b" fill="url(#sb)" d="M0 260C170 290 290 500 520 560C710 610 790 720 850 900H0Z"/>
+      <path class="art-line" fill="none" stroke="#ffffff" stroke-width="3" d="M1440 580C1240 640 1040 500 960 300"/>
+    </svg>
+
+    <div class="wrap shell-in">
+      <div id="hero-body" class="hero-grid">
+        <div class="hero-text">
+          <h1 id="hero-h"><span id="hero-q">Can you play PS5 games on a PC yet?</span> <span class="hero-a" id="hero-a">Loading…</span></h1>
+          <p class="hero-detail" id="hero-detail">Loading the latest answer…</p>
+          <p class="hero-short"><strong>In short:</strong> As of <span id="short-date">13 December 2026</span>, no PS5 emulator runs most PS5 games on a PC; SharpEmu, KytyPS5 and AnyPS5 run some smaller games, and only consoles on firmware 13.60 or older have a public jailbreak that can copy games.</p>
+          <p class="hero-intro">PS5 Watcher tracks every way of playing PS5 games on a PC: the emulators SharpEmu, KytyPS5 and RPCSX, the AnyPS5 port tool, and the PS5 jailbreak scene that makes game copies possible. The numbers come from each project's own public pages and GitHub, and are explained in plain English.</p>
+          <noscript><p class="noscript">This page needs JavaScript to show the live numbers, game lists and news. The explanations on it still work.</p></noscript>
+        </div>
+
+        <aside class="now" aria-labelledby="now-h">
+          <h2 id="now-h" class="now-title">Right now</h2>
+          <dl class="now-list" aria-live="polite">
+            <div class="now-row"><dt>Leading project</dt><dd id="now-lead"><span class="skel w60"></span></dd></div>
+            <div class="now-row"><dt>Best game result</dt><dd id="now-game"><span class="skel w80"></span></dd></div>
+            <div class="now-row"><dt>Jailbreak</dt><dd id="now-jb"><span class="skel w70"></span></dd></div>
+          </dl>
+        </aside>
+      </div>
+
+      <section class="glance" id="glance" aria-labelledby="glance-h">
+        <h2 id="glance-h" class="sr">The race at a glance</h2>
+        <div class="glance-top">
+          <div class="progress-block">
+            <p class="label">Overall progress</p>
+            <p class="big-pct"><span id="progress-num" class="mono">–</span><span class="pct" aria-hidden="true">%</span></p>
+            <div class="progress" id="progress" role="progressbar" aria-label="Overall progress towards PS5 games working well on PC" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <p class="progress-expl" id="progress-expl">Loading…</p>
+            <details class="how-count">
+              <summary>How we count</summary>
+              <p>Every project and every game is placed on six steps, from "Started" to "Smooth". The ratings come from each project's own public compatibility list. They are reports from testers, not lab tests. A game counts once, at the best step any project reaches with it. The big percentage and its note are written in our open data files (linked in the footer), so you can check them.</p>
+              <p id="how-count-extra"></p>
+            </details>
+          </div>
+
+          <div class="track-block">
+            <p class="label">Where each project is on the six steps</p>
+            <ol class="track" id="track" aria-label="The six steps, with each project at its step"><li class="step"><span class="skel w90"></span></li></ol>
+          </div>
+        </div>
+
+        <ul class="tiles" id="counters" aria-label="Game counts">
+          <li class="tile"><span class="tile-num mono" id="cnt-start">–</span><span class="tile-label">games that start</span><span class="tile-sub">reach a title screen or further</span></li>
+          <li class="tile"><span class="tile-num mono" id="cnt-play">–</span><span class="tile-label">games you can play</span><span class="tile-sub">played through, with some issues</span></li>
+          <li class="tile"><span class="tile-num mono" id="cnt-smooth">–</span><span class="tile-label">games that run smooth</span><span class="tile-sub">60 frames per second (fps)</span></li>
+        </ul>
+        <p class="tile-total" id="counter-total">Loading the latest numbers…</p>
+      </section>
+    </div>
+  </section>
+
+  <section class="block" id="race" aria-labelledby="race-h">
+    <div class="wrap">
+      <p class="eyebrow">The race</p>
+      <h2 id="race-h">PS5 emulators and port tools, compared</h2>
+      <p class="lede">There is more than one way to play PS5 games on a PC. An <strong>emulator</strong> pretends to be a whole PS5 inside your PC. A <strong>port tool</strong> rewrites one game so it runs on a PC without a pretend console. They are ranked by how far each one has got, then by how many games are playable, then by GitHub stars. Open a project to see every game on its list.</p>
+      <div id="race-body" class="rows">
+        <div class="row skel-row" aria-hidden="true"><span class="skel w40"></span><span class="skel w90"></span><span class="skel w70"></span></div>
+        <div class="row skel-row" aria-hidden="true"><span class="skel w40"></span><span class="skel w90"></span><span class="skel w70"></span></div>
+        <div class="row skel-row" aria-hidden="true"><span class="skel w40"></span><span class="skel w90"></span><span class="skel w70"></span></div>
+      </div>
+      <p class="fineprint">A "code change" is one small update that a developer saves to the project. More changes means more people are working on it. It does not mean the project is closer to done.</p>
+    </div>
+  </section>
+
+  <section class="block" id="ladder" aria-labelledby="ladder-h">
+    <div class="wrap">
+      <p class="eyebrow">The steps</p>
+      <h2 id="ladder-h">How far along is a PS5 emulator? The six steps</h2>
+      <p class="lede">Every project and game gets one of these steps. Each step is a real jump. "Boots" does not mean "playable".</p>
+      <ol id="ladder-body" class="ladder"><li class="msg">Loading the six steps…</li></ol>
+    </div>
+  </section>
+
+  <section class="block" id="games" aria-labelledby="games-h">
+    <div class="wrap">
+      <p class="eyebrow">Game list</p>
+      <h2 id="games-h">Which PS5 games work on PC</h2>
+      <p class="lede">Search a game to see how far each project gets with it. Ratings come from each project's own public list and are reports from testers.</p>
+      <div id="games-body" class="games-box"><div class="skel-box"><span class="skel w60"></span></div></div>
+    </div>
+  </section>
+
+  <section class="block" id="jailbreak" aria-labelledby="jb-h">
+    <div class="wrap">
+      <p class="eyebrow">Jailbreak watch</p>
+      <h2 id="jb-h">PS5 jailbreak status by firmware</h2>
+      <div id="jb-body" class="jb-box"><div class="skel-box"><span class="skel w60"></span></div></div>
+    </div>
+  </section>
+
+  <section class="block" id="news" aria-labelledby="news-h">
+    <div class="wrap">
+      <p class="eyebrow">What changed</p>
+      <h2 id="news-h">Latest PS5 emulation news</h2>
+      <div id="news-body" class="news-box"><div class="skel-box"><span class="skel w60"></span></div></div>
+    </div>
+  </section>
+
+  <section class="block" id="safe" aria-labelledby="safe-h">
+    <div class="wrap">
+      <p class="eyebrow">Stay safe</p>
+      <h2 id="safe-h">Stay safe: fake PS5 emulator downloads</h2>
+      <div class="safe-card">
+        <h3>Fake copies are spreading malware</h3>
+        <p>Fake copies of AnyPS5 and KytyPS5 on GitHub have been used to spread password-stealing malware. Other sites that borrow a project's name are not official either.</p>
+        <ul>
+          <li>Only use the official links listed below, or the ones on the project's own GitHub page.</li>
+          <li>Be careful with search ads, videos that say "download" and sites that promise free games with an emulator.</li>
+          <li>Never run a program that asks you to turn off your antivirus.</li>
+          <li>This site never links to game files, firmware, keys or "download the PS5 emulator" sites. If a site offers them, leave.</li>
+        </ul>
+      </div>
+      <h3 class="sub-h">Official links, straight from our data</h3>
+      <div id="safe-links" class="offs"><div class="skel-box"><span class="skel w60"></span></div></div>
+    </div>
+  </section>
+
+  <section class="block" id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <p class="eyebrow">FAQ</p>
+      <h2 id="faq-h">PS5 on PC: questions and answers</h2>
+      <div class="faq">
+        <details class="faq-item">
+          <summary>What is a PS5 emulator?</summary>
+          <p>An emulator is a program that makes your PC act like a different machine, so software made for that machine can run on your PC. A PS5 emulator pretends to be the console's chips and system software. It is very hard to build, because the PS5 is a custom, locked-down computer and every part has to be copied exactly.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What is a port tool, and how is it different from an emulator?</summary>
+          <p>A port tool takes one game and converts it so it runs directly on Windows or Linux, without a pretend console. An emulator tries to run many games on one pretend PS5. Port tools need work for each game; emulators aim to work for all of them. AnyPS5 is the port tool we track. SharpEmu, KytyPS5 and RPCSX are emulators.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Why does it take years?</summary>
+          <p>Because the PS5 is a custom, locked-down computer and almost nothing is published about how it works. It has its own processor design, graphics chip and system software. Developers have to find out by testing, then rebuild every part so that thousands of different games behave correctly. Emulators for earlier consoles also took years, so slow progress is normal. That is not a promise of how long this one will take.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do I need a PS5 to play PS5 games on a PC?</summary>
+          <p>In practice, yes. These projects need the game files, which have to be copied from a console you own, and only a hacked (jailbroken) PS5 allows that. Consoles on newer system software cannot be hacked in public today: see the jailbreak section above. Hacking a console can also get it banned from PlayStation online services. We do not link to any jailbreak, firmware or game files.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is it legal?</summary>
+          <p>Emulators are generally legal to make and use in many countries, but downloading games you do not own is not. This is general information, not legal advice. Copying a game you own can still break the law in some countries, because it can involve getting around copy protection. Laws differ, so check the rules where you live.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Will it run on my PC?</summary>
+          <p>It depends, and it is early days. Most of these projects need a strong, modern PC with a recent graphics card, and many games still fail to start or run slowly. Check the project's own page and its game list for the game you want before you try anything. We do not yet estimate speed for your PC.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Will GTA 6 run on a PS5 emulator?</summary>
+          <p>No project we track lists GTA 6 as working. Be careful: websites and videos that offer &quot;GTA 6 on PC&quot;, or a download for it, are scams or malware bait. We never link to them.</p>
+        </details>
+        <details class="faq-item">
+          <summary>When will PS5 games be ready to play on PC?</summary>
+          <p>Nobody knows. It could take years, and some games may never run well. The GitHub numbers here update by themselves every few hours, and we check the game lists and news by hand every week, so you can check back to see how things move.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block about" id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <p class="eyebrow">About</p>
+      <h2 id="about-h">About this tracker</h2>
+      <div class="about-grid">
+        <div>
+          <h3>Who runs it</h3>
+          <p>PS5 Watcher is a free, fan-made, open-source site built by Abhishek at Novarex Studios. It has no ads and is not paid for by any project.</p>
+        </div>
+        <div>
+          <h3>Where the data comes from</h3>
+          <p>Game ratings come from each project's own public compatibility list. GitHub activity is read from GitHub's public API every 3 hours by a bot. News and jailbreak status are reviewed by hand.</p>
+        </div>
+        <div>
+          <h3>How we rate</h3>
+          <p>Six steps: Started, Boots, Starts games, In-game, Playable, Smooth. A game counts once, at the best step any project reaches with it.</p>
+        </div>
+        <div>
+          <h3>Our rules</h3>
+          <p>Every fact has a source link, and a claim from only one outlet is marked unconfirmed. We never host or link game files, firmware, keys or emulator download sites.</p>
+        </div>
+        <div>
+          <h3>Found a mistake?</h3>
+          <p><a href="https://github.com/abhishekpawan/ps5watcher/issues" rel="noopener noreferrer">Open an issue on GitHub</a> with the correction and a source. The data is free to reuse under CC BY 4.0 with a link back.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot" id="footer">
+  <div class="wrap">
+    <p class="foot-line" id="foot-credit">PS5 Watcher</p>
+    <p class="foot-line muted" id="foot-license"></p>
+    <p class="foot-line muted" id="foot-data"></p>
+    <p class="disclaimer">Fan-made. Not affiliated with or endorsed by Sony Interactive Entertainment or any project listed. We never host or link game files, firmware or keys.</p>
+  </div>
+</footer>
+
+</body>
+</html>

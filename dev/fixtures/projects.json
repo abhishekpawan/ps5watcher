@@ -1,0 +1,257 @@
+{
+  "updated": "2026-12-12",
+  "headline": {
+    "question": "Can you play PS5 games on a PC yet?",
+    "answer": "Barely.",
+    "detail": "SAMPLE DATA. A few games can be played from start to finish on one tool, but most still crash or run far too slowly. You also need games copied from a hacked console, and that is only possible on old console software.",
+    "overall_progress": 12,
+    "progress_explainer": "100% means most PS5 games play well on a mid-range gaming PC; SAMPLE: today about 12% of the games we track are playable."
+  },
+  "ladder": [
+    {
+      "level": 0,
+      "name": "Started",
+      "plain": "Code exists, but nothing runs yet."
+    },
+    {
+      "level": 1,
+      "name": "Boots",
+      "plain": "The PS5 system software or menus start. No games yet."
+    },
+    {
+      "level": 2,
+      "name": "Starts games",
+      "plain": "Games reach a logo or a title screen."
+    },
+    {
+      "level": 3,
+      "name": "In-game",
+      "plain": "You can move around in a game, but with bad glitches or very low speed."
+    },
+    {
+      "level": 4,
+      "name": "Playable",
+      "plain": "Games can be played through, with some issues."
+    },
+    {
+      "level": 5,
+      "name": "Smooth",
+      "plain": "Plays well at 60 frames per second (fps) on a normal gaming PC."
+    }
+  ],
+  "projects": [
+    {
+      "id": "sampleemu",
+      "name": "SampleEmu",
+      "kind": "emulator",
+      "tagline": "SAMPLE: the furthest along, and the only one with a public list of tested games.",
+      "how_it_works": "It pretends to be a PS5 inside your PC. The game thinks it is on a console. It is a lot of work, because the PC has to copy every part of the console.",
+      "repo": "sample/sampleemu",
+      "official_links": [
+        {
+          "label": "GitHub",
+          "url": "https://example.com/sampleemu"
+        },
+        {
+          "label": "Compatibility list",
+          "url": "https://example.com/sampleemu/list"
+        }
+      ],
+      "level": 4,
+      "status_text": "A handful of games can be played through. Most of the rest only reach menus.",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "license": "GPL-2.0",
+      "started": "2025",
+      "stats": {
+        "tested": 55,
+        "in_game": 12,
+        "playable": 7,
+        "smooth": 6,
+        "as_of": "2026-09-25",
+        "source": "https://example.com/sampleemu/stats"
+      },
+      "milestones": [
+        {
+          "date": "2026-07-15",
+          "text": "First public version.",
+          "source": "https://example.com/m1"
+        }
+      ],
+      "watch_out": null,
+      "active": true,
+      "tech": [
+        {
+          "label": "GPU shader instructions translated",
+          "value": 512,
+          "total": 512,
+          "unit": null,
+          "plain": "How much of the PS5 graphics chip's instruction set it understands. SAMPLE.",
+          "as_of": "2026-10-10",
+          "source": "https://example.com/t1"
+        },
+        {
+          "label": "System functions implemented",
+          "value": 3100,
+          "total": 7000,
+          "unit": null,
+          "plain": "The console's built-in helper functions that games call. SAMPLE.",
+          "as_of": "2026-10-10",
+          "source": "https://example.com/t2"
+        },
+        {
+          "label": "Graphics backend",
+          "value": "Vulkan",
+          "total": null,
+          "unit": null,
+          "plain": "The graphics technology it draws with. SAMPLE.",
+          "as_of": "2026-10-10",
+          "source": "https://example.com/t3"
+        },
+        {
+          "label": "Audio coverage",
+          "value": 42,
+          "total": 100,
+          "unit": "%",
+          "plain": "Sound features that work. SAMPLE.",
+          "as_of": "2026-09-01",
+          "source": "https://example.com/t4"
+        }
+      ]
+    },
+    {
+      "id": "demoemu",
+      "name": "DemoEmu",
+      "kind": "emulator",
+      "tagline": "SAMPLE: a cross-platform emulator that runs some games in-game with bad glitches.",
+      "how_it_works": "It also pretends to be a PS5, but it started from an older PlayStation emulator and keeps adding PS5 parts.",
+      "repo": "sample/demoemu",
+      "official_links": [
+        {
+          "label": "GitHub",
+          "url": "https://example.com/demoemu"
+        },
+        {
+          "label": "Official site",
+          "url": "https://example.com/demoemu/site"
+        },
+        {
+          "label": "Chat server",
+          "url": "https://example.com/demoemu/chat"
+        }
+      ],
+      "level": 3,
+      "status_text": "A few games let you walk around, with heavy glitches and low speed.",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS (experimental)"
+      ],
+      "license": "MIT",
+      "started": "2024",
+      "stats": {
+        "tested": 20,
+        "in_game": 3,
+        "playable": 0,
+        "smooth": 0,
+        "as_of": "2026-11-02",
+        "source": "https://example.com/demoemu/stats"
+      },
+      "milestones": [],
+      "watch_out": "SAMPLE WARNING: fake copies of this project have spread password-stealing malware. Only use the links on this card.",
+      "active": true,
+      "tech": [
+        {
+          "label": "Renderer",
+          "value": "OpenGL",
+          "total": null,
+          "unit": null,
+          "plain": "SAMPLE: how it draws.",
+          "as_of": "2026-11-02",
+          "source": "https://example.com/t5"
+        }
+      ]
+    },
+    {
+      "id": "testemu",
+      "name": "TestEmu",
+      "kind": "emulator",
+      "tagline": "SAMPLE: reaches title screens on a few games. Its GitHub data failed to load.",
+      "how_it_works": "An emulator aimed at Android phones and PCs. It is early.",
+      "repo": "sample/testemu",
+      "official_links": [
+        {
+          "label": "GitHub",
+          "url": "https://example.com/testemu"
+        }
+      ],
+      "level": 2,
+      "status_text": "Some games reach a title screen, then stop.",
+      "platforms": [
+        "Linux",
+        "Android"
+      ],
+      "license": "GPL-3.0",
+      "started": "2025",
+      "stats": null,
+      "milestones": [],
+      "watch_out": null,
+      "active": true,
+      "tech": []
+    },
+    {
+      "id": "portkit",
+      "name": "PortKit",
+      "kind": "port-tool",
+      "tagline": "SAMPLE: converts a game into a Windows program instead of pretending to be a console.",
+      "how_it_works": "Instead of copying the whole console, it rewrites one game so it runs on PC. Each game needs its own work. It has no releases yet.",
+      "repo": "sample/portkit",
+      "official_links": [
+        {
+          "label": "GitHub",
+          "url": "https://example.com/portkit"
+        }
+      ],
+      "level": 1,
+      "status_text": "Boots a test program. No real games yet.",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "Apache-2.0",
+      "started": "2026",
+      "stats": {
+        "tested": null,
+        "in_game": null,
+        "playable": null,
+        "smooth": null,
+        "as_of": null,
+        "source": null
+      },
+      "milestones": [],
+      "watch_out": null,
+      "active": true,
+      "tech": []
+    },
+    {
+      "id": "ghostemu",
+      "name": "GhostEmu",
+      "kind": "emulator",
+      "tagline": "SAMPLE: talked about online, but we found no official code.",
+      "how_it_works": "People say it exists. We could not confirm any official project, so we do not track code for it.",
+      "repo": null,
+      "official_links": [],
+      "level": 0,
+      "status_text": "Nothing public to check.",
+      "platforms": [],
+      "license": null,
+      "started": null,
+      "stats": null,
+      "milestones": [],
+      "watch_out": null,
+      "active": false,
+      "tech": []
+    }
+  ]
+}

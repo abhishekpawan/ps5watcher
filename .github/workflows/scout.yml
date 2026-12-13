@@ -1,0 +1,46 @@
+name: Scout
+
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scout
+  cancel-in-progress: false
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Run tests
+        run: node --test scout/
+
+      - name: Update GitHub stats
+        run: node scout/scout.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit and push if changed
+        run: |
+          # Stage first so a brand-new (untracked) file counts as a change too.
+          git add site/data/github.json
+          if git diff --cached --quiet -- site/data/github.json; then
+            echo "github.json unchanged, nothing to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "scout: update GitHub stats"
+          push() { git pull --rebase && git push; }
+          push || { sleep 5; push; }

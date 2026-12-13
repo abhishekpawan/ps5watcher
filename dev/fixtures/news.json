@@ -1,0 +1,10 @@
+{
+  "updated": "2026-12-12",
+  "items": [
+    { "date": "2026-12-12", "title": "SAMPLE: SampleEmu ships version 0.4.2", "summary": "Fixes a startup crash and speeds up two games.", "project": "sampleemu", "tag": "release", "source_name": "Example News", "source_url": "https://example.com/n1" },
+    { "date": "2026-12-10", "title": "SAMPLE: Fake DemoEmu downloads steal passwords", "summary": "Fake repos copy the real name. Use only the official links.", "project": "demoemu", "tag": "warning", "source_name": "Example Security", "source_url": "https://example.com/n2" },
+    { "date": "2026-12-05", "title": "SAMPLE: A game is played start to finish", "summary": "A player finished a game on SampleEmu with some glitches.", "project": "sampleemu", "tag": "milestone", "source_name": "Example Games", "source_url": "https://example.com/n3" },
+    { "date": "2026-11-28", "title": "SAMPLE: Hack claimed for newer consoles", "summary": "Only one outlet reports it, and no proof is public.", "project": null, "tag": "jailbreak", "source_name": "Example Leaks", "source_url": "https://example.com/n4" },
+    { "date": "2026-11-20", "title": "SAMPLE: PC makers talk about console-style chips", "summary": "Not about emulators, but it shows where PCs are heading.", "project": null, "tag": "industry", "source_name": "Example Hardware", "source_url": "https://example.com/n5" }
+  ]
+}

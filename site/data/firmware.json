@@ -1,0 +1,62 @@
+{
+  "updated": "2026-12-13",
+  "explainer": "A PS5 is locked down: it only runs software Sony has approved, and it will not let you copy its games off to another device. PC projects like SharpEmu and AnyPS5 need the game files, so someone has to copy them from a PS5 first. A jailbreak is a hack that removes those locks. Sony patches each hole quickly with a system update, so the scene moves in short bursts. Hacking a console can get it banned from PlayStation Network, and the projects say you should only use games you own. We do not link to any jailbreak or game files.",
+  "latest_firmware": { "version": "14.40", "date": "2026-12-03", "source": "https://savepointmag.com/2026/12/04/ps5-firmware-14-40-security/" },
+  "summary": "Only consoles on system software 13.60 or older have a public jailbreak that can copy games. Newer versions have none public: one developer says he has cracked 14.40, but nothing has been released and nobody has checked it.",
+  "entries": [
+    {
+      "firmware": "14.40",
+      "status": "claimed",
+      "exploit": "Not named; a developer called Mansour and his team",
+      "date": "2026-12-09",
+      "plain": "A developer says even the newest update is cracked and shared a short video of games starting. Other hackers back him, but nothing is public, and the team talks of a release by 1 January 2027 (GameGPU), sooner if Sony patches.",
+      "confirmed": false,
+      "source": "https://tech.yahoo.com/gaming/articles/ps5s-latest-firmware-jailbroken-claimed-152235025.html"
+    },
+    {
+      "firmware": "14.23",
+      "status": "claimed",
+      "exploit": "Not named; the same developer",
+      "date": "2026-11-28",
+      "plain": "The same developer posted a similar video for version 14.23 on 28 November. That was not released either.",
+      "confirmed": false,
+      "source": "https://tech.yahoo.com/gaming/articles/ps5s-latest-firmware-jailbroken-claimed-152235025.html"
+    },
+    {
+      "firmware": "14.22",
+      "status": "partial",
+      "exploit": "Not named; a known hacker called Gezine",
+      "date": "2026-11-16",
+      "plain": "A well-known hacker says he copied a game's program file on 14.22. That is not a full jailbreak, and he has not released it. Only one outlet reported it.",
+      "confirmed": false,
+      "source": "https://www.notebookcheck.net/PS5-jailbreak-progress-made-on-latest-firmware-14-22-days-before-GTA-6-release-date.1451238.0.html"
+    },
+    {
+      "firmware": "14.20",
+      "status": "partial",
+      "exploit": "Not named",
+      "date": "2026-10-21",
+      "plain": "A hacker was reported to get a first foothold on 14.20 very quickly. That is far short of a jailbreak. Only one outlet reported it.",
+      "confirmed": false,
+      "source": "https://www.notebookcheck.net/Firmware-14-20-may-stop-PS5-console-jailbreak-but-an-exploit-has-already-surfaced.1430271.0.html"
+    },
+    {
+      "firmware": "14.00 to 14.10",
+      "status": "none",
+      "exploit": "None public (Prolapse did not work)",
+      "date": "2026-11-04",
+      "plain": "Nothing public works. A hacker called Gezine privately reached the hidden debug menu on 14.10, and an exploit called Prolapse was hoped to work, but its author found it does not.",
+      "confirmed": true,
+      "source": "https://www.notebookcheck.net/Promising-PS5-console-jailbreak-won-t-work-on-recent-firmware-as-Sony-combats-exploits.1442248.0.html"
+    },
+    {
+      "firmware": "up to 13.60",
+      "status": "full",
+      "exploit": "Relapse",
+      "date": "2026-09-29",
+      "plain": "A public jailbreak called Relapse, used together with a second tool, lets people run homebrew apps and copied games. It works on 13.60 (released in late July) and older. Sony's 14.00 and 14.10 updates blocked it.",
+      "confirmed": true,
+      "source": "https://www.notebookcheck.net/Firmware-14-20-may-stop-PS5-console-jailbreak-but-an-exploit-has-already-surfaced.1430271.0.html"
+    }
+  ]
+}

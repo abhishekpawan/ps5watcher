@@ -1,0 +1,126 @@
+{
+  "generated_at": "2026-12-13T09:00:00Z",
+  "repos": {
+    "sample/sampleemu": {
+      "ok": true,
+      "error": null,
+      "url": "https://example.com/sampleemu",
+      "stars": 15230,
+      "forks": 612,
+      "open_issues": 120,
+      "pushed_at": "2026-12-13T08:14:00Z",
+      "last_commit": {
+        "date": "2026-12-13T08:14:00Z",
+        "message": "Fix shader cache crash on startup",
+        "url": "https://example.com/sampleemu/commit/1"
+      },
+      "commits_7d": 34,
+      "commits_30d": 99,
+      "weekly_commits": [
+        0,
+        3,
+        12,
+        8,
+        20,
+        15,
+        9,
+        30,
+        22,
+        18,
+        25,
+        34
+      ],
+      "latest_release": {
+        "tag": "v0.4.2",
+        "name": "SampleEmu 0.4.2",
+        "date": "2026-12-01T00:00:00Z",
+        "url": "https://example.com/sampleemu/releases/v0.4.2"
+      },
+      "avatar_url": "https://avatars.githubusercontent.com/u/9919?v=4"
+    },
+    "sample/demoemu": {
+      "ok": true,
+      "error": null,
+      "url": "https://example.com/demoemu",
+      "stars": 4210,
+      "forks": 180,
+      "open_issues": 45,
+      "pushed_at": "2026-12-09T12:00:00Z",
+      "last_commit": {
+        "date": "2026-12-09T12:00:00Z",
+        "message": "Add audio stub",
+        "url": "https://example.com/demoemu/commit/2"
+      },
+      "commits_7d": 3,
+      "commits_30d": 21,
+      "weekly_commits": [
+        10,
+        8,
+        12,
+        9,
+        7,
+        6,
+        11,
+        5,
+        4,
+        8,
+        6,
+        3
+      ],
+      "latest_release": {
+        "tag": "v0.1.0",
+        "name": null,
+        "date": "2026-10-01T00:00:00Z",
+        "url": "https://example.com/demoemu/releases/v0.1.0"
+      },
+      "avatar_url": "https://avatars.githubusercontent.com/u/0?v=4"
+    },
+    "sample/testemu": {
+      "ok": false,
+      "error": "rate limited",
+      "url": null,
+      "stars": null,
+      "forks": null,
+      "open_issues": null,
+      "pushed_at": null,
+      "last_commit": null,
+      "commits_7d": null,
+      "commits_30d": null,
+      "weekly_commits": null,
+      "latest_release": null,
+      "avatar_url": null
+    },
+    "sample/portkit": {
+      "ok": true,
+      "error": null,
+      "url": "https://example.com/portkit",
+      "stars": 820,
+      "forks": 30,
+      "open_issues": 7,
+      "pushed_at": "2026-11-20T10:00:00Z",
+      "last_commit": {
+        "date": "2026-11-20T10:00:00Z",
+        "message": "Update readme",
+        "url": "https://example.com/portkit/commit/3"
+      },
+      "commits_7d": 0,
+      "commits_30d": 2,
+      "weekly_commits": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "latest_release": null,
+      "avatar_url": null
+    }
+  }
+}

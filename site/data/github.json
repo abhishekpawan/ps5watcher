@@ -1,0 +1,153 @@
+{
+  "generated_at": "2026-12-13T12:58:02Z",
+  "repos": {
+    "KytyPS5/KytyPS5": {
+      "ok": true,
+      "error": null,
+      "url": "https://github.com/KytyPS5/KytyPS5",
+      "stars": 13121,
+      "forks": 1712,
+      "open_issues": 1240,
+      "pushed_at": "2026-12-04T01:23:55Z",
+      "last_commit": {
+        "date": "2026-12-04T00:48:50Z",
+        "message": "gpu: select tiler swizzle shifts with a switch instead of spec-constant vector selects",
+        "url": "https://github.com/KytyPS5/KytyPS5/commit/d3e325159e5ce6cdb580c6f6b360430489fd0cda"
+      },
+      "commits_7d": 0,
+      "commits_30d": 251,
+      "weekly_commits": [
+        124,
+        137,
+        199,
+        207,
+        167,
+        137,
+        156,
+        67,
+        121,
+        100,
+        30,
+        0
+      ],
+      "avatar_url": "https://avatars.githubusercontent.com/u/305704146?v=4",
+      "latest_release": {
+        "tag": "KytyPS5-2026-12-04-d3e3251",
+        "name": "KytyPS5-2026-12-04-d3e3251",
+        "date": "2026-12-04T01:23:55Z",
+        "url": "https://github.com/KytyPS5/KytyPS5/releases/tag/KytyPS5-2026-12-04-d3e3251"
+      }
+    },
+    "RPCSX/rpcsx": {
+      "ok": true,
+      "error": null,
+      "url": "https://github.com/RPCSX/rpcsx",
+      "stars": 2048,
+      "forks": 139,
+      "open_issues": 7,
+      "pushed_at": "2026-06-29T21:12:31Z",
+      "last_commit": {
+        "date": "2026-06-29T21:12:30Z",
+        "message": "build: add missing includes for GCC 16 compatibility",
+        "url": "https://github.com/RPCSX/rpcsx/commit/e8ae1481ab7ba04d5c6bef89dd852aabba2c88ff"
+      },
+      "commits_7d": 0,
+      "commits_30d": 0,
+      "weekly_commits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "avatar_url": "https://avatars.githubusercontent.com/u/30158424?v=4",
+      "latest_release": {
+        "tag": "rpcsx-v20231111",
+        "name": "v20231111",
+        "date": "2023-11-10T21:13:27Z",
+        "url": "https://github.com/RPCSX/rpcsx/releases/tag/rpcsx-v20231111"
+      }
+    },
+    "boykopovar/AnyPS5": {
+      "ok": true,
+      "error": null,
+      "url": "https://github.com/boykopovar/AnyPS5",
+      "stars": 63915,
+      "forks": 6220,
+      "open_issues": 1247,
+      "pushed_at": "2026-12-13T12:54:28Z",
+      "last_commit": {
+        "date": "2026-12-13T12:54:27Z",
+        "message": "Merge pull request #30677 from cmsierrave-coder/codex/settings-time-format-compat",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/8d84ed607e4f3e3506711ba9058c3047fbf170f3"
+      },
+      "commits_7d": 3369,
+      "commits_30d": 17702,
+      "weekly_commits": [
+        202,
+        855,
+        3563,
+        6181,
+        8404,
+        9782,
+        7265,
+        6285,
+        7394,
+        4697,
+        2242,
+        3369
+      ],
+      "avatar_url": "https://avatars.githubusercontent.com/u/184076081?v=4",
+      "latest_release": {
+        "tag": "v0.1.6",
+        "name": "v0.1.6",
+        "date": "2026-12-12T11:24:37Z",
+        "url": "https://github.com/boykopovar/AnyPS5/releases/tag/v0.1.6"
+      }
+    },
+    "sharpemu/sharpemu": {
+      "ok": true,
+      "error": null,
+      "url": "https://github.com/sharpemu/sharpemu",
+      "stars": 6765,
+      "forks": 609,
+      "open_issues": 129,
+      "pushed_at": "2026-12-13T11:27:18Z",
+      "last_commit": {
+        "date": "2026-12-13T11:26:43Z",
+        "message": "[GPU] Worker completion order",
+        "url": "https://github.com/sharpemu/sharpemu/commit/0f15d4442854c9c405a6743ea5504057ddd2b0c9"
+      },
+      "commits_7d": 37,
+      "commits_30d": 173,
+      "weekly_commits": [
+        34,
+        26,
+        44,
+        22,
+        39,
+        7,
+        31,
+        15,
+        50,
+        43,
+        43,
+        37
+      ],
+      "avatar_url": "https://avatars.githubusercontent.com/u/305455046?v=4",
+      "latest_release": {
+        "tag": "v0.0.9-violet",
+        "name": "SharpEmu v0.0.9-violet",
+        "date": "2026-12-04T21:24:17Z",
+        "url": "https://github.com/sharpemu/sharpemu/releases/tag/v0.0.9-violet"
+      }
+    }
+  }
+}

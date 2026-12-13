@@ -1,0 +1,28 @@
+# PS5 Watcher
+
+> PS5 Watcher is a free, fan-made, open-source tracker that answers "Can you play PS5 games on a PC yet?" in plain English. It follows every project that runs PS5 games on a PC (the emulators SharpEmu, KytyPS5 and RPCSX, and the AnyPS5 port tool), shows how far each one has got on a six-step scale (Started, Boots, Starts games, In-game, Playable, Smooth), lists which games work on each project, and tracks the PS5 jailbreak scene by firmware version. Every fact carries a source link, claims from a single outlet are marked unconfirmed, and the site never hosts or links game files, firmware, keys or emulator download sites. It is not affiliated with Sony Interactive Entertainment or any project listed.
+
+## The page
+
+- [PS5 Watcher home page](https://ps5watcher.com/): the question, the answer, overall progress and where every project stands
+- [The race: PS5 emulators and port tools, compared](https://ps5watcher.com/#race): ranked projects with GitHub activity and full game lists
+- [SharpEmu](https://ps5watcher.com/#sharpemu), [KytyPS5](https://ps5watcher.com/#kytyps5), [AnyPS5](https://ps5watcher.com/#anyps5), [RPCSX](https://ps5watcher.com/#rpcsx): one section per project
+- [Which PS5 games work on PC](https://ps5watcher.com/#games): search every game across every project
+- [PS5 jailbreak status by firmware](https://ps5watcher.com/#jailbreak): which PS5 system software versions are hacked, partly hacked, claimed or safe
+- [Latest PS5 emulation news](https://ps5watcher.com/#news): plain-English news with links to the original articles
+- [Stay safe: fake PS5 emulator downloads](https://ps5watcher.com/#safe): official links and the fake-repository malware warning
+- [FAQ](https://ps5watcher.com/#faq): what an emulator is, port tools, legality, "will it run on my PC?", "will GTA 6 run?"
+
+## Data (CC BY 4.0, free to cite with a link back)
+
+- [projects.json](https://ps5watcher.com/data/projects.json): the six-step ladder, headline answer, and each project's level, links and stats
+- [games.json](https://ps5watcher.com/data/games.json): per-game compatibility ratings from each project's own list
+- [firmware.json](https://ps5watcher.com/data/firmware.json): PS5 jailbreak status by firmware version
+- [news.json](https://ps5watcher.com/data/news.json): news items with sources
+- [github.json](https://ps5watcher.com/data/github.json): GitHub activity for each project, refreshed by a bot every few hours
+
+## Source and creator
+
+- [Source code and data on GitHub](https://github.com/abhishekpawan/ps5watcher): code under MIT, data under CC BY 4.0; open an issue to report a mistake
+- [Abhishek on GitHub](https://github.com/abhishekpawan): creator
+- [Novarex Studios](https://novarexstudios.com): publisher

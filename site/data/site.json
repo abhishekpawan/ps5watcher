@@ -1,0 +1,15 @@
+{
+  "site_name": "PS5 Watcher",
+  "site_url": "https://ps5watcher.com",
+  "data_live_base": "https://raw.githubusercontent.com/abhishekpawan/ps5watcher/main/site/data/",
+  "repo_url": "https://github.com/abhishekpawan/ps5watcher",
+  "creator": {
+    "name": "Abhishek",
+    "role": "Built by",
+    "github": "https://github.com/abhishekpawan",
+    "studio_name": "Novarex Studios",
+    "studio_url": "https://novarexstudios.com"
+  },
+  "license_code": "MIT",
+  "license_data": "CC BY 4.0"
+}
