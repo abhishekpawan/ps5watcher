@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:58:02Z",
+  "generated_at": "2026-12-13T13:50:59Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
@@ -79,14 +79,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 63915,
-      "forks": 6220,
-      "open_issues": 1247,
-      "pushed_at": "2026-12-13T12:54:28Z",
+      "stars": 63918,
+      "forks": 6219,
+      "open_issues": 1243,
+      "pushed_at": "2026-12-13T13:37:38Z",
       "last_commit": {
-        "date": "2026-12-13T12:54:27Z",
-        "message": "Merge pull request #30677 from cmsierrave-coder/codex/settings-time-format-compat",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/8d84ed607e4f3e3506711ba9058c3047fbf170f3"
+        "date": "2026-12-13T13:37:38Z",
+        "message": "Merge pull request #30705 from sheriffmohammed/test/jxr-factory-function-tables",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/dd9d5fe6a7a39c18425602a7ec85bc57ef7852f2"
       },
       "commits_7d": 3369,
       "commits_30d": 17702,
