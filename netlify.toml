@@ -16,11 +16,12 @@
     Strict-Transport-Security = "max-age=31536000"
     Cache-Control = "public, max-age=0, must-revalidate"
 
-# Assets have no hashed names, so cache them briefly.
+# Assets have no hashed names: browsers keep them but recheck on every visit
+# (cheap 304 via ETag), so a deploy never pairs new HTML with old JS/CSS.
 [[headers]]
   for = "/assets/*"
   [headers.values]
-    Cache-Control = "public, max-age=3600, must-revalidate"
+    Cache-Control = "public, max-age=0, must-revalidate"
 
 [[headers]]
   for = "/data/*"
