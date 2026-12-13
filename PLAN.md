@@ -37,13 +37,13 @@ Goal: rank and be cited for "can you play PS5 games on PC", "PS5 emulator (progr
 
 ## Phases
 
-1. **v1 build** (agents in parallel, contract already fixed in `DATA-CONTRACT.md`):
+1. **v1 build** — DONE 2026-12-13 (agents in parallel, contract already fixed in `DATA-CONTRACT.md`):
    - Research agent (Sonnet, web): fills `projects.json`, `games.json`, `firmware.json`, `news.json` from primary sources and reputable outlets, starting from `docs/RESEARCH.md`. Verifies official repo names.
    - Scout agent (Sonnet): `scout/scout.mjs` + `.github/workflows/scout.yml` (cron every 3 h, GitHub-hosted, commits `github.json` only when it changed). Optional `GITHUB_TOKEN`.
    - Page agent (Sonnet): `site/index.html`, `site/assets/css/site.css`, `site/assets/js/app.js`, built against sample data that matches the contract. Own visual identity (dark "mission control" mood is a starting idea, not decided), mobile first, accessible, fast, no framework.
-2. **Review and polish** in the main session: read diffs, run the scout once, open the page locally (desktop and phone width), check every link, fact-check a sample of claims.
-3. **Publish:** v1.1 pre-rendered pages (see "Being found"), create the public repo, push, connect Netlify, set the domain, add the README (with credits), LICENSE files, `netlify.toml` (build command `node tools/build-pages.mjs`, cache headers; skip builds that only touch `site/data/github.json`), Search Console + Bing Webmaster Tools + Cloudflare Web Analytics, share image.
-4. **Launch:** marketing studio round (Reddit r/emulation / r/PS5, X, LinkedIn, Show HN), timed with the next big emulator or jailbreak headline.
+2. **Review and polish** — DONE 2026-12-13, in the main session: read diffs, run the scout once, open the page locally (desktop and phone width), check every link, fact-check a sample of claims.
+3. **Publish** — DONE 2026-12-13 (live at https://ps5watcher.com; daily rebuild hook still open): v1.1 pre-rendered pages (see "Being found"), create the public repo, push, connect Netlify, set the domain, add the README (with credits), LICENSE files, `netlify.toml` (build command `node tools/build-pages.mjs`, cache headers; skip builds that only touch `site/data/github.json`), Search Console + Bing Webmaster Tools + Cloudflare Web Analytics, share image.
+4. **Launch** (next): marketing studio round (Reddit r/emulation / r/PS5, X, LinkedIn, Show HN), timed with the next big emulator or jailbreak headline.
 5. **Keep it alive:** weekly news/status pass; later features above.
 
 ## Decisions taken (2026-12-13)
@@ -59,3 +59,8 @@ Goal: rank and be cited for "can you play PS5 games on PC", "PS5 emulator (progr
 
 - **Creator display:** name as shown on the site ("Abhishek" for now in `site.json`), photo or not, links (GitHub, X, LinkedIn?).
 - **Money:** none in v1 (no ads, no affiliate). Revisit later (GitHub Sponsors / Ko-fi link is the light option).
+
+## Costs (checked 2026-12-13)
+
+Only recurring cost: the ps5watcher.com renewal (Cloudflare Registrar, about $10-11/yr). Netlify (Legacy Free, no card), GitHub Actions (public repo), Cloudflare DNS and Web Analytics, Search Console and Bing are free. Keep it that way: no payment card on the Netlify team unless upgrading on purpose; the scout's `github.json` commits skip Netlify builds.
+
