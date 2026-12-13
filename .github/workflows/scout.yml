@@ -24,7 +24,7 @@ jobs:
           node-version: 24
 
       - name: Run tests
-        run: node --test scout/
+        run: node --test scout/scout.test.mjs
 
       - name: Update GitHub stats
         run: node scout/scout.mjs
