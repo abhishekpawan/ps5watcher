@@ -75,9 +75,6 @@ button { font-family: inherit; }
 .hero-text h1 { font-size: clamp(2.3rem, 8.4vw, 4.8rem); line-height: 1; letter-spacing: -0.04em; }
 .hero-a { display: block; color: var(--accent); margin-top: .1em; }
 .hero-detail { margin: 1.25rem 0 0; font-size: clamp(1.05rem, 2.2vw, 1.25rem); color: var(--muted); max-width: 42ch; line-height: 1.5; min-height: 6em; }
-.hero-short { margin: 1rem 0 0; padding-left: .9rem; border-left: 3px solid var(--accent); font-size: .95rem; color: var(--muted); max-width: 56ch; }
-.hero-short strong { color: var(--text); }
-.hero-intro { margin: 1rem 0 0; font-size: .9rem; color: var(--muted); max-width: 56ch; }
 .noscript { padding: .6rem .9rem; background: var(--warn-bg); border: 1px solid var(--warn-line); border-radius: 12px; color: var(--warn-text); font-size: .92rem; }
 
 .now { background: #fff; border: 1px solid #fff; border-radius: var(--r-lg); padding: 1.25rem 1.5rem; box-shadow: 0 30px 60px -28px rgba(28,40,70,.35), 0 2px 6px rgba(28,40,70,.06); }
@@ -397,3 +394,9 @@ a.pchip { text-decoration: none; } a.pchip:hover { border-color: var(--text); }
   .progress-fill { width: calc(var(--p) * 1%); }
   .step.reached .seg::before, .sb.on i::before { transform: none; }
 }
+
+/* "In short" summary and intro, moved from the hero to the top of About */
+.about-lead { max-width: 65ch; margin: 0 0 2rem; }
+.about-lead p { margin: 0 0 .8rem; color: var(--muted); }
+.about-short { padding-left: .9rem; border-left: 3px solid var(--accent); }
+.about-short strong { color: var(--text); }
