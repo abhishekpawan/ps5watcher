@@ -8,6 +8,13 @@
 4. Weekly content pass: news, firmware, the dated "In short" sentence (About), game lists (by hand; automating the three official list imports is a later option). Re-render the share image when the headline numbers change (`node ../MarketingStudio/visuals/render.mjs marketing/thumbs/og.json`).
 5. Launch round through the marketing studio (`marketing-onboard` first); posts go out only with Abhishek's yes.
 6. Check Search Console and Bing in a few days: indexed pages, queries, any errors.
+7. **UI bugs and gaps found by Abhishek on the live site (2026-12-13), not started:**
+   - a. Race cards → expanded game list: the sort dropdown (Best first / A–Z / Newest first) shows a broken arrow icon; give it custom styling.
+   - b. Hero "Can I play it on PC?" answer card: replace the "Close ×" button with a single red cross icon only.
+   - c. Answer card: replace "Copy link" with a share button (share icon + "Share" text; native share sheet on phones, copy-link fallback).
+   - d. "Which PS5 games work on PC" section: the game cards must be clickable and open the game's own page (`/games/<slug>/`, only for titles that have one).
+   - e. Expanded game-list container in the race cards: the search box focus outline is clipped on the left, and the sort dropdown is clipped on the right; fix the container padding/overflow.
+   - f. No visible entry point to the game pages: the JS replaces the pre-rendered "See every game, A to Z" link, so only a small footer link remains. Add clear links: "All games A to Z" in the Games section and nav, game titles in the race-card lists and answer card linking to their pages, project names linking to `/projects/<id>/`.
 
 ## 2026-12-13
 
