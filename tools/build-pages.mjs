@@ -10,7 +10,8 @@
 // same data gives identical files.
 //
 // Netlify: build command `node tools/build-pages.mjs`, publish directory `build`.
-import { readFileSync, writeFileSync, mkdirSync, rmSync, cpSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, rmSync, cpSync, readdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { dirname, join, resolve, relative, isAbsolute, sep } from 'node:path';
@@ -673,6 +674,29 @@ for (const t of gamePages) {
 }
 write('sitemap.xml', sitemap(sitemapEntries));
 write('llms-full.txt', llmsFull());
+
+// ---------- cache busting ----------
+// Stamp the stylesheet and script links in every built page with a hash of the file, so a deploy
+// never pairs new HTML with a browser's cached old CSS/JS (asset names are not hashed).
+{
+  const stamp = {};
+  for (const f of ['assets/css/site.css', 'assets/js/app.js']) {
+    stamp[f] = createHash('sha256').update(readFileSync(join(OUT, f))).digest('hex').slice(0, 10);
+  }
+  const re = /(["'])(\/?)(assets\/css\/site\.css|assets\/js\/app\.js)\1/g;
+  const walk = (dir) => {
+    for (const e of readdirSync(dir, { withFileTypes: true })) {
+      const f = join(dir, e.name);
+      if (e.isDirectory()) walk(f);
+      else if (e.name.endsWith('.html')) {
+        const html = readFileSync(f, 'utf8');
+        const out = html.replace(re, (m, q, slash, a) => `${q}${slash}${a}?v=${stamp[a]}${q}`);
+        if (out !== html) writeFileSync(f, out);
+      }
+    }
+  };
+  walk(OUT);
+}
 
 // ---------- report ----------
 const secs = ((Date.now() - T0) / 1000).toFixed(2);
