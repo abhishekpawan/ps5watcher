@@ -10,7 +10,7 @@ No dependencies. Needs Node 20 or newer.
 node scout/scout.mjs                      # reads site/data/projects.json, writes site/data/github.json
 node scout/scout.mjs --dry-run            # print the JSON, write nothing
 node scout/scout.mjs --projects <file> --out <file>   # use other paths
-node --test scout/                        # unit tests (no network)
+node --test scout/scout.test.mjs           # unit tests (no network)
 ```
 
 Set `GITHUB_TOKEN` to send an authenticated request (the Action does this automatically).
