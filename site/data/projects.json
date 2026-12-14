@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "headline": {
     "question": "Can you play PS5 games on a PC yet?",
     "answer": "Barely.",
@@ -78,7 +78,7 @@
         "in_game": 117,
         "playable": 74,
         "smooth": 1,
-        "as_of": "2026-12-13",
+        "as_of": "2026-12-14",
         "source": "https://sharpemu.app/compatibility/"
       },
       "milestones": [
@@ -184,7 +184,7 @@
         }
       ],
       "level": 3,
-      "status_text": "347 of 543 tested games reach gameplay on at least one system, including big 3D games like Demon's Souls and Grand Theft Auto V, but they run slowly or crash.",
+      "status_text": "381 of 583 tested games reach gameplay on at least one system, including big 3D games like Demon's Souls and Grand Theft Auto V, but they run slowly or crash.",
       "platforms": [
         "Windows",
         "Linux",
@@ -193,11 +193,11 @@
       "license": "GPL-2.0",
       "started": "2026",
       "stats": {
-        "tested": 542,
-        "in_game": 347,
+        "tested": 583,
+        "in_game": 381,
         "playable": null,
         "smooth": null,
-        "as_of": "2026-12-13",
+        "as_of": "2026-12-14",
         "source": "https://kytyps5.github.io/compatibility"
       },
       "milestones": [
@@ -232,11 +232,11 @@
       "tech": [
         {
           "label": "Games reaching gameplay",
-          "value": 347,
-          "total": 543,
+          "value": 381,
+          "total": 583,
           "unit": "games",
-          "plain": "Of the 543 games with a test report, 347 get into the game itself on at least one system; the list has no higher step.",
-          "as_of": "2026-12-13",
+          "plain": "Of the 583 games with a test report, 381 get into the game itself on at least one system; the list has no higher step.",
+          "as_of": "2026-12-14",
           "source": "https://kytyps5.github.io/compatibility"
         },
         {
@@ -294,7 +294,7 @@
         }
       ],
       "level": 4,
-      "status_text": "Its own list marks 10 smaller games as playable, such as Dreaming Sarah and Hades II, and 199 more reach gameplay, out of 333 tested games (its list also holds about 150 community-made apps, which we leave out).",
+      "status_text": "Its own list marks 10 smaller games as playable, such as Dreaming Sarah and Hades II, and 200 more reach gameplay, out of 334 tested games (its list also holds about 155 community-made apps, which we leave out).",
       "platforms": [
         "Windows",
         "Linux"
@@ -302,11 +302,11 @@
       "license": "GPL-2.0",
       "started": "2026",
       "stats": {
-        "tested": 333,
-        "in_game": 209,
+        "tested": 334,
+        "in_game": 210,
         "playable": 10,
         "smooth": 0,
-        "as_of": "2026-12-13",
+        "as_of": "2026-12-14",
         "source": "https://anyps5.gg/compatibility/"
       },
       "milestones": [

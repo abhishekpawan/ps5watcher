@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "items": [
     {
       "date": "2026-12-12",
@@ -45,6 +45,15 @@
       "tag": "release",
       "source_name": "KytyPS5 on GitHub",
       "source_url": "https://github.com/KytyPS5/KytyPS5/releases/tag/KytyPS5-2026-12-04-d3e3251"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "GitHub posts, then deletes, a message celebrating AnyPS5",
+      "summary": "GitHub's official X account said AnyPS5 had passed 58,000 stars and asked whether changing where games run crosses a legal line, then removed the post, Kotaku reports. Kotaku does not report any action against the project itself.",
+      "project": "anyps5",
+      "tag": "industry",
+      "source_name": "Kotaku",
+      "source_url": "https://kotaku.com/github-microsoft-ps5-anyps5-emulation-sony-grand-theft-auto-gta6-2001000617"
     },
     {
       "date": "2026-11-16",

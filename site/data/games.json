@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13",
-  "source_note": "Every game comes from the projects' own public compatibility lists, read on 2026-12-13: SharpEmu (sharpemu.app/compatibility), KytyPS5 (kytyps5.github.io/compatibility) and AnyPS5 (anyps5.gg/compatibility). These are reports from testers, not lab results, and each list uses its own labels. We turn them into our six steps: no picture or crash is step 0, a logo, intro or menu is step 2, reaching gameplay is step 3, marked playable is step 4. KytyPS5's list has no playable label, so its best step is 3.",
+  "updated": "2026-12-14",
+  "source_note": "Every game comes from the projects' own public compatibility lists, read on 2026-12-14: SharpEmu (sharpemu.app/compatibility), KytyPS5 (kytyps5.github.io/compatibility) and AnyPS5 (anyps5.gg/compatibility). These are reports from testers, not lab results, and each list uses its own labels. We turn them into our six steps: no picture or crash is step 0, a logo, intro or menu is step 2, reaching gameplay is step 3, marked playable is step 4. KytyPS5's list has no playable label, so its best step is 3.",
   "games": [
     {
       "title": "007 First Light",
@@ -417,6 +417,15 @@
       "source": "https://anyps5.gg/compatibility/anger-foot"
     },
     {
+      "title": "Anglerfish",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-07",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/anglerfish-windows.md"
+    },
+    {
       "title": "Animal Well",
       "project": "kytyps5",
       "level": 3,
@@ -433,6 +442,15 @@
       "notes": "Reaches gameplay. Tested on Windows · NVIDIA.",
       "date": "2026-11-05",
       "source": "https://anyps5.gg/compatibility/animal-well"
+    },
+    {
+      "title": "Anime Girls: Sun of a Beach",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-08",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/anime-girls-sun-of-a-beach-windows.md"
     },
     {
       "title": "Anno 117: Pax Romana",
@@ -1011,6 +1029,15 @@
       "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/away-the-survival-series-windows.md"
     },
     {
+      "title": "AZURA'S CRYSTALS",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-11",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/azura-s-crystals-windows.md"
+    },
+    {
       "title": "BALAN WONDERWORLD",
       "project": "kytyps5",
       "level": 2,
@@ -1256,11 +1283,20 @@
     {
       "title": "Biped 2",
       "project": "kytyps5",
-      "level": 2,
+      "level": 3,
       "fps": null,
-      "notes": "Windows: logo.",
-      "date": "2026-10-19",
+      "notes": "Windows: in game.",
+      "date": "2026-12-10",
       "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/biped-2-windows.md"
+    },
+    {
+      "title": "BIT.TRIP RERUNNER",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-11",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/bit-trip-rerunner-windows.md"
     },
     {
       "title": "Black Myth: Wukong",
@@ -1812,6 +1848,15 @@
       "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/choo-choo-charles-windows.md"
     },
     {
+      "title": "ChromaGun 2: Dye Hard",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-11",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/chromagun-2-dye-hard-windows.md"
+    },
+    {
       "title": "CLADUN X3",
       "project": "anyps5",
       "level": 2,
@@ -1985,11 +2030,20 @@
     {
       "title": "Coral Island",
       "project": "kytyps5",
-      "level": 2,
+      "level": 3,
       "fps": null,
-      "notes": "Windows: main menu.",
-      "date": "2026-10-19",
+      "notes": "Windows: in game.",
+      "date": "2026-12-10",
       "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/coral-island-windows.md"
+    },
+    {
+      "title": "Core Keeper",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-11",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/core-keeper-windows.md"
     },
     {
       "title": "Crash Bandicoot 4: It's About Time",
@@ -2053,6 +2107,15 @@
       "notes": "Windows: in game.",
       "date": "2026-11-25",
       "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/crisis-core-final-fantasy-vii-reunion-windows.md"
+    },
+    {
+      "title": "Crisis Wing",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-11",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/crisis-wing-windows.md"
     },
     {
       "title": "Cronos: The New Dawn",
@@ -2386,6 +2449,15 @@
       "notes": "Reaches gameplay. Tested on Windows · NVIDIA.",
       "date": "2026-10-17",
       "source": "https://anyps5.gg/compatibility/devil-may-cry-5-special-edition"
+    },
+    {
+      "title": "Diablo II: Resurrected",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-12",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/diablo-ii-resurrected-windows.md"
     },
     {
       "title": "Diablo II: Resurrected",
@@ -3297,6 +3369,15 @@
       "source": "https://anyps5.gg/compatibility/gex-trilogy"
     },
     {
+      "title": "GH5 Recomp",
+      "project": "kytyps5",
+      "level": 2,
+      "fps": null,
+      "notes": "Windows: logo.",
+      "date": "2026-12-08",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/gh5-recomp-ps5-windows.md"
+    },
+    {
       "title": "Ghost of Tsushima",
       "project": "sharpemu",
       "level": 3,
@@ -3522,6 +3603,15 @@
       "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/god-of-war-sons-of-sparta-windows.md"
     },
     {
+      "title": "GODBREAKERS",
+      "project": "kytyps5",
+      "level": 2,
+      "fps": null,
+      "notes": "Windows: main menu.",
+      "date": "2026-12-12",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/godbreakers-windows.md"
+    },
+    {
       "title": "Golfing Over It with Alva Majo",
       "project": "kytyps5",
       "level": 3,
@@ -3538,6 +3628,15 @@
       "notes": "Reaches gameplay. Tested on Windows · NVIDIA.",
       "date": "2026-10-15",
       "source": "https://anyps5.gg/compatibility/goosebumps-terror-in-little-creek"
+    },
+    {
+      "title": "Gord",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-11",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/gord-windows.md"
     },
     {
       "title": "Gran Turismo 7",
@@ -4215,6 +4314,15 @@
       "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/inazuma-eleven-victory-road-windows.md"
     },
     {
+      "title": "Incantation",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-12",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/incantation-windows.md"
+    },
+    {
       "title": "Indiana Jones and the Staff of Kings",
       "project": "anyps5",
       "level": 2,
@@ -4440,6 +4548,15 @@
       "source": "https://anyps5.gg/compatibility/jusant"
     },
     {
+      "title": "Justice Sucks",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-12",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/justice-sucks-windows.md"
+    },
+    {
       "title": "Kaku Ancient Seal",
       "project": "anyps5",
       "level": 3,
@@ -4510,6 +4627,15 @@
       "notes": "Listed as playable.",
       "date": "2026-12-08",
       "source": "https://sharpemu.app/game/PPSA04796/?os=windows"
+    },
+    {
+      "title": "Knightin'+",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-10",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/knightin-windows.md"
     },
     {
       "title": "Knowledge is Power: Decades (PS4) (PS4)",
@@ -4710,6 +4836,15 @@
       "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/little-big-adventure-twinsen-s-quest-windows.md"
     },
     {
+      "title": "Little Kitty, Big City",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-11",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/little-kitty-big-city-windows.md"
+    },
+    {
       "title": "Little Nightmares",
       "project": "sharpemu",
       "level": 3,
@@ -4792,6 +4927,15 @@
     },
     {
       "title": "Luna Abyss",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-12",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/luna-abyss-windows.md"
+    },
+    {
+      "title": "Luna Abyss",
       "project": "anyps5",
       "level": 2,
       "fps": null,
@@ -4807,6 +4951,15 @@
       "notes": "Reaches a menu or title screen. Tested on Windows · NVIDIA.",
       "date": "2026-11-17",
       "source": "https://anyps5.gg/compatibility/madden-nfl-27"
+    },
+    {
+      "title": "MADO MONOGATARI: Fia and the School of Wonders",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-11",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/mado-monogatari-fia-and-the-wondrous-academy-windows.md"
     },
     {
       "title": "Mafia: The Old Country",
@@ -5619,6 +5772,15 @@
       "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/nhl-27-windows.md"
     },
     {
+      "title": "NHL 27",
+      "project": "anyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Reaches gameplay.",
+      "date": null,
+      "source": "https://anyps5.gg/compatibility/nhl-27"
+    },
+    {
       "title": "Nice Day for Fishing",
       "project": "kytyps5",
       "level": 3,
@@ -5653,6 +5815,24 @@
       "notes": "Windows: in game.",
       "date": "2026-11-12",
       "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/no-man-s-sky-windows.md"
+    },
+    {
+      "title": "No Son of Mine",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-07",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/no-son-of-mine-windows.md"
+    },
+    {
+      "title": "Noctuary",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-12",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/noctuary-windows.md"
     },
     {
       "title": "OCTOPATH TRAVELER 0",
@@ -5691,6 +5871,15 @@
       "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/oddworld-soulstorm-windows.md"
     },
     {
+      "title": "OlliOlli World",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-12",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/olliolli-world-windows.md"
+    },
+    {
       "title": "Once Upon A KATAMARI",
       "project": "kytyps5",
       "level": 0,
@@ -5709,6 +5898,15 @@
       "source": "https://anyps5.gg/compatibility/one-night-stand"
     },
     {
+      "title": "ONI: Road to be the Mightiest Oni",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-11",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/oni-road-to-be-the-mightiest-oni-windows.md"
+    },
+    {
       "title": "Onimusha: Way of the Sword",
       "project": "kytyps5",
       "level": 2,
@@ -5725,6 +5923,15 @@
       "notes": "Shows logos, loading screens or video, no further.",
       "date": "2026-10-16",
       "source": "https://anyps5.gg/compatibility/onimusha-way-of-the-sword"
+    },
+    {
+      "title": "Out of Sight",
+      "project": "kytyps5",
+      "level": 2,
+      "fps": null,
+      "notes": "Windows: main menu.",
+      "date": "2026-12-07",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/out-of-sight-windows.md"
     },
     {
       "title": "Outer Wilds",
@@ -5853,6 +6060,15 @@
       "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/panda-hero-remastered-windows.md"
     },
     {
+      "title": "PAW Patrol Rescue Wheels: Championship",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-11",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/paw-patrol-rescue-wheels-championship-windows.md"
+    },
+    {
       "title": "PAW Patrol World",
       "project": "kytyps5",
       "level": 2,
@@ -5860,6 +6076,15 @@
       "notes": "Windows: main menu.",
       "date": "2026-08-05",
       "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/paw-patrol-world-windows.md"
+    },
+    {
+      "title": "PAW Patrol: Dino World",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-11",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/paw-patrol-dino-world-windows.md"
     },
     {
       "title": "PAW Patrol: Grand Prix",
@@ -5941,6 +6166,15 @@
       "notes": "Windows: in game.",
       "date": "2026-10-10",
       "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/phasmophobia-windows.md"
+    },
+    {
+      "title": "Pinchcliffe Grand Prix Anniversary Edition",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-11",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/pinchcliffe-grand-prix-anniversary-edition-windows.md"
     },
     {
       "title": "Pistol Whip",
@@ -6105,6 +6339,15 @@
       "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/port-royale-4-windows.md"
     },
     {
+      "title": "Portrait of a Torn",
+      "project": "kytyps5",
+      "level": 0,
+      "fps": null,
+      "notes": "Windows: doesn't boot.",
+      "date": "2026-12-12",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/portrait-of-a-torn-windows.md"
+    },
+    {
       "title": "Potionomics: Masterwork Edition",
       "project": "kytyps5",
       "level": 3,
@@ -6157,6 +6400,24 @@
       "notes": "Reaches gameplay. Tested on Linux · AMD.",
       "date": "2026-11-13",
       "source": "https://anyps5.gg/compatibility/prince-of-persia-the-lost-crown"
+    },
+    {
+      "title": "Project Nightmares Case 36: Henrietta Kedward",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-07",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/project-nightmares-case-36-henrietta-kedward-windows.md"
+    },
+    {
+      "title": "Project Songbird",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-12",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/project-songbird-windows.md"
     },
     {
       "title": "PROJECT ZERO: MAIDEN OF BLACK WATER",
@@ -6897,6 +7158,15 @@
       "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/scars-above-windows.md"
     },
     {
+      "title": "Scholar's Mate",
+      "project": "kytyps5",
+      "level": 0,
+      "fps": null,
+      "notes": "Windows: doesn't boot.",
+      "date": "2026-12-11",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/scholar-s-mate-windows.md"
+    },
+    {
       "title": "Scorn",
       "project": "kytyps5",
       "level": 3,
@@ -7012,6 +7282,15 @@
       "notes": "Windows: in game.",
       "date": "2026-10-19",
       "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/shogun-showdown-windows.md"
+    },
+    {
+      "title": "Shovel Knight Dig",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-11",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/shovel-knight-dig-windows.md"
     },
     {
       "title": "Sid Meier's Civilization VII",
@@ -7698,6 +7977,15 @@
       "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/tales-of-berseria-remastered-windows.md"
     },
     {
+      "title": "Tales of Kenzera: ZAU",
+      "project": "kytyps5",
+      "level": 2,
+      "fps": null,
+      "notes": "Windows: main menu.",
+      "date": "2026-12-10",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/tales-of-kenzera-zau-windows.md"
+    },
+    {
       "title": "Taxi Life: A City Driving Simulator",
       "project": "kytyps5",
       "level": 3,
@@ -7896,6 +8184,15 @@
       "source": "https://anyps5.gg/compatibility/tevi"
     },
     {
+      "title": "The 9th Charnel",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-12",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/the-9th-charnel-windows.md"
+    },
+    {
       "title": "The Adventures of Elliot: The Millennium Tales",
       "project": "kytyps5",
       "level": 2,
@@ -7903,6 +8200,24 @@
       "notes": "Windows: main menu.",
       "date": "2026-10-04",
       "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/the-adventures-of-elliot-the-millennium-tales-windows.md"
+    },
+    {
+      "title": "The Alighieri Circle: Dante's Bloodline",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-12",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/the-alighieri-circle-dante-s-bloodline-windows.md"
+    },
+    {
+      "title": "The Axis Unseen",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-11",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/the-axis-unseen-windows.md"
     },
     {
       "title": "The Beast Inside",
@@ -8002,6 +8317,15 @@
       "notes": "Reaches gameplay. Tested on Windows · NVIDIA.",
       "date": "2026-11-05",
       "source": "https://anyps5.gg/compatibility/the-exit-9"
+    },
+    {
+      "title": "The Grinch: Christmas Adventures",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-11",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/the-grinch-christmas-adventures-windows.md"
     },
     {
       "title": "The Grinch: Christmas Adventures",
@@ -8148,6 +8472,15 @@
       "source": "https://anyps5.gg/compatibility/the-legend-of-heroes-trails-from-zero"
     },
     {
+      "title": "The Long Dark",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-11",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/the-long-dark-windows.md"
+    },
+    {
       "title": "The Lord of the Rings: Return to Moria",
       "project": "kytyps5",
       "level": 3,
@@ -8272,6 +8605,15 @@
       "notes": "Listed as playable.",
       "date": "2026-10-11",
       "source": "https://sharpemu.app/game/PPSA28155/?os=windows"
+    },
+    {
+      "title": "The Rumble Fish 2",
+      "project": "kytyps5",
+      "level": 0,
+      "fps": null,
+      "notes": "Windows: doesn't boot.",
+      "date": "2026-12-11",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/the-rumble-fish-2-windows.md"
     },
     {
       "title": "The Smurfs – Dreams",
@@ -8564,10 +8906,10 @@
     {
       "title": "Transport Fever 2: Console Edition",
       "project": "kytyps5",
-      "level": 0,
+      "level": 2,
       "fps": null,
-      "notes": "Windows: doesn't boot.",
-      "date": "2026-10-20",
+      "notes": "Windows: main menu.",
+      "date": "2026-12-11",
       "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/transport-fever-2-console-edition-windows.md"
     },
     {
@@ -8940,6 +9282,15 @@
       "source": "https://anyps5.gg/compatibility/watch-dogs-legion"
     },
     {
+      "title": "Way of the Hunter 2",
+      "project": "kytyps5",
+      "level": 2,
+      "fps": null,
+      "notes": "Windows: main menu.",
+      "date": "2026-12-11",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/way-of-the-hunter-2-windows.md"
+    },
+    {
       "title": "What Remains of Edith Finch",
       "project": "kytyps5",
       "level": 2,
@@ -8947,6 +9298,15 @@
       "notes": "Windows: main menu.",
       "date": "2026-11-19",
       "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/what-remains-of-edith-finch-windows.md"
+    },
+    {
+      "title": "White Day: A Labyrinth Named School",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-07",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/white-day-a-labyrinth-named-school-windows.md"
     },
     {
       "title": "Wingspan",
@@ -8963,7 +9323,7 @@
       "level": 3,
       "fps": null,
       "notes": "Windows: in game.",
-      "date": "2026-09-08",
+      "date": "2026-12-11",
       "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/withering-rooms-windows.md"
     },
     {
@@ -8974,6 +9334,15 @@
       "notes": "Reaches gameplay. Tested on Linux · AMD.",
       "date": "2026-10-14",
       "source": "https://anyps5.gg/compatibility/withering-rooms"
+    },
+    {
+      "title": "WiZmans World Re;Try PS4 & PS5",
+      "project": "kytyps5",
+      "level": 2,
+      "fps": null,
+      "notes": "Windows: main menu.",
+      "date": "2026-12-11",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/wizmans-world-re-try-windows.md"
     },
     {
       "title": "Wobbly Life",
@@ -8992,6 +9361,15 @@
       "notes": "Reaches gameplay. Tested on Linux · NVIDIA.",
       "date": "2026-10-09",
       "source": "https://anyps5.gg/compatibility/wobbly-life"
+    },
+    {
+      "title": "WONDER BOY ASHA in Monster World",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-11",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/wonderboy-asha-in-monster-world-windows.md"
     },
     {
       "title": "Wonder Boy: The Dragon's Trap",
@@ -9323,9 +9701,17 @@
       "steam_appid": 1978590,
       "source": "https://store.steampowered.com/app/1978590/"
     },
+    "Anglerfish": {
+      "steam_appid": 1613670,
+      "source": "https://store.steampowered.com/app/1613670/"
+    },
     "Animal Well": {
       "steam_appid": 813230,
       "source": "https://store.steampowered.com/app/813230/"
+    },
+    "Anime Girls: Sun of a Beach": {
+      "steam_appid": 2837920,
+      "source": "https://store.steampowered.com/app/2837920/"
     },
     "Anno 117: Pax Romana": {
       "steam_appid": 3274580,
@@ -9516,6 +9902,10 @@
       "steam_appid": 750200,
       "source": "https://store.steampowered.com/app/750200/"
     },
+    "AZURA'S CRYSTALS": {
+      "steam_appid": 3104580,
+      "source": "https://store.steampowered.com/app/3104580/"
+    },
     "BALAN WONDERWORLD": {
       "steam_appid": 1341050,
       "source": "https://store.steampowered.com/app/1341050/"
@@ -9594,6 +9984,10 @@
     "Biped 2": {
       "steam_appid": 2560240,
       "source": "https://store.steampowered.com/app/2560240/"
+    },
+    "BIT.TRIP RERUNNER": {
+      "steam_appid": 2222540,
+      "source": "https://store.steampowered.com/app/2222540/"
     },
     "Black Myth: Wukong": {
       "steam_appid": 2358720,
@@ -9750,6 +10144,10 @@
       "steam_appid": 1766740,
       "source": "https://store.steampowered.com/app/1766740/"
     },
+    "ChromaGun 2: Dye Hard": {
+      "steam_appid": 2982340,
+      "source": "https://store.steampowered.com/app/2982340/"
+    },
     "CLADUN X3": {
       "steam_appid": 3812660,
       "source": "https://store.steampowered.com/app/3812660/",
@@ -9805,6 +10203,10 @@
       "steam_appid": 1158160,
       "source": "https://store.steampowered.com/app/1158160/"
     },
+    "Core Keeper": {
+      "steam_appid": 1621690,
+      "source": "https://store.steampowered.com/app/1621690/"
+    },
     "Crash Bandicoot 4: It's About Time": {
       "steam_appid": 1378990,
       "source": "https://store.steampowered.com/app/1378990/"
@@ -9824,6 +10226,10 @@
     "CRISIS CORE –FINAL FANTASY VII– REUNION PS4 & PS5": {
       "steam_appid": 1608070,
       "source": "https://store.steampowered.com/app/1608070/"
+    },
+    "Crisis Wing": {
+      "steam_appid": 1402090,
+      "source": "https://store.steampowered.com/app/1402090/"
     },
     "Cronos: The New Dawn": {
       "steam_appid": 2101960,
@@ -10289,6 +10695,11 @@
       "igdb_game_id": 389443,
       "source": "https://www.igdb.com/games/god-of-war-sons-of-sparta"
     },
+    "GODBREAKERS": {
+      "steam_appid": 2687400,
+      "source": "https://store.steampowered.com/app/2687400/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2687400/22c96009885b8a3598662b2531b553f51ed44442/header.jpg"
+    },
     "Golfing Over It with Alva Majo": {
       "steam_appid": 817510,
       "source": "https://store.steampowered.com/app/817510/"
@@ -10297,6 +10708,10 @@
       "steam_appid": 3080510,
       "source": "https://store.steampowered.com/app/3080510/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3080510/f7453a5bc138993b4518e14072c0fd3654fc8561/header.jpg"
+    },
+    "Gord": {
+      "steam_appid": 1351210,
+      "source": "https://store.steampowered.com/app/1351210/"
     },
     "Gran Turismo 7": {
       "igdb_image_id": "co2g84",
@@ -10476,6 +10891,10 @@
       "steam_appid": 2799860,
       "source": "https://store.steampowered.com/app/2799860/"
     },
+    "Incantation": {
+      "steam_appid": 2328540,
+      "source": "https://store.steampowered.com/app/2328540/"
+    },
     "Indiana Jones and the Staff of Kings": {
       "igdb_image_id": "co9b11",
       "igdb_game_id": 329026,
@@ -10558,6 +10977,10 @@
       "steam_appid": 1977170,
       "source": "https://store.steampowered.com/app/1977170/"
     },
+    "Justice Sucks": {
+      "steam_appid": 856890,
+      "source": "https://store.steampowered.com/app/856890/"
+    },
     "Kaku Ancient Seal": {
       "steam_appid": 1179580,
       "source": "https://store.steampowered.com/app/1179580/"
@@ -10590,6 +11013,10 @@
     "Klonoa Phantasy Reverie Series": {
       "steam_appid": 1730680,
       "source": "https://store.steampowered.com/app/1730680/"
+    },
+    "Knightin'+": {
+      "steam_appid": 922710,
+      "source": "https://store.steampowered.com/app/922710/"
     },
     "L.O.L. Surprise! B.B.s BORN TO TRAVEL": {
       "steam_appid": 1785270,
@@ -10659,6 +11086,10 @@
     "Little Big Adventure – Twinsen's Quest": {
       "steam_appid": 2318070,
       "source": "https://store.steampowered.com/app/2318070/"
+    },
+    "Little Kitty, Big City": {
+      "steam_appid": 1177980,
+      "source": "https://store.steampowered.com/app/1177980/"
     },
     "Little Nightmares": {
       "steam_appid": 424840,
@@ -10986,6 +11417,14 @@
       "steam_appid": 275850,
       "source": "https://store.steampowered.com/app/275850/"
     },
+    "No Son of Mine": {
+      "steam_appid": 1987500,
+      "source": "https://store.steampowered.com/app/1987500/"
+    },
+    "Noctuary": {
+      "steam_appid": 2143680,
+      "source": "https://store.steampowered.com/app/2143680/"
+    },
     "OCTOPATH TRAVELER 0": {
       "steam_appid": 3014320,
       "source": "https://store.steampowered.com/app/3014320/",
@@ -11003,6 +11442,10 @@
       "steam_appid": 619390,
       "source": "https://store.steampowered.com/app/619390/"
     },
+    "OlliOlli World": {
+      "steam_appid": 1190170,
+      "source": "https://store.steampowered.com/app/1190170/"
+    },
     "Once Upon A KATAMARI": {
       "steam_appid": 1880620,
       "source": "https://store.steampowered.com/app/1880620/",
@@ -11012,9 +11455,17 @@
       "steam_appid": 549860,
       "source": "https://store.steampowered.com/app/549860/"
     },
+    "ONI: Road to be the Mightiest Oni": {
+      "steam_appid": 2101190,
+      "source": "https://store.steampowered.com/app/2101190/"
+    },
     "Onimusha: Way of the Sword": {
       "steam_appid": 2638890,
       "source": "https://store.steampowered.com/app/2638890/"
+    },
+    "Out of Sight": {
+      "steam_appid": 2526310,
+      "source": "https://store.steampowered.com/app/2526310/"
     },
     "Outer Wilds": {
       "steam_appid": 753640,
@@ -11052,9 +11503,19 @@
       "steam_appid": 981980,
       "source": "https://store.steampowered.com/app/981980/"
     },
+    "PAW Patrol Rescue Wheels: Championship": {
+      "steam_appid": 3291010,
+      "source": "https://store.steampowered.com/app/3291010/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3291010/0e23ddf9b934b82c7d994f4c41fb6d30ebcf2c6a/header.jpg"
+    },
     "PAW Patrol World": {
       "steam_appid": 1952520,
       "source": "https://store.steampowered.com/app/1952520/"
+    },
+    "PAW Patrol: Dino World": {
+      "steam_appid": 3525790,
+      "source": "https://store.steampowered.com/app/3525790/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3525790/22a983742995beba253cfd2910eaaaae937b193a/header.jpg"
     },
     "PAW Patrol: Grand Prix": {
       "steam_appid": 1770490,
@@ -11075,6 +11536,11 @@
     "Phasmophobia": {
       "steam_appid": 739630,
       "source": "https://store.steampowered.com/app/739630/"
+    },
+    "Pinchcliffe Grand Prix Anniversary Edition": {
+      "igdb_image_id": "co9uva",
+      "igdb_game_id": 345121,
+      "source": "https://www.igdb.com/games/pinchcliffe-grand-prix-anniversary-edition"
     },
     "Pistol Whip": {
       "steam_appid": 1079800,
@@ -11138,6 +11604,10 @@
       "steam_appid": 1024650,
       "source": "https://store.steampowered.com/app/1024650/"
     },
+    "Portrait of a Torn": {
+      "steam_appid": 3059500,
+      "source": "https://store.steampowered.com/app/3059500/"
+    },
     "Potionomics: Masterwork Edition": {
       "steam_appid": 1874490,
       "source": "https://store.steampowered.com/app/1874490/"
@@ -11150,6 +11620,14 @@
     "Prince of Persia The Lost Crown": {
       "steam_appid": 2751000,
       "source": "https://store.steampowered.com/app/2751000/"
+    },
+    "Project Nightmares Case 36: Henrietta Kedward": {
+      "steam_appid": 812070,
+      "source": "https://store.steampowered.com/app/812070/"
+    },
+    "Project Songbird": {
+      "steam_appid": 3180410,
+      "source": "https://store.steampowered.com/app/3180410/"
     },
     "PROJECT ZERO: MAIDEN OF BLACK WATER": {
       "steam_appid": 1732190,
@@ -11400,6 +11878,10 @@
       "steam_appid": 1196090,
       "source": "https://store.steampowered.com/app/1196090/"
     },
+    "Scholar's Mate": {
+      "steam_appid": 2095510,
+      "source": "https://store.steampowered.com/app/2095510/"
+    },
     "Scorn": {
       "steam_appid": 698670,
       "source": "https://store.steampowered.com/app/698670/"
@@ -11444,6 +11926,10 @@
     "Shogun Showdown": {
       "steam_appid": 2084000,
       "source": "https://store.steampowered.com/app/2084000/"
+    },
+    "Shovel Knight Dig": {
+      "steam_appid": 1416050,
+      "source": "https://store.steampowered.com/app/1416050/"
     },
     "Sid Meier's Civilization VII": {
       "steam_appid": 1295660,
@@ -11675,6 +12161,10 @@
       "source": "https://store.steampowered.com/app/2331020/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2331020/687ea9888c0c0dac268c88ab97d60038518cded8/header.jpg"
     },
+    "Tales of Kenzera: ZAU": {
+      "steam_appid": 2316580,
+      "source": "https://store.steampowered.com/app/2316580/"
+    },
     "Taxi Life: A City Driving Simulator": {
       "steam_appid": 1351240,
       "source": "https://store.steampowered.com/app/1351240/"
@@ -11737,10 +12227,23 @@
       "steam_appid": 2230650,
       "source": "https://store.steampowered.com/app/2230650/"
     },
+    "The 9th Charnel": {
+      "steam_appid": 2005690,
+      "source": "https://store.steampowered.com/app/2005690/"
+    },
     "The Adventures of Elliot: The Millennium Tales": {
       "steam_appid": 3483510,
       "source": "https://store.steampowered.com/app/3483510/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3483510/3c96b19255b69aa9b2e131dda3e19d622b0d6562/header.jpg"
+    },
+    "The Alighieri Circle: Dante's Bloodline": {
+      "steam_appid": 4262620,
+      "source": "https://store.steampowered.com/app/4262620/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262620/9f2e8264f3b44e347908b77331cf36ce63cb7fe9/header.jpg"
+    },
+    "The Axis Unseen": {
+      "steam_appid": 1807810,
+      "source": "https://store.steampowered.com/app/1807810/"
     },
     "The Beast Inside": {
       "steam_appid": 792300,
@@ -11815,6 +12318,10 @@
       "steam_appid": 1668510,
       "source": "https://store.steampowered.com/app/1668510/"
     },
+    "The Long Dark": {
+      "steam_appid": 305620,
+      "source": "https://store.steampowered.com/app/305620/"
+    },
     "The Lord of the Rings: Return to Moria": {
       "steam_appid": 2933130,
       "source": "https://store.steampowered.com/app/2933130/"
@@ -11863,6 +12370,10 @@
     "The Rogue Prince of Persia": {
       "steam_appid": 2717880,
       "source": "https://store.steampowered.com/app/2717880/"
+    },
+    "The Rumble Fish 2": {
+      "steam_appid": 2059960,
+      "source": "https://store.steampowered.com/app/2059960/"
     },
     "The Smurfs – Dreams": {
       "steam_appid": 2602020,
@@ -12094,9 +12605,18 @@
       "steam_appid": 2239550,
       "source": "https://store.steampowered.com/app/2239550/"
     },
+    "Way of the Hunter 2": {
+      "steam_appid": 2543830,
+      "source": "https://store.steampowered.com/app/2543830/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2543830/710a53f9f052dbcd449e31cebb082767139025a1/header.jpg"
+    },
     "What Remains of Edith Finch": {
       "steam_appid": 501300,
       "source": "https://store.steampowered.com/app/501300/"
+    },
+    "White Day: A Labyrinth Named School": {
+      "steam_appid": 466130,
+      "source": "https://store.steampowered.com/app/466130/"
     },
     "Wingspan": {
       "steam_appid": 1054490,
@@ -12106,9 +12626,17 @@
       "steam_appid": 2006140,
       "source": "https://store.steampowered.com/app/2006140/"
     },
+    "WiZmans World Re;Try PS4 & PS5": {
+      "steam_appid": 2214620,
+      "source": "https://store.steampowered.com/app/2214620/"
+    },
     "Wobbly Life": {
       "steam_appid": 1211020,
       "source": "https://store.steampowered.com/app/1211020/"
+    },
+    "WONDER BOY ASHA in Monster World": {
+      "steam_appid": 1420080,
+      "source": "https://store.steampowered.com/app/1420080/"
     },
     "Wonder Boy: The Dragon's Trap": {
       "steam_appid": 543260,
