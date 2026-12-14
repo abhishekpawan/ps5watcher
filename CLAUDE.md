@@ -38,7 +38,7 @@ A free, public, open-source website that tracks **every way of playing PS5 games
 ## Where things are decided elsewhere
 
 - **DNS, domains, Cloudflare** (`ps5watcher.com`, Cloudflare Registrar and DNS) are IT work: do and record them in the owner's private IT workspace (`D:\TheGrid\TheGridServers`, read its `CLAUDE.md`).
-- **Launch posts** (Reddit, X, LinkedIn, Hacker News): the marketing studio `D:\TheGrid\MarketingStudio` (`marketing-writer`, `community-post`, `linkedin-post`, `thumbnail`). Connect this product with `marketing-onboard` when it is close to launch.
+- **Launch posts** (Reddit, X, LinkedIn, Hacker News): the marketing studio `D:\TheGrid\MarketingStudio` (`marketing-writer`, `community-post`, `linkedin-post`, `thumbnail`). This product's card, drafts and post log: `products/ps5watcher/` there.
 
 ## End of every session
 
