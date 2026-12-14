@@ -195,10 +195,21 @@
     return d;
   }
 
+  function artEntry(title) { return state.games && state.games.art && state.games.art[title]; }
+
   function artId(title) {
-    var a = state.games && state.games.art && state.games.art[title];
+    var a = artEntry(title);
     return a && Number.isInteger(a.steam_appid) && a.steam_appid > 0 ? a.steam_appid : null;
   }
+
+  // IGDB cover id for games not sold on Steam (DATA-CONTRACT.md, art). Steam stays first.
+  function igdbId(title) {
+    var a = artEntry(title);
+    return a && !artId(title) && typeof a.igdb_image_id === 'string' && /^[a-z0-9]+$/.test(a.igdb_image_id) ? a.igdb_image_id : null;
+  }
+
+  // True when the game has a real cover (Steam or IGDB): used for ranking, so covered games come first.
+  function hasArt(title) { return !!(artId(title) || igdbId(title)); }
 
   // Newer Steam apps keep their header under a hashed folder: games.json then gives the exact address (art.image).
   var STEAM_NEW = 'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/';
@@ -207,13 +218,60 @@
     return typeof u === 'string' && u.indexOf(STEAM_NEW + id + '/') === 0 && !/["'<>\s?#]/.test(u) ? u : null;
   }
 
-  // Official Steam header art if we know the game's app id, otherwise an initials tile.
+  /* Designed title tile for games with no cover at all: the title on a dark tinted gradient.
+     Six tones that sit with the violet accent; the tone comes from a hash of the title, so it never changes.
+     Small boxes (xs, sm, thumb, md on phones) show up to three initials; md on wide screens and lg show the title. */
+  var TILE_SKIP = { the: 1, of: 1, and: 1, a: 1, an: 1, in: 1, to: 1, for: 1, on: 1 };
+  function tileInitials(t) {
+    var w = String(t).replace(/[^A-Za-z0-9 ]+/g, ' ').trim().split(/\s+/).filter(Boolean);
+    var k = w.filter(function (x) { return !TILE_SKIP[x.toLowerCase()]; });
+    if (k.length) w = k;
+    if (w.length < 2) return ((w[0] || '?').slice(0, 2)).toUpperCase();
+    return w.slice(0, 3).map(function (x) { return x[0]; }).join('').toUpperCase();
+  }
+
+  function titleTile(title, cls) {
+    var n = 0;
+    for (var i = 0; i < title.length; i++) n = (n * 31 + title.charCodeAt(i)) >>> 0;
+    var d = h('div', 'cover ' + cls + ' tt tone-' + (n % 6) + (title.length > 26 ? ' long' : ''));
+    // Both are in the tile; the CSS shows the title where the box is big enough and the initials where it is not.
+    d.appendChild(h('span', 'tt-text', title));
+    d.appendChild(h('span', 'tt-ini', tileInitials(title)));
+    d.setAttribute('aria-hidden', 'true');
+    return d;
+  }
+
+  // IGDB portrait cover, shown whole and centred over a blurred, darkened copy of itself that fills the landscape box.
+  // Two images (no inline styles: the page's CSP blocks them).
+  var IGDB = 'https://images.igdb.com/igdb/image/upload/';
+  function igdbImg(id, cls, alt) {
+    var img = new Image();
+    img.className = cls;
+    img.alt = alt;
+    img.width = 264; img.height = 374;
+    img.loading = 'lazy'; img.decoding = 'async'; img.referrerPolicy = 'no-referrer';
+    img.srcset = IGDB + 't_cover_big/' + id + '.jpg 1x, ' + IGDB + 't_cover_big_2x/' + id + '.jpg 2x';
+    img.src = IGDB + 't_cover_big/' + id + '.jpg';
+    return img;
+  }
+
+  // Official Steam header art if we know the game's app id, an IGDB cover otherwise, else a title tile.
   function cover(title, cls) {
+    var gid = igdbId(title);
+    if (gid) {
+      var gw = h('div', 'cover igdb ' + cls);
+      var bg = igdbImg(gid, 'cover-bg', '');
+      bg.setAttribute('aria-hidden', 'true');
+      var fg = igdbImg(gid, 'cover-fg', title);
+      fg.addEventListener('error', function () { gw.replaceWith(titleTile(title, cls)); });
+      gw.appendChild(bg); gw.appendChild(fg);
+      return gw;
+    }
     var id = artId(title);
-    if (!id) return tile(title, 'cover ' + cls);
+    if (!id) return titleTile(title, cls);
     var wrap = h('div', 'cover ' + cls);
     var img = new Image();
-    img.addEventListener('error', function () { wrap.replaceWith(tile(title, 'cover ' + cls)); });
+    img.addEventListener('error', function () { wrap.replaceWith(titleTile(title, cls)); });
     img.alt = title;
     img.width = 460; img.height = 215;
     img.loading = 'lazy'; img.decoding = 'async'; img.referrerPolicy = 'no-referrer';
@@ -379,7 +437,7 @@
   // The game with the highest step; ties go to one with cover art, then one with an fps figure.
   function bestGame(rows) {
     var best = null;
-    function score(g) { return (g.level * 4) + (artId(g.title) ? 2 : 0) + (g.fps ? 1 : 0); }
+    function score(g) { return (g.level * 4) + (hasArt(g.title) ? 2 : 0) + (g.fps ? 1 : 0); }
     rows.forEach(function (g) { if (!best || score(g) > score(best)) best = g; });
     return best;
   }
@@ -1067,7 +1125,7 @@
 
   // Best first: highest step, then has cover art, then listed by more projects, then title.
   function byPromise(a, b) {
-    return (b.best - a.best) || ((artId(b.title) ? 1 : 0) - (artId(a.title) ? 1 : 0)) || (b.rows.length - a.rows.length) || a.title.localeCompare(b.title);
+    return (b.best - a.best) || ((hasArt(b.title) ? 1 : 0) - (hasArt(a.title) ? 1 : 0)) || (b.rows.length - a.rows.length) || a.title.localeCompare(b.title);
   }
 
   // Every game title in the chosen order (cached per games.json). Newest first = most recent row date
@@ -1332,7 +1390,7 @@
       hits.push({ t: t, s: s });
     });
     hits.sort(function (a, b) {
-      return (a.s - b.s) || (b.t.best - a.t.best) || ((artId(b.t.title) ? 1 : 0) - (artId(a.t.title) ? 1 : 0)) || (a.t.n.length - b.t.n.length) || a.t.title.localeCompare(b.t.title);
+      return (a.s - b.s) || (b.t.best - a.t.best) || ((hasArt(b.t.title) ? 1 : 0) - (hasArt(a.t.title) ? 1 : 0)) || (a.t.n.length - b.t.n.length) || a.t.title.localeCompare(b.t.title);
     });
     return hits.map(function (h2) { return h2.t; });
   }
@@ -1473,8 +1531,7 @@
   }
 
   function steamBlock(title, strong) {
-    var a = state.games && state.games.art && state.games.art[title];
-    var u = a && safeUrl(a.source);
+    var u = artId(title) && safeUrl(artEntry(title).source); // Steam entries only: an IGDB source is not a store page
     if (!u) return null;
     var b = h('div', 'steam' + (strong ? ' strong' : ''));
     b.appendChild(h('p', null, 'A PC version of this game is sold on Steam. That is the easiest and safest way to play it on PC.'));

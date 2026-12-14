@@ -257,16 +257,33 @@ else if (games) {
           }
         }
       }
-      // art: optional map title -> { steam_appid, source }
+      // art: optional map title -> Steam entry { steam_appid, source, image? } or IGDB entry { igdb_image_id, igdb_game_id, source }
       if ('art' in games) {
         if (!isObj(games.art)) err(f, '$.art', 'must be an object keyed by game title');
         else {
           counts.art = Object.keys(games.art).length;
           const titles = new Set(games.games.map((g) => g.title));
           const appids = new Map();
+          const igdbIds = new Map();
           for (const [title, a] of Object.entries(games.art)) {
             const ap = `$.art[${JSON.stringify(title)}]`;
             if (!titles.has(title)) err(f, ap, 'key is not a title in games');
+            if (!isObj(a)) { err(f, ap, 'must be an object'); continue; }
+            const isSteam = 'steam_appid' in a, isIgdb = 'igdb_image_id' in a || 'igdb_game_id' in a;
+            if (isSteam && isIgdb) { err(f, ap, 'has both a Steam and an IGDB entry; use one'); continue; }
+            if (!isSteam && !isIgdb) { err(f, ap, 'has neither steam_appid nor igdb_image_id/igdb_game_id'); continue; }
+            if (isIgdb) {
+              if (!checkKeys(f, ap, a, ['igdb_image_id', 'igdb_game_id', 'source'])) continue;
+              if (typeof a.igdb_image_id !== 'string' || !/^[a-z0-9]+$/.test(a.igdb_image_id)) err(f, ap + '.igdb_image_id', 'must be lowercase letters and digits only');
+              if (!Number.isInteger(a.igdb_game_id) || a.igdb_game_id <= 0) err(f, ap + '.igdb_game_id', 'must be a positive integer');
+              else {
+                if (igdbIds.has(a.igdb_game_id)) warn(f, ap, `same IGDB game ${a.igdb_game_id} as "${igdbIds.get(a.igdb_game_id)}"`);
+                igdbIds.set(a.igdb_game_id, title);
+              }
+              if (typeof a.source !== 'string' || !a.source.startsWith('https://www.igdb.com/games/') || a.source.length <= 'https://www.igdb.com/games/'.length || /["'<>\s?#]/.test(a.source)) err(f, ap + '.source', 'must be https://www.igdb.com/games/<slug>');
+              else checkUrl(f, ap + '.source', a.source);
+              continue;
+            }
             if (!checkKeys(f, ap, a, ['steam_appid', 'source'], ['image'])) continue;
             if (!Number.isInteger(a.steam_appid) || a.steam_appid <= 0) err(f, ap + '.steam_appid', 'must be a positive integer');
             else {

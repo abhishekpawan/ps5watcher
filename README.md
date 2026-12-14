@@ -45,5 +45,6 @@ Compatibility data comes from each project's own public list; credit for the emu
 
 - Code: [MIT](LICENSE)
 - Data in `site/data/`: [CC BY 4.0](site/data/LICENSE.md), free to reuse with a link back to PS5 Watcher.
+- Cover art: the `art` entries point to images owned by their publishers, shown through Steam and [IGDB.com](https://www.igdb.com/); IGDB ids are IGDB's data, not covered by CC BY 4.0.
 
 Fan-made. Not affiliated with or endorsed by Sony Interactive Entertainment or any project listed. "PS5" is used only to describe the subject. Game images are loaded from Steam's servers and belong to their owners.

@@ -108,6 +108,13 @@ One row per game × project. `project` is a `projects[].id`. `fps` is a string l
 
 - `art` (added 2026-12-13): optional cover art per game, keyed by the exact `title`. `steam_appid` is the game's own Steam store app id (a number), verified on its store page (`source`), only for games actually sold on Steam. Titles without an entry get a plain initials tile on the page. The page loads the official Steam header image from Steam's CDN; we never copy game art into the repo.
 - `art[title].image` (added 2026-12-14, optional): Steam's own header image URL for that app, copied from the store API's `header_image` (`https://store.steampowered.com/api/appdetails?appids=<id>`) without its `?t=` query. Must start with `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/<steam_appid>/`. Set it only when the old address `https://cdn.cloudflare.steamstatic.com/steam/apps/<steam_appid>/header.jpg` does not load (newer Steam apps keep their art under a hashed folder); the page and the build use `image` when present, else the old address.
+- **IGDB covers** (added 2026-12-14) for games not sold on Steam. An `art` entry is either a Steam entry (above) or an IGDB entry, never both:
+  `"Ghost of Yōtei": { "igdb_image_id": "co9abc", "igdb_game_id": 123456, "source": "https://www.igdb.com/games/<igdb slug>" }`
+  - `igdb_image_id`: the game's cover `image_id` from the IGDB API (lowercase letters and digits only). The page and the build load `https://images.igdb.com/igdb/image/upload/t_cover_big/<igdb_image_id>.jpg` (264×374, portrait; `t_cover_big_2x` for sharp screens).
+  - `igdb_game_id`: the IGDB game id (positive integer). `source`: that game's IGDB page (`https://www.igdb.com/games/<slug>`), so every cover has a path back to its source.
+  - Only for an exact match: the game is on PS5 in IGDB, and its name (or one of its IGDB alternative names) is the same title after the page's `norm()`. Steam stays first: never add an IGDB entry for a title that has a Steam one.
+  - Written by `tools/igdb-covers.mjs` (needs `IGDB_CLIENT_ID` / `IGDB_CLIENT_SECRET` in the gitignored `.env`). Rerun it in the weekly content pass: IGDB removes replaced images after 30 days.
+  - Licence: IGDB ids and every cover image belong to IGDB and the games' publishers. They are **not** part of this repo's CC BY 4.0 data licence. The page credits "Cover art: Steam and IGDB.com" in the footer (IGDB asks for a visible credit in a fixed place).
 
 ## `site/data/firmware.json` (jailbreak watch)
 

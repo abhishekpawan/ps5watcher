@@ -34,7 +34,7 @@ On a deployed site the page first tries the data files on GitHub (`data_live_bas
 ## What to check after a change
 
 - Open the page at about 375, 768 and 1280 px wide: no sideways scrolling.
-- Browser console: no errors. The page's Content Security Policy blocks anything that is not from this site, `raw.githubusercontent.com`, Steam's cover-image host or GitHub's avatar host.
+- Browser console: no errors. The page's Content Security Policy blocks anything that is not from this site, `raw.githubusercontent.com`, Steam's two cover-image hosts, IGDB's image host (`images.igdb.com`) or GitHub's avatar host.
 - Keyboard: Tab through the page; every project's "See all games" button must open and close with Enter or Space, and show a visible focus ring.
 - With the sample data, open SampleEmu (more than 30 games) and use "Show 30 more", the step filters and the search box.
 

@@ -9234,6 +9234,11 @@
       "steam_appid": 2695430,
       "source": "https://store.steampowered.com/app/2695430/"
     },
+    "AAA Dynamic Scenes": {
+      "igdb_image_id": "co97k8",
+      "igdb_game_id": 326907,
+      "source": "https://www.igdb.com/games/aaa-dynamic-scenes"
+    },
     "Abiotic Factor": {
       "steam_appid": 427410,
       "source": "https://store.steampowered.com/app/427410/"
@@ -9284,6 +9289,11 @@
       "steam_appid": 1934680,
       "source": "https://store.steampowered.com/app/1934680/"
     },
+    "Alan Wake Remastered": {
+      "igdb_image_id": "co65aa",
+      "igdb_game_id": 167611,
+      "source": "https://www.igdb.com/games/alan-wake-remastered"
+    },
     "Alex Kidd in Miracle World DX": {
       "steam_appid": 1333470,
       "source": "https://store.steampowered.com/app/1333470/"
@@ -9333,6 +9343,16 @@
       "steam_appid": 1887840,
       "source": "https://store.steampowered.com/app/1887840/"
     },
+    "Ape Academy 2": {
+      "igdb_image_id": "co9zg7",
+      "igdb_game_id": 242358,
+      "source": "https://www.igdb.com/games/ape-academy-2--1"
+    },
+    "Ape Escape": {
+      "igdb_image_id": "co4t63",
+      "igdb_game_id": 203212,
+      "source": "https://www.igdb.com/games/ape-escape--2"
+    },
     "Aphelion": {
       "steam_appid": 1966410,
       "source": "https://store.steampowered.com/app/1966410/",
@@ -9345,6 +9365,11 @@
     "Aragami 2": {
       "steam_appid": 1158370,
       "source": "https://store.steampowered.com/app/1158370/"
+    },
+    "Arcade Game Zone": {
+      "igdb_image_id": "co8cmy",
+      "igdb_game_id": 279251,
+      "source": "https://www.igdb.com/games/arcade-game-zone"
     },
     "Arcade Paradise": {
       "steam_appid": 1388870,
@@ -9436,9 +9461,24 @@
       "steam_appid": 1121780,
       "source": "https://store.steampowered.com/app/1121780/"
     },
+    "ASTRO BOT": {
+      "igdb_image_id": "coba3k",
+      "igdb_game_id": 303811,
+      "source": "https://www.igdb.com/games/astro-bot"
+    },
+    "ASTRO's PLAYROOM": {
+      "igdb_image_id": "co9hb4",
+      "igdb_game_id": 134597,
+      "source": "https://www.igdb.com/games/astros-playroom"
+    },
     "ASTRONEER": {
       "steam_appid": 361420,
       "source": "https://store.steampowered.com/app/361420/"
+    },
+    "Asylum": {
+      "igdb_image_id": "co9ph6",
+      "igdb_game_id": 86391,
+      "source": "https://www.igdb.com/games/asylum--1"
     },
     "Atari 50th Anniversary Celebration": {
       "steam_appid": 1919470,
@@ -9538,6 +9578,11 @@
       "steam_appid": 2397250,
       "source": "https://store.steampowered.com/app/2397250/"
     },
+    "Bigfoot's Journey": {
+      "igdb_image_id": "co7j5y",
+      "igdb_game_id": 279022,
+      "source": "https://www.igdb.com/games/bigfoots-journey"
+    },
     "Biomutant": {
       "steam_appid": 597820,
       "source": "https://store.steampowered.com/app/597820/"
@@ -9575,9 +9620,19 @@
       "steam_appid": 1016950,
       "source": "https://store.steampowered.com/app/1016950/"
     },
+    "BloodRayne 2: ReVamped": {
+      "igdb_image_id": "co491r",
+      "igdb_game_id": 178177,
+      "source": "https://www.igdb.com/games/bloodrayne-2-revamped"
+    },
     "BloodRayne Betrayal: Fresh Bites": {
       "steam_appid": 1550260,
       "source": "https://store.steampowered.com/app/1550260/"
+    },
+    "BloodRayne: ReVamped": {
+      "igdb_image_id": "co491q",
+      "igdb_game_id": 178176,
+      "source": "https://www.igdb.com/games/bloodrayne-revamped"
     },
     "Bloodwash": {
       "steam_appid": 1598160,
@@ -9708,6 +9763,11 @@
       "steam_appid": 1681870,
       "source": "https://store.steampowered.com/app/1681870/"
     },
+    "Code Violet": {
+      "igdb_image_id": "coa6dd",
+      "igdb_game_id": 328275,
+      "source": "https://www.igdb.com/games/code-violet"
+    },
     "Coffee Talk": {
       "steam_appid": 914800,
       "source": "https://store.steampowered.com/app/914800/"
@@ -9785,6 +9845,11 @@
       "steam_appid": 1248080,
       "source": "https://store.steampowered.com/app/1248080/"
     },
+    "Dark Alliance": {
+      "igdb_image_id": "co30ps",
+      "igdb_game_id": 127348,
+      "source": "https://www.igdb.com/games/dungeons-and-dragons-dark-alliance"
+    },
     "Darkest Dungeon II": {
       "steam_appid": 1940340,
       "source": "https://store.steampowered.com/app/1940340/"
@@ -9838,6 +9903,16 @@
       "steam_appid": 2928600,
       "source": "https://store.steampowered.com/app/2928600/"
     },
+    "Demon's Souls": {
+      "igdb_image_id": "co2kj9",
+      "igdb_game_id": 134606,
+      "source": "https://www.igdb.com/games/demons-souls"
+    },
+    "Destruction AllStars": {
+      "igdb_image_id": "co2gw6",
+      "igdb_game_id": 134587,
+      "source": "https://www.igdb.com/games/destruction-allstars"
+    },
     "Devil May Cry 5 Series": {
       "steam_appid": 601150,
       "source": "https://store.steampowered.com/app/601150/"
@@ -9866,6 +9941,16 @@
     "Disney Illusion Island Starring Mickey & Friends": {
       "steam_appid": 2054660,
       "source": "https://store.steampowered.com/app/2054660/"
+    },
+    "Disney•Pixar Toy Story 2: Buzz Lightyear to the Rescue!": {
+      "igdb_image_id": "co8clp",
+      "igdb_game_id": 305791,
+      "source": "https://www.igdb.com/games/toy-story-2-buzz-lightyear-to-the-rescue--2"
+    },
+    "Disney•Pixar Up": {
+      "igdb_image_id": "co9w1x",
+      "igdb_game_id": 277656,
+      "source": "https://www.igdb.com/games/up--5"
     },
     "Dispatch": {
       "steam_appid": 2592160,
@@ -9956,6 +10041,11 @@
       "steam_appid": 3008130,
       "source": "https://store.steampowered.com/app/3008130/"
     },
+    "EA SPORTS College Football 25": {
+      "igdb_image_id": "co87hg",
+      "igdb_game_id": 172021,
+      "source": "https://www.igdb.com/games/ea-sports-college-football-25"
+    },
     "EA SPORTS FC 25": {
       "steam_appid": 2669320,
       "source": "https://store.steampowered.com/app/2669320/"
@@ -9974,6 +10064,11 @@
       "steam_appid": 3230400,
       "source": "https://store.steampowered.com/app/3230400/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230400/979a5bffcde6f49d7e56ca9db6980256d3a96ad6/header.jpg"
+    },
+    "EA SPORTS UFC 5": {
+      "igdb_image_id": "co71e9",
+      "igdb_game_id": 255901,
+      "source": "https://www.igdb.com/games/ea-sports-ufc-5"
     },
     "EA SPORTS WRC": {
       "steam_appid": 1849250,
@@ -10013,6 +10108,11 @@
     "F.I.S.T.: Forged In Shadow Torch": {
       "steam_appid": 1330470,
       "source": "https://store.steampowered.com/app/1330470/"
+    },
+    "F1 23": {
+      "igdb_image_id": "co6g3a",
+      "igdb_game_id": 240558,
+      "source": "https://www.igdb.com/games/f1-23"
     },
     "Fairy Fencer F: Refrain Chord": {
       "steam_appid": 2228390,
@@ -10102,6 +10202,11 @@
       "steam_appid": 2141040,
       "source": "https://store.steampowered.com/app/2141040/"
     },
+    "Fortnite": {
+      "igdb_image_id": "codvcy",
+      "igdb_game_id": 1905,
+      "source": "https://www.igdb.com/games/fortnite"
+    },
     "Forza Horizon 5": {
       "steam_appid": 1551360,
       "source": "https://store.steampowered.com/app/1551360/"
@@ -10137,6 +10242,11 @@
     "Ghost of Tsushima": {
       "steam_appid": 2215430,
       "source": "https://store.steampowered.com/app/2215430/"
+    },
+    "Ghost of Yōtei": {
+      "igdb_image_id": "co9coo",
+      "igdb_game_id": 317627,
+      "source": "https://www.igdb.com/games/ghost-of-yotei"
     },
     "Ghost Song": {
       "steam_appid": 347800,
@@ -10174,6 +10284,11 @@
       "steam_appid": 2322010,
       "source": "https://store.steampowered.com/app/2322010/"
     },
+    "God of War: Sons of Sparta": {
+      "igdb_image_id": "cobigb",
+      "igdb_game_id": 389443,
+      "source": "https://www.igdb.com/games/god-of-war-sons-of-sparta"
+    },
     "Golfing Over It with Alva Majo": {
       "steam_appid": 817510,
       "source": "https://store.steampowered.com/app/817510/"
@@ -10182,6 +10297,11 @@
       "steam_appid": 3080510,
       "source": "https://store.steampowered.com/app/3080510/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3080510/f7453a5bc138993b4518e14072c0fd3654fc8561/header.jpg"
+    },
+    "Gran Turismo 7": {
+      "igdb_image_id": "co2g84",
+      "igdb_game_id": 101006,
+      "source": "https://www.igdb.com/games/gran-turismo-7"
     },
     "Grand Theft Auto III – The Definitive Edition": {
       "steam_appid": 1546970,
@@ -10295,6 +10415,11 @@
       "steam_appid": 367520,
       "source": "https://store.steampowered.com/app/367520/"
     },
+    "Horizon Chase 2": {
+      "igdb_image_id": "co55i9",
+      "igdb_game_id": 215062,
+      "source": "https://www.igdb.com/games/horizon-chase-2"
+    },
     "Horizon Forbidden West": {
       "steam_appid": 2420110,
       "source": "https://store.steampowered.com/app/2420110/"
@@ -10306,6 +10431,11 @@
     "Horizon Zero Dawn Remastered": {
       "steam_appid": 2561580,
       "source": "https://store.steampowered.com/app/2561580/"
+    },
+    "Hot Shots Golf 2": {
+      "igdb_image_id": "co9qpn",
+      "igdb_game_id": 232407,
+      "source": "https://www.igdb.com/games/hot-shots-golf-2--1"
     },
     "HOT WHEELS Infinite Rush": {
       "steam_appid": 2821390,
@@ -10333,6 +10463,11 @@
       "steam_appid": 1315210,
       "source": "https://store.steampowered.com/app/1315210/"
     },
+    "In rays of the Light": {
+      "igdb_image_id": "co2upb",
+      "igdb_game_id": 144416,
+      "source": "https://www.igdb.com/games/in-rays-of-the-light"
+    },
     "In Sound Mind": {
       "steam_appid": 1119980,
       "source": "https://store.steampowered.com/app/1119980/"
@@ -10340,6 +10475,11 @@
     "INAZUMA ELEVEN: Victory Road": {
       "steam_appid": 2799860,
       "source": "https://store.steampowered.com/app/2799860/"
+    },
+    "Indiana Jones and the Staff of Kings": {
+      "igdb_image_id": "co9b11",
+      "igdb_game_id": 329026,
+      "source": "https://www.igdb.com/games/indiana-jones-and-the-staff-of-kings--1"
     },
     "Infliction: Extended Cut": {
       "steam_appid": 692100,
@@ -10352,6 +10492,11 @@
     "Insomnis": {
       "steam_appid": 1000700,
       "source": "https://store.steampowered.com/app/1000700/"
+    },
+    "Instant Sports Plus": {
+      "igdb_image_id": "cocj1a",
+      "igdb_game_id": 191350,
+      "source": "https://www.igdb.com/games/instant-sports-plus"
     },
     "Invincible VS": {
       "steam_appid": 2353060,
@@ -10369,6 +10514,11 @@
     "It Takes Two PS4 & PS5": {
       "steam_appid": 1426210,
       "source": "https://store.steampowered.com/app/1426210/"
+    },
+    "Jak and Daxter: The Precursor Legacy": {
+      "igdb_image_id": "co953g",
+      "igdb_game_id": 325261,
+      "source": "https://www.igdb.com/games/jak-and-daxter-the-precursor-legacy--3"
     },
     "Jay and Silent Bob: Chronic Blunt Punch": {
       "steam_appid": 1346290,
@@ -10393,6 +10543,11 @@
     "Jumanji: The Video Game": {
       "steam_appid": 896950,
       "source": "https://store.steampowered.com/app/896950/"
+    },
+    "Jurassic Park Classic Games Collection": {
+      "igdb_image_id": "co7tlw",
+      "igdb_game_id": 256466,
+      "source": "https://www.igdb.com/games/jurassic-park-classic-games-collection"
     },
     "Jurassic World Evolution 3": {
       "steam_appid": 2958130,
@@ -10419,6 +10574,11 @@
       "steam_appid": 1430190,
       "source": "https://store.steampowered.com/app/1430190/"
     },
+    "Killzone: Liberation": {
+      "igdb_image_id": "cocdz4",
+      "igdb_game_id": 408989,
+      "source": "https://www.igdb.com/games/killzone-liberation--1"
+    },
     "Kingdom Come: Deliverance II": {
       "steam_appid": 1771300,
       "source": "https://store.steampowered.com/app/1771300/"
@@ -10438,6 +10598,11 @@
     "Last Days of Lazarus": {
       "steam_appid": 1359920,
       "source": "https://store.steampowered.com/app/1359920/"
+    },
+    "LEGO 2K Drive": {
+      "igdb_image_id": "co6ajx",
+      "igdb_game_id": 242493,
+      "source": "https://www.igdb.com/games/lego-2k-drive"
     },
     "LEGO Batman: Legacy of the Dark Knight": {
       "steam_appid": 2215200,
@@ -10523,6 +10688,11 @@
       "steam_appid": 2322560,
       "source": "https://store.steampowered.com/app/2322560/"
     },
+    "Love is all around 2": {
+      "igdb_image_id": "coa53f",
+      "igdb_game_id": 348790,
+      "source": "https://www.igdb.com/games/love-is-all-around-2"
+    },
     "Luna Abyss": {
       "steam_appid": 1933000,
       "source": "https://store.steampowered.com/app/1933000/"
@@ -10535,6 +10705,11 @@
     "Mafia: The Old Country": {
       "steam_appid": 1941540,
       "source": "https://store.steampowered.com/app/1941540/"
+    },
+    "MAIDEN": {
+      "igdb_image_id": "co2otg",
+      "igdb_game_id": 142743,
+      "source": "https://www.igdb.com/games/maiden"
     },
     "Mandragora: Whispers of the Witch Tree": {
       "steam_appid": 1721060,
@@ -10578,6 +10753,11 @@
       "steam_appid": 1817190,
       "source": "https://store.steampowered.com/app/1817190/"
     },
+    "Marvel's Wolverine": {
+      "igdb_image_id": "cob5mk",
+      "igdb_game_id": 168667,
+      "source": "https://www.igdb.com/games/marvels-wolverine"
+    },
     "McPixel 3": {
       "steam_appid": 1338580,
       "source": "https://store.steampowered.com/app/1338580/"
@@ -10589,6 +10769,11 @@
     "Medieval Dynasty": {
       "steam_appid": 1129580,
       "source": "https://store.steampowered.com/app/1129580/"
+    },
+    "Medievil": {
+      "igdb_image_id": "co84x3",
+      "igdb_game_id": 299389,
+      "source": "https://www.igdb.com/games/medievil--2"
     },
     "METAL GEAR SOLID - Master Collection Version": {
       "steam_appid": 2131630,
@@ -10622,6 +10807,11 @@
       "steam_appid": 1590760,
       "source": "https://store.steampowered.com/app/1590760/"
     },
+    "Minecraft": {
+      "igdb_image_id": "co8fu7",
+      "igdb_game_id": 135400,
+      "source": "https://www.igdb.com/games/minecraft--1"
+    },
     "Minecraft Dungeons II": {
       "steam_appid": 1912410,
       "source": "https://store.steampowered.com/app/1912410/",
@@ -10634,6 +10824,16 @@
     "Miraculous: Rise of the Sphinx": {
       "steam_appid": 1740660,
       "source": "https://store.steampowered.com/app/1740660/"
+    },
+    "MLB The Show 23": {
+      "igdb_image_id": "co62mj",
+      "igdb_game_id": 230593,
+      "source": "https://www.igdb.com/games/mlb-the-show-23"
+    },
+    "MLB The Show 26": {
+      "igdb_image_id": "cobph4",
+      "igdb_game_id": 387374,
+      "source": "https://www.igdb.com/games/mlb-the-show-26"
     },
     "Monster Boy and the Cursed Kingdom": {
       "steam_appid": 449610,
@@ -10713,6 +10913,11 @@
       "source": "https://store.steampowered.com/app/3634190/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3634190/92e6ac99739bd346ec51d8a02744fe1b8b7e8386/header.jpg"
     },
+    "My First Gran Turismo": {
+      "igdb_image_id": "co94a9",
+      "igdb_game_id": 324502,
+      "source": "https://www.igdb.com/games/my-first-gran-turismo"
+    },
     "My Friend Peppa Pig: Complete Edition": {
       "steam_appid": 1635590,
       "source": "https://store.steampowered.com/app/1635590/"
@@ -10733,6 +10938,11 @@
       "steam_appid": 1846380,
       "source": "https://store.steampowered.com/app/1846380/"
     },
+    "Neptunia ReVerse": {
+      "igdb_image_id": "co3b2e",
+      "igdb_game_id": 139072,
+      "source": "https://www.igdb.com/games/neptunia-reverse"
+    },
     "Neva": {
       "steam_appid": 2420660,
       "source": "https://store.steampowered.com/app/2420660/"
@@ -10744,6 +10954,21 @@
     "New Super Lucky's Tale": {
       "steam_appid": 1038300,
       "source": "https://store.steampowered.com/app/1038300/"
+    },
+    "NHL 23 PS5": {
+      "igdb_image_id": "co55mk",
+      "igdb_game_id": 214675,
+      "source": "https://www.igdb.com/games/nhl-23"
+    },
+    "NHL 26": {
+      "igdb_image_id": "coa8gi",
+      "igdb_game_id": 359477,
+      "source": "https://www.igdb.com/games/nhl-26"
+    },
+    "NHL 27": {
+      "igdb_image_id": "coclmw",
+      "igdb_game_id": 408771,
+      "source": "https://www.igdb.com/games/nhl-27"
     },
     "Nice Day for Fishing": {
       "steam_appid": 2393160,
@@ -10889,6 +11114,26 @@
       "steam_appid": 1721470,
       "source": "https://store.steampowered.com/app/1721470/"
     },
+    "Poppy Playtime: Chapter 2": {
+      "igdb_image_id": "co8y0x",
+      "igdb_game_id": 194467,
+      "source": "https://www.igdb.com/games/poppy-playtime-chapter-2-fly-in-a-web"
+    },
+    "Poppy Playtime: Chapter 3": {
+      "igdb_image_id": "co90ho",
+      "igdb_game_id": 258842,
+      "source": "https://www.igdb.com/games/poppy-playtime-chapter-3-deep-sleep"
+    },
+    "Poppy Playtime: Chapter 4": {
+      "igdb_image_id": "co9byv",
+      "igdb_game_id": 318284,
+      "source": "https://www.igdb.com/games/poppy-playtime-chapter-4-safe-haven--1"
+    },
+    "Poppy Playtime: Chapter 5": {
+      "igdb_image_id": "coaryt",
+      "igdb_game_id": 373844,
+      "source": "https://www.igdb.com/games/poppy-playtime-chapter-5-broken-things"
+    },
     "Port Royale 4": {
       "steam_appid": 1024650,
       "source": "https://store.steampowered.com/app/1024650/"
@@ -10926,6 +11171,11 @@
       "steam_appid": 1259790,
       "source": "https://store.steampowered.com/app/1259790/"
     },
+    "Puzzle Bobble 3D: Vacation Odyssey": {
+      "igdb_image_id": "cod41x",
+      "igdb_game_id": 152214,
+      "source": "https://www.igdb.com/games/puzzle-bobble-3d-vacation-odyssey"
+    },
     "Q.U.B.E. 2 Ultimate Edition": {
       "steam_appid": 359100,
       "source": "https://store.steampowered.com/app/359100/"
@@ -10937,6 +11187,11 @@
     "Quake II": {
       "steam_appid": 2320,
       "source": "https://store.steampowered.com/app/2320/"
+    },
+    "Quantum Error": {
+      "igdb_image_id": "co29q3",
+      "igdb_game_id": 132226,
+      "source": "https://www.igdb.com/games/quantum-error"
     },
     "R-Type Delta: HD Boosted PS4 & PS5": {
       "steam_appid": 3072620,
@@ -10962,6 +11217,11 @@
     "Ratchet & Clank: Rift Apart": {
       "steam_appid": 1895880,
       "source": "https://store.steampowered.com/app/1895880/"
+    },
+    "Ratchet & Clank: Size Matters": {
+      "igdb_image_id": "co8h04",
+      "igdb_game_id": 308039,
+      "source": "https://www.igdb.com/games/ratchet-and-clank-size-matters"
     },
     "Rayman Legends Retold": {
       "steam_appid": 4084710,
@@ -11056,6 +11316,11 @@
       "source": "https://store.steampowered.com/app/2815070/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2815070/4be2d85724afab7ccd40187b0d920dd03754991b/header.jpg"
     },
+    "RIDGE RACER": {
+      "igdb_image_id": "cobdvh",
+      "igdb_game_id": 386354,
+      "source": "https://www.igdb.com/games/ridge-racer--4"
+    },
     "Rise of the Ronin": {
       "steam_appid": 1340990,
       "source": "https://store.steampowered.com/app/1340990/"
@@ -11083,6 +11348,11 @@
     "RoboCop: Rogue City - Unfinished Business": {
       "steam_appid": 3527760,
       "source": "https://store.steampowered.com/app/3527760/"
+    },
+    "RollerCoaster Tycoon Adventures Deluxe": {
+      "igdb_image_id": "co7d5o",
+      "igdb_game_id": 256001,
+      "source": "https://www.igdb.com/games/rollercoaster-tycoon-adventures-deluxe"
     },
     "Rugrats: Adventures in Gameland": {
       "steam_appid": 2633950,
@@ -11116,6 +11386,11 @@
     "SAMURAI MAIDEN": {
       "steam_appid": 1952250,
       "source": "https://store.steampowered.com/app/1952250/"
+    },
+    "SAROS": {
+      "igdb_image_id": "coajye",
+      "igdb_game_id": 331215,
+      "source": "https://www.igdb.com/games/saros"
     },
     "Saturnalia PS4 & PS5": {
       "steam_appid": 916350,
@@ -11185,6 +11460,11 @@
     "SILENT HILL f": {
       "steam_appid": 2947440,
       "source": "https://store.steampowered.com/app/2947440/"
+    },
+    "SILENT HILL: The Short Message": {
+      "igdb_image_id": "co7p8y",
+      "igdb_game_id": 218744,
+      "source": "https://www.igdb.com/games/silent-hill-the-short-message"
     },
     "SILENT HILL: Townfall": {
       "steam_appid": 1636440,
@@ -11295,6 +11575,11 @@
       "steam_appid": 1283400,
       "source": "https://store.steampowered.com/app/1283400/"
     },
+    "Steins;Gate Reboot": {
+      "igdb_image_id": "co90no",
+      "igdb_game_id": 320972,
+      "source": "https://www.igdb.com/games/steins-gate-re-boot"
+    },
     "Stellar Blade": {
       "steam_appid": 3489700,
       "source": "https://store.steampowered.com/app/3489700/"
@@ -11310,6 +11595,11 @@
     "Street Fighter 6": {
       "steam_appid": 1364780,
       "source": "https://store.steampowered.com/app/1364780/"
+    },
+    "Stroke The Snake": {
+      "igdb_image_id": "co5fva",
+      "igdb_game_id": 218943,
+      "source": "https://www.igdb.com/games/stroke-the-snake"
     },
     "Subnautica": {
       "steam_appid": 264710,
@@ -11367,6 +11657,11 @@
       "source": "https://store.steampowered.com/app/3660220/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660220/841ef7d079d333750594ee5d9f3be2d8d07f5d10/header.jpg"
     },
+    "Syphon Filter": {
+      "igdb_image_id": "co4wky",
+      "igdb_game_id": 206307,
+      "source": "https://www.igdb.com/games/syphon-filter--1"
+    },
     "Taiko no Tatsujin: Rhythm Festival": {
       "steam_appid": 2288630,
       "source": "https://store.steampowered.com/app/2288630/"
@@ -11404,9 +11699,19 @@
       "steam_appid": 1659600,
       "source": "https://store.steampowered.com/app/1659600/"
     },
+    "TEKKEN 3": {
+      "igdb_image_id": "coajyh",
+      "igdb_game_id": 369999,
+      "source": "https://www.igdb.com/games/tekken-3--2"
+    },
     "TEKKEN 8": {
       "steam_appid": 1778820,
       "source": "https://store.steampowered.com/app/1778820/"
+    },
+    "TEKKEN: DARK RESURRECTION": {
+      "igdb_image_id": "cobigf",
+      "igdb_game_id": 389439,
+      "source": "https://www.igdb.com/games/tekken-dark-resurrection--1"
     },
     "Tennis World Tour 2": {
       "steam_appid": 1223910,
@@ -11513,6 +11818,11 @@
     "The Lord of the Rings: Return to Moria": {
       "steam_appid": 2933130,
       "source": "https://store.steampowered.com/app/2933130/"
+    },
+    "The Matrix Awakens: An Unreal Engine 5 Experience": {
+      "igdb_image_id": "co4abs",
+      "igdb_game_id": 185251,
+      "source": "https://www.igdb.com/games/the-matrix-awakens-an-unreal-engine-5-experience"
     },
     "The Medium": {
       "steam_appid": 1293160,
@@ -11704,6 +12014,11 @@
       "steam_appid": 2185060,
       "source": "https://store.steampowered.com/app/2185060/"
     },
+    "UFC 6": {
+      "igdb_image_id": "coc447",
+      "igdb_game_id": 400095,
+      "source": "https://www.igdb.com/games/ea-sports-ufc-6"
+    },
     "Ufouria: The Saga 2": {
       "steam_appid": 2685090,
       "source": "https://store.steampowered.com/app/2685090/"
@@ -11758,6 +12073,11 @@
       "steam_appid": 594330,
       "source": "https://store.steampowered.com/app/594330/"
     },
+    "void tRrLM();++ //Void Terrarium++": {
+      "igdb_image_id": "co2tx0",
+      "igdb_game_id": 143999,
+      "source": "https://www.igdb.com/games/void-terrarium-plus-plus"
+    },
     "Warhammer 40,000: Boltgun": {
       "steam_appid": 2005010,
       "source": "https://store.steampowered.com/app/2005010/"
@@ -11806,10 +12126,20 @@
       "steam_appid": 2277560,
       "source": "https://store.steampowered.com/app/2277560/"
     },
+    "WWE 2K22": {
+      "igdb_image_id": "co4den",
+      "igdb_game_id": 145780,
+      "source": "https://www.igdb.com/games/wwe-2k22"
+    },
     "WWE 2K26": {
       "steam_appid": 3717070,
       "source": "https://store.steampowered.com/app/3717070/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/6e590c37107f7306ab9e42cc07d2aa92327625d1/header.jpg"
+    },
+    "XIII": {
+      "igdb_image_id": "co53sn",
+      "igdb_game_id": 117509,
+      "source": "https://www.igdb.com/games/xiii--1"
     },
     "Yakuza 0 Director's Cut": {
       "steam_appid": 2988580,
@@ -11819,6 +12149,11 @@
     "Yakuza: Like A Dragon": {
       "steam_appid": 1235140,
       "source": "https://store.steampowered.com/app/1235140/"
+    },
+    "Yatzi": {
+      "igdb_image_id": "co7c2e",
+      "igdb_game_id": 271268,
+      "source": "https://www.igdb.com/games/yatzi"
     },
     "You Suck at Parking": {
       "steam_appid": 837880,

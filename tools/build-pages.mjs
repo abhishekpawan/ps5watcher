@@ -275,10 +275,18 @@ function testedOn(rows) {
 
 function steamBlock(title, strong) {
   const a = art[title];
-  if (!a || !isHttps(a.source)) return '';
+  if (!a || !isHttps(a.source) || !Number.isInteger(a.steam_appid)) return '';
   const img = Number.isInteger(a.steam_appid) && a.steam_appid > 0
     ? `<img class="gp-cover" src="${esc(a.image || `https://cdn.cloudflare.steamstatic.com/steam/apps/${a.steam_appid}/header.jpg`)}" alt="" width="460" height="215" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : '';
   return `<div class="steam gp-steam${strong ? ' strong' : ''}">${img}<div><p>A PC version of this game is sold on Steam. That is the easiest and safest way to play it on PC.</p><p><a class="steam-link" href="${esc(a.source)}" rel="noopener noreferrer">See ${esc(title)} on Steam</a></p></div></div>`;
+}
+
+// IGDB cover (games not sold on Steam): the portrait cover shown whole, with a link back to its IGDB page.
+function igdbBlock(title) {
+  const a = art[title];
+  if (!a || !/^[a-z0-9]+$/.test(a.igdb_image_id || '') || typeof a.source !== 'string' || !a.source.startsWith('https://www.igdb.com/games/')) return '';
+  const u = (t) => `https://images.igdb.com/igdb/image/upload/${t}/${a.igdb_image_id}.jpg`;
+  return `<figure class="gp-igdb"><img class="gp-cover-p" src="${esc(u('t_cover_big'))}" srcset="${esc(u('t_cover_big'))} 1x, ${esc(u('t_cover_big_2x'))} 2x" alt="" width="264" height="374" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Cover art: <a href="${esc(a.source)}" rel="noopener noreferrer">IGDB.com</a></figcaption></figure>`;
 }
 
 function beforeList(bestProject) {
@@ -307,6 +315,7 @@ function gamePage(t) {
   if (title.length > 70) title = `Can you play ${name} on PC? | ${SITE_NAME}`;
   const description = `${verdict} Sourced from each project's own compatibility list.`;
   const sb = steamBlock(name, lv <= 3);
+  const ib = igdbBlock(name);
   const crumbItems = [[SITE_NAME, '/'], ['Games', '/games/'], [name, path]];
 
   const tr = ord.map((r) => {
@@ -328,6 +337,7 @@ function gamePage(t) {
 <p class="gp-date">As of <time datetime="${gamesUpdated}">${longDate(gamesUpdated)}</time>. Based on each project's own public compatibility list.</p>
 <div class="verdict gp-verdict" data-vl="${lv}"><p class="v-main">${esc(verdict)}</p></div>
 <p class="gp-sum">${esc(sum)}</p>
+${ib}
 ${lv <= 3 ? sb : ''}
 <h2>Where it runs</h2>
 <div class="tbl" role="region" aria-label="Where ${esc(name)} runs, by project" tabindex="0">
