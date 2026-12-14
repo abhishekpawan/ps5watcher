@@ -20,6 +20,13 @@ Every file in `dev/fixtures/` is made-up sample data (names like SampleEmu, link
 
 The server only listens on 127.0.0.1, has no directory listing and refuses paths that climb out of `site/`. Stop it with Ctrl+C.
 
+To check the built site (game pages `/games/<slug>/`, project pages, `/games/`, 404), build it and serve `build/`:
+
+```
+node tools/build-pages.mjs
+node dev/serve.mjs --root build --port 8080
+```
+
 ## Live data versus local data
 
 On a deployed site the page first tries the data files on GitHub (`data_live_base` in `site/data/site.json`) so the bot's updates show without a redeploy, and falls back to the local copy. On `localhost`, `127.0.0.1` and `[::1]` it always uses the local files. Add `?local=1` to any address to force local files, for example when previewing a deployed copy.

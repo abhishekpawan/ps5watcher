@@ -1,12 +1,11 @@
 // Tiny static server for local testing. No dependencies. Binds to 127.0.0.1 only.
-// Usage: node dev/serve.mjs [--port 8080] [--data dev/fixtures]
+// Usage: node dev/serve.mjs [--port 8080] [--data dev/fixtures] [--root build]
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const siteDir = path.join(root, 'site');
 
 const args = process.argv.slice(2);
 function opt(name, fallback) {
@@ -14,6 +13,8 @@ function opt(name, fallback) {
   return i !== -1 && args[i + 1] ? args[i + 1] : fallback;
 }
 const port = Number(opt('port', '8080'));
+// --root build serves the output of tools/build-pages.mjs (game and project pages included)
+const siteDir = path.resolve(root, opt('root', 'site'));
 const dataArg = opt('data', null);
 const dataDir = dataArg ? path.resolve(process.cwd(), dataArg) : null;
 

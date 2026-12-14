@@ -276,6 +276,17 @@
       if (r.level > t.best) t.best = r.level;
     });
     var titles = Array.from(byT.values());
+    // Which titles have their own page (/games/<slug>/), so the page only links where one exists.
+    // Same rule as tools/build-pages.mjs (wantsPage, Latin slug, first wins).
+    var taken = Object.create(null);
+    titles.forEach(function (t) {
+      t.slug = slugOf(t.title);
+      t.page = false;
+      if (!(t.best >= 2 || t.rows.some(function (r) { return r.level >= 3; }))) return;
+      if (!/^[a-z0-9-]+$/.test(t.slug) || taken[t.slug]) return;
+      taken[t.slug] = true;
+      t.page = true;
+    });
     ixCache = { g: g, v: { byP: byP, byT: byT, titles: titles } };
     return ixCache.v;
   }
@@ -585,12 +596,27 @@
     return a;
   }
 
+  // Links to the generated pages. A game links only when it has a page (see ix()); every project has one.
+  function gameHref(title) {
+    var x = ix(), t = x && x.byT.get(title);
+    return t && t.page ? '/games/' + t.slug + '/' : null;
+  }
+  function projectHref(id) { return '/projects/' + encodeURIComponent(id) + '/'; }
+  // `el` gets the text, or a link with that text when href is set.
+  function maybeLink(el, text, href, cls) {
+    if (!href) { el.textContent = text; return el; }
+    var a = h('a', cls || 'tlink', text);
+    a.href = href;
+    el.appendChild(a);
+    return el;
+  }
+
   function gameItem(g) {
     var li = h('li', 'gitem');
     li.appendChild(cover(g.title, 'sm'));
     var body = h('div', 'gbody');
     var top = h('div', 'gtop');
-    top.appendChild(h('strong', 'gtitle', g.title));
+    top.appendChild(maybeLink(h('strong', 'gtitle'), g.title, gameHref(g.title)));
     var sp = h('span', 'sp', gameStep(clampLevel(g.level)));
     sp.setAttribute('data-l', String(clampLevel(g.level)));
     top.appendChild(sp);
@@ -764,7 +790,7 @@
     var head = h('div', 'row-head');
     var nameLine = h('div', 'name-line');
     r.logo = h('span', 'logo-slot');
-    var title = h('h3', null, p.name || 'Unnamed project');
+    var title = maybeLink(h('h3'), p.name || 'Unnamed project', p.id ? projectHref(p.id) : null);
     title.id = hid;
     add(nameLine, r.logo, title);
     head.appendChild(nameLine);
@@ -888,10 +914,11 @@
   }
 
   function gameCard(t) {
-    var li = h('li', 'gcard');
+    // A card with a page is one link (the title link stretches over the card); cards without a page stay plain.
+    var li = h('li', 'gcard' + (t.page ? ' has-page' : ''));
     li.appendChild(cover(t.title, 'lg'));
     var b = h('div', 'gcard-b');
-    b.appendChild(h('h4', null, t.title));
+    b.appendChild(maybeLink(h('h4'), t.title, t.page ? '/games/' + t.slug + '/' : null, 'gcard-link'));
     var chips = h('div', 'pchips');
     t.rows.slice().sort(function (a, c) { return c.level - a.level; }).forEach(function (r) { chips.appendChild(stepChip(r)); });
     b.appendChild(chips);
@@ -930,7 +957,12 @@
       var out = h('ul', 'gcards'); out.id = 'gout';
       var more = h('button', 'moreb', 'Show more'); more.type = 'button'; more.id = 'gmore';
       more.addEventListener('click', function () { ui.gshown += 24; renderGames(); });
-      add(host, h('h3', 'gh', ''), cnt, out, more);
+      var allLine = h('p', 'gall');
+      allLine.appendChild(document.createTextNode('Or see every game on one page: '));
+      var allA = h('a', null, 'All games, A to Z');
+      allA.href = '/games/';
+      allLine.appendChild(allA);
+      add(host, allLine, h('h3', 'gh', ''), cnt, out, more);
       host.querySelector('.gh').id = 'ghead';
     }
     var x = ix(), cnt2 = $('gcount'), out2 = $('gout'), more2 = $('gmore'), head = $('ghead');
@@ -1282,7 +1314,7 @@
       var li = h('li', 'aw-row');
       var top = h('div', 'aw-top');
       if (p) top.appendChild(avatar(p, 'xs'));
-      top.appendChild(h('strong', 'aw-name', p ? p.name : r.project));
+      top.appendChild(maybeLink(h('strong', 'aw-name'), p ? p.name : r.project, p ? projectHref(p.id) : null));
       var sp = h('span', 'sp', gameStep(clampLevel(r.level)));
       sp.setAttribute('data-l', String(clampLevel(r.level)));
       top.appendChild(sp);
@@ -1325,7 +1357,9 @@
       var rows = t.rows.slice();
       var lv = clampLevel(t.best);
       card.setAttribute('data-vl', String(lv));
-      $('ask-title').textContent = t.title;
+      var at = $('ask-title');
+      at.replaceChildren();
+      maybeLink(at, t.title, t.page ? '/games/' + t.slug + '/' : null);
       $('ask-cover').replaceChildren(cover(t.title, 'md'));
       verdict.replaceChildren(h('p', 'v-main', verdictFor(lv, rows)));
       var sb = steamBlock(t.title, lv <= 3);
@@ -1353,14 +1387,27 @@
     }
   }
 
-  function shareUrl() { return location.origin + location.pathname + location.search + '#game=' + slugOf(ask.title); }
+  // The game's own page when it has one (its own title and preview in chat apps), else the #game= answer link.
+  function shareUrl() {
+    var page = gameHref(ask.title);
+    return page ? location.origin + page : location.origin + location.pathname + location.search + '#game=' + slugOf(ask.title);
+  }
 
   function copyLink() {
-    var btn = $('ask-copy'), url = shareUrl(), box = $('ask-url'), st = $('ask-status');
-    var say = function (t) { btn.textContent = t; st.textContent = t; clearTimeout(ask.copyTimer); ask.copyTimer = setTimeout(function () { btn.textContent = 'Copy link'; }, 2500); };
+    var lab = $('ask-copy-t'), url = shareUrl(), box = $('ask-url'), st = $('ask-status');
+    var say = function (t) { lab.textContent = t; st.textContent = t; clearTimeout(ask.copyTimer); ask.copyTimer = setTimeout(function () { lab.textContent = 'Share'; }, 2500); };
     var fallback = function () { box.value = url; box.hidden = false; box.focus(); box.select(); say('Link selected. Press Ctrl+C to copy.'); };
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(function () { box.hidden = true; say('Link copied'); }, fallback);
     else fallback();
+  }
+
+  // Phones and tablets open the system share sheet; on a computer the button copies the link.
+  function shareLink() {
+    var coarse = window.matchMedia && matchMedia('(pointer: coarse)').matches;
+    if (!navigator.share || !coarse || !ask.title) { copyLink(); return; }
+    var data = { title: 'Can I play ' + ask.title + ' on PC?', text: 'Can you play ' + ask.title + ' on PC yet? See how far PS5 emulators have got.', url: shareUrl() };
+    var fail = function (e) { if (!(e && e.name === 'AbortError')) copyLink(); };
+    try { navigator.share(data).catch(fail); } catch (e) { fail(e); }
   }
 
   function resolveHash() {
@@ -1411,7 +1458,7 @@
     });
     $('ask-close').addEventListener('click', function () { closeCard(true); });
     $('ask-card').addEventListener('keydown', function (e) { if (e.key === 'Escape') { e.preventDefault(); closeCard(true); } });
-    $('ask-copy').addEventListener('click', copyLink);
+    $('ask-copy').addEventListener('click', shareLink);
     window.addEventListener('hashchange', function () { if (/^#game=/.test(location.hash)) { ask.pendingHash = true; renderAsk(); } });
     if (/^#game=/.test(location.hash)) ask.pendingHash = true;
   }

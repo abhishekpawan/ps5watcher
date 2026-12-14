@@ -153,6 +153,7 @@ for (const r of gamesData.games) {
   rowsByProject.get(r.project).push(r);
 }
 const titles = [...byTitle.values()];
+// site/assets/js/app.js (ix) mirrors this rule, the Latin-slug check and "first wins" below to decide where to link. Change both together.
 const wantsPage = (t) => t.best >= 2 || t.rows.some((r) => r.level >= 3);
 const pageBySlug = new Map(); // slug -> title record (first title wins, like the page's #game= link)
 for (const t of titles) {
