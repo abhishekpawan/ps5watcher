@@ -13,7 +13,7 @@
   };
   // undefined = still loading, null = failed, object = loaded
   var state = { site: null, projects: undefined, games: undefined, firmware: undefined, news: undefined, github: undefined };
-  var ui = { newsAll: false, gq: '', gshown: 24 };
+  var ui = { newsAll: false, gq: '', gshown: 24, gview: 'top', gsort: 'best', gall: 48 };
   var STEPS = ['Started', 'Boots', 'Starts games', 'In-game', 'Playable', 'Smooth'];
   var STEAM = 'https://cdn.cloudflare.steamstatic.com/steam/apps/';
   var DAY = 86400000;
@@ -200,6 +200,13 @@
     return a && Number.isInteger(a.steam_appid) && a.steam_appid > 0 ? a.steam_appid : null;
   }
 
+  // Newer Steam apps keep their header under a hashed folder: games.json then gives the exact address (art.image).
+  var STEAM_NEW = 'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/';
+  function artImage(title) {
+    var id = artId(title), a = id && state.games.art[title], u = a && a.image;
+    return typeof u === 'string' && u.indexOf(STEAM_NEW + id + '/') === 0 && !/["'<>\s?#]/.test(u) ? u : null;
+  }
+
   // Official Steam header art if we know the game's app id, otherwise an initials tile.
   function cover(title, cls) {
     var id = artId(title);
@@ -210,7 +217,7 @@
     img.alt = title;
     img.width = 460; img.height = 215;
     img.loading = 'lazy'; img.decoding = 'async'; img.referrerPolicy = 'no-referrer';
-    img.src = STEAM + id + '/header.jpg';
+    img.src = artImage(title) || STEAM + id + '/header.jpg';
     wrap.appendChild(img);
     return wrap;
   }
@@ -271,9 +278,10 @@
       if (!r || typeof r.title !== 'string' || typeof r.level !== 'number') return;
       (byP[r.project] = byP[r.project] || []).push(r);
       var t = byT.get(r.title);
-      if (!t) { var nn = norm(r.title); t = { title: r.title, n: nn, w: nn.split(' '), rows: [], best: 0 }; byT.set(r.title, t); }
+      if (!t) { var nn = norm(r.title); t = { title: r.title, n: nn, w: nn.split(' '), rows: [], best: 0, date: '' }; byT.set(r.title, t); }
       t.rows.push(r);
       if (r.level > t.best) t.best = r.level;
+      if (typeof r.date === 'string' && r.date > t.date) t.date = r.date; // newest row date across projects
     });
     var titles = Array.from(byT.values());
     // Which titles have their own page (/games/<slug>/), so the page only links where one exists.
@@ -287,7 +295,7 @@
       taken[t.slug] = true;
       t.page = true;
     });
-    ixCache = { g: g, v: { byP: byP, byT: byT, titles: titles } };
+    ixCache = { g: g, v: { byP: byP, byT: byT, titles: titles, sorted: {} } };
     return ixCache.v;
   }
 
@@ -582,6 +590,139 @@
     return d;
   }
 
+  /* ---------- custom dropdown (written once, used wherever the site sorts) ---------- */
+
+  var SORTS = [['best', 'Best first'], ['az', 'A to Z'], ['new', 'Newest first']];
+  var openDd = null; // the one dropdown that is open right now (its API object)
+
+  function closeDropdown() { if (openDd) openDd.close(false); }
+
+  // dropdown({ id, label, options: [[value, text], ...], value, onChange }) returns the element.
+  // Pattern: button (aria-haspopup="listbox") + a listbox that takes focus when open and points at the
+  // current option with aria-activedescendant. The open list is position: fixed (placed from the button's
+  // rectangle) so no overflow: hidden ancestor, like the panel's, can ever clip it.
+  function dropdown(o) {
+    var opts = o.options, cur = 0, act = 0, isOpen = false, spaceDown = false, typed = '', typedAt = 0;
+    opts.forEach(function (op, i) { if (op[0] === o.value) cur = i; });
+    var wrap = h('div', 'dd');
+    var lab = h('span', 'sr', o.label); lab.id = o.id + '-lab';
+    var btn = h('button', 'dd-btn'); btn.type = 'button'; btn.id = o.id;
+    var val = h('span', 'dd-val', opts[cur][1]); val.id = o.id + '-val';
+    var chev = h('span', 'dd-chev'); chev.setAttribute('aria-hidden', 'true');
+    var list = h('ul', 'dd-list'); list.id = o.id + '-list'; list.hidden = true;
+    attrs(btn, { 'aria-haspopup': 'listbox', 'aria-expanded': 'false', 'aria-controls': list.id, 'aria-labelledby': lab.id + ' ' + val.id });
+    attrs(list, { role: 'listbox', tabindex: '-1', 'aria-labelledby': lab.id });
+    add(btn, val, chev);
+    var items = opts.map(function (op, i) {
+      var li = h('li', 'dd-opt', op[1]);
+      attrs(li, { role: 'option', id: o.id + '-o' + i, 'aria-selected': String(i === cur) });
+      li.addEventListener('click', function () { choose(i); });
+      li.addEventListener('mousemove', function () { if (act !== i) setActive(i, false); });
+      list.appendChild(li);
+      return li;
+    });
+    add(wrap, lab, btn, list);
+
+    function setActive(i, scroll) {
+      act = i;
+      items.forEach(function (li, j) { li.classList.toggle('act', j === i); });
+      list.setAttribute('aria-activedescendant', items[i].id);
+      if (scroll && items[i].scrollIntoView) items[i].scrollIntoView({ block: 'nearest' });
+    }
+
+    function place() {
+      var r = btn.getBoundingClientRect(), vw = document.documentElement.clientWidth, vh = window.innerHeight;
+      if (r.bottom < 0 || r.top > vh) { api.close(false); return; } // the button scrolled out of view
+      list.style.minWidth = r.width + 'px';
+      list.style.maxWidth = Math.max(120, vw - 16) + 'px';
+      list.style.maxHeight = '';
+      var lh = list.offsetHeight, lw = list.offsetWidth;
+      var below = vh - r.bottom - 12, above = r.top - 12;
+      var up = lh > below && above > below; // open upwards only when it does not fit below and there is more room above
+      var room = Math.max(96, up ? above : below);
+      list.style.maxHeight = room + 'px';
+      var top = up ? r.top - Math.min(lh, room) - 6 : r.bottom + 6;
+      var left = Math.min(Math.max(8, r.right - lw), Math.max(8, vw - lw - 8)); // right edge lines up with the button
+      list.style.top = Math.round(top) + 'px';
+      list.style.left = Math.round(left) + 'px';
+    }
+    function onMove(e) { if (e && e.target === list) return; place(); } // scrolling inside the list itself is fine
+
+    function setOpen(open, refocus) {
+      if (open === isOpen) return;
+      if (open) {
+        if (openDd && openDd !== api) openDd.close(false);
+        isOpen = true; openDd = api;
+        list.hidden = false;
+        btn.setAttribute('aria-expanded', 'true');
+        place();
+        if (!isOpen) return; // place() closed it: its button is off screen
+        setActive(cur, true);
+        list.focus({ preventScroll: true });
+        window.addEventListener('scroll', onMove, true);
+        window.addEventListener('resize', onMove);
+      } else {
+        isOpen = false; spaceDown = false;
+        if (openDd === api) openDd = null;
+        list.hidden = true;
+        list.removeAttribute('aria-activedescendant');
+        btn.setAttribute('aria-expanded', 'false');
+        window.removeEventListener('scroll', onMove, true);
+        window.removeEventListener('resize', onMove);
+        if (refocus) btn.focus();
+      }
+    }
+    var api = { wrap: wrap, close: function (refocus) { setOpen(false, refocus); } };
+
+    function choose(i) {
+      var changed = i !== cur;
+      cur = i;
+      items.forEach(function (li, j) { li.setAttribute('aria-selected', String(j === i)); });
+      val.textContent = opts[i][1];
+      setOpen(false, true);
+      if (changed && o.onChange) o.onChange(opts[i][0]);
+    }
+
+    // Enter and Space on the button open it through its normal click; only the arrows are added here.
+    btn.addEventListener('click', function () { setOpen(!isOpen, true); });
+    btn.addEventListener('keydown', function (e) {
+      if (e.altKey || e.ctrlKey || e.metaKey) return;
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); setOpen(true); }
+    });
+    list.addEventListener('keydown', function (e) {
+      if (e.altKey || e.ctrlKey || e.metaKey) return;
+      var k = e.key, n = items.length;
+      if (k === 'ArrowDown') { e.preventDefault(); setActive(Math.min(n - 1, act + 1), true); }
+      else if (k === 'ArrowUp') { e.preventDefault(); setActive(Math.max(0, act - 1), true); }
+      else if (k === 'Home') { e.preventDefault(); setActive(0, true); }
+      else if (k === 'End') { e.preventDefault(); setActive(n - 1, true); }
+      else if (k === 'Enter') { e.preventDefault(); choose(act); }
+      else if (k === ' ') { e.preventDefault(); spaceDown = true; } // chosen on key up, so the key up never lands on the button
+      else if (k === 'Escape') { e.preventDefault(); e.stopPropagation(); setOpen(false, true); }
+      else if (k === 'Tab') { setOpen(false, true); } // focus goes back to the button, then Tab moves on from there
+      else if (k.length === 1 && /\S/.test(k)) { // type a letter: jump to the next option that starts with it
+        var now = Date.now();
+        typed = now - typedAt < 700 ? typed + k.toLowerCase() : k.toLowerCase();
+        typedAt = now;
+        var from = typed.length > 1 ? act : act + 1;
+        for (var s = 0; s < n; s++) {
+          var j = (from + s) % n;
+          if (opts[j][1].toLowerCase().indexOf(typed) === 0) { setActive(j, true); break; }
+        }
+      }
+    });
+    list.addEventListener('keyup', function (e) {
+      if (e.key === ' ' && spaceDown) { spaceDown = false; choose(act); }
+    });
+    if (!dropdown.wired) { // one listener for the page: a press outside the open list closes it
+      dropdown.wired = true;
+      document.addEventListener('pointerdown', function (e) {
+        if (openDd && !openDd.wrap.contains(e.target)) openDd.close(false);
+      });
+    }
+    return wrap;
+  }
+
   /* ----- a project's full game list (built the first time its row is opened) ----- */
 
   var FILTERS = [[5, 'Smooth'], [4, 'Playable'], [3, 'In-game'], [2, 'Starts games'], [1, 'Boots'], [0, 'Nothing yet']];
@@ -635,6 +776,7 @@
   function buildPanel(r) {
     var p = r.p, ui_ = r.ui, rows = projectRows(p);
     var inner = r.panelIn;
+    closeDropdown();
     inner.replaceChildren();
     if (state.games === null) { inner.appendChild(msg('The game list could not be loaded right now.', true)); return; }
     if (!rows.length) { inner.appendChild(msg('We have not listed any games for ' + p.name + ' yet.')); }
@@ -707,14 +849,8 @@
         clearTimeout(timer);
         timer = setTimeout(function () { ui_.q = q.value.trim().toLowerCase(); ui_.shown = 30; refreshList(r); }, 120);
       });
-      var l2 = h('label', 'sr', 'Sort the list'); l2.htmlFor = oid;
-      var sel = h('select', 'gsort'); sel.id = oid;
-      [['best', 'Best first'], ['az', 'A to Z'], ['new', 'Newest first']].forEach(function (o) {
-        var op = h('option', null, o[1]); op.value = o[0]; sel.appendChild(op);
-      });
-      sel.value = ui_.sort;
-      sel.addEventListener('change', function () { ui_.sort = sel.value; ui_.shown = 30; refreshList(r); });
-      add(ctl, l1, q, l2, sel);
+      var sel = dropdown({ id: oid, label: 'Sort ' + p.name + ' games', options: SORTS, value: ui_.sort, onChange: function (v) { ui_.sort = v; ui_.shown = 30; refreshList(r); } });
+      add(ctl, l1, q, sel);
       inner.appendChild(ctl);
 
       var cnt = h('p', 'pnl-count');
@@ -761,6 +897,7 @@
     r.open = open;
     r.el.classList.toggle('open', open);
     r.btn.setAttribute('aria-expanded', String(open));
+    if (!open) closeDropdown();
     r.panel.inert = !open;
     r.btnText.textContent = open ? 'Hide the game list' : r.label;
     if (open && !r.built) { r.built = true; buildPanel(r); }
@@ -928,11 +1065,29 @@
 
   function searchTitles(q) { return askSearch(q); }
 
-  function promising() {
-    return ix().titles.slice().sort(function (a, b) {
-      return (b.best - a.best) || ((artId(b.title) ? 1 : 0) - (artId(a.title) ? 1 : 0)) || (b.rows.length - a.rows.length) || a.title.localeCompare(b.title);
-    }).slice(0, 12);
+  // Best first: highest step, then has cover art, then listed by more projects, then title.
+  function byPromise(a, b) {
+    return (b.best - a.best) || ((artId(b.title) ? 1 : 0) - (artId(a.title) ? 1 : 0)) || (b.rows.length - a.rows.length) || a.title.localeCompare(b.title);
   }
+
+  // Every game title in the chosen order (cached per games.json). Newest first = most recent row date
+  // across projects; titles without a date come last.
+  function allSorted(how) {
+    var x = ix();
+    if (x.sorted[how]) return x.sorted[how];
+    var a = x.titles.slice();
+    if (how === 'az') a.sort(function (p, q) { return p.title.localeCompare(q.title); });
+    else if (how === 'new') a.sort(function (p, q) {
+      if (!p.date !== !q.date) return p.date ? -1 : 1;
+      return (p.date === q.date ? 0 : p.date > q.date ? -1 : 1) || p.title.localeCompare(q.title);
+    });
+    else a.sort(byPromise);
+    return (x.sorted[how] = a);
+  }
+
+  function promising() { return allSorted('best').slice(0, 12); }
+
+  var SORT_WORDS = { best: 'best first', az: 'A to Z', 'new': 'newest first' };
 
   var gamesBuilt = false;
   function renderGames() {
@@ -956,25 +1111,47 @@
       var cnt = h('p', 'pnl-count'); cnt.id = 'gcount'; cnt.setAttribute('aria-live', 'polite');
       var out = h('ul', 'gcards'); out.id = 'gout';
       var more = h('button', 'moreb', 'Show more'); more.type = 'button'; more.id = 'gmore';
-      more.addEventListener('click', function () { ui.gshown += 24; renderGames(); });
+      more.addEventListener('click', function () { if (ui.gq) ui.gshown += 24; else ui.gall += 48; renderGames(); }); // no focus jump: the button stays put
       var allLine = h('p', 'gall');
       allLine.appendChild(document.createTextNode('Or see every game on one page: '));
       var allA = h('a', null, 'All games, A to Z');
       allA.href = '/games/';
       allLine.appendChild(allA);
-      add(host, allLine, h('h3', 'gh', ''), cnt, out, more);
-      host.querySelector('.gh').id = 'ghead';
+      var head0 = h('h3', 'gh', ''); head0.id = 'ghead'; head0.tabIndex = -1; // focus lands here after "Show all"
+      // sort and way back, only in the "All games" view
+      var tools = h('div', 'gtools'); tools.id = 'gtools'; tools.hidden = true;
+      var back = h('button', 'linkb', 'Back to most promising'); back.type = 'button';
+      back.addEventListener('click', function () { ui.gview = 'top'; renderGames(); $('gshowall').focus(); });
+      add(tools, dropdown({ id: 'gsort', label: 'Sort all games', options: SORTS, value: ui.gsort, onChange: function (v) { ui.gsort = v; ui.gall = 48; renderGames(); } }), back);
+      var showAll = h('button', 'moreb', ''); showAll.type = 'button'; showAll.id = 'gshowall';
+      showAll.addEventListener('click', function () { ui.gview = 'all'; ui.gall = 48; renderGames(); $('ghead').focus(); });
+      add(host, allLine, head0, cnt, tools, out, more, showAll);
     }
-    var x = ix(), cnt2 = $('gcount'), out2 = $('gout'), more2 = $('gmore'), head = $('ghead');
+    var x = ix(), cnt2 = $('gcount'), out2 = $('gout'), more2 = $('gmore'), head = $('ghead'), tools2 = $('gtools'), showAll2 = $('gshowall');
     var list, total = x.titles.length.toLocaleString('en');
+    if (!ui.gq && ui.gview === 'all') {
+      var sorted = allSorted(ui.gsort);
+      list = sorted.slice(0, ui.gall);
+      head.textContent = 'All games';
+      cnt2.textContent = (list.length < sorted.length ? 'Showing ' + list.length.toLocaleString('en') + ' of ' + total + ' games' : 'Showing all ' + total + ' games') + ', ' + SORT_WORDS[ui.gsort] + '.';
+      tools2.hidden = false;
+      showAll2.hidden = true;
+      more2.hidden = sorted.length <= list.length;
+      out2.replaceChildren.apply(out2, list.map(gameCard));
+      return;
+    }
+    tools2.hidden = true;
     if (!ui.gq) {
       list = promising();
       head.textContent = 'Most promising games';
       cnt2.textContent = 'Searching across ' + total + ' games from every project. Here are the ones that get furthest today.';
       more2.hidden = true;
+      showAll2.hidden = false;
+      showAll2.textContent = 'Show all ' + total + ' games';
       out2.replaceChildren.apply(out2, list.map(gameCard));
       return;
     }
+    showAll2.hidden = true;
     var all = searchTitles(ui.gq);
     list = all.slice(0, ui.gshown);
     head.textContent = 'Results';

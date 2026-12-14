@@ -107,6 +107,7 @@ Defined once in `projects.json` → `ladder`, used by projects and games:
 One row per game × project. `project` is a `projects[].id`. `fps` is a string like `"60"` or `"~30"`, or `null`.
 
 - `art` (added 2026-12-13): optional cover art per game, keyed by the exact `title`. `steam_appid` is the game's own Steam store app id (a number), verified on its store page (`source`), only for games actually sold on Steam. Titles without an entry get a plain initials tile on the page. The page loads the official Steam header image from Steam's CDN; we never copy game art into the repo.
+- `art[title].image` (added 2026-12-14, optional): Steam's own header image URL for that app, copied from the store API's `header_image` (`https://store.steampowered.com/api/appdetails?appids=<id>`) without its `?t=` query. Must start with `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/<steam_appid>/`. Set it only when the old address `https://cdn.cloudflare.steamstatic.com/steam/apps/<steam_appid>/header.jpg` does not load (newer Steam apps keep their art under a hashed folder); the page and the build use `image` when present, else the old address.
 
 ## `site/data/firmware.json` (jailbreak watch)
 

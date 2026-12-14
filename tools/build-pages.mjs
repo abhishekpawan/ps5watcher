@@ -277,7 +277,7 @@ function steamBlock(title, strong) {
   const a = art[title];
   if (!a || !isHttps(a.source)) return '';
   const img = Number.isInteger(a.steam_appid) && a.steam_appid > 0
-    ? `<img class="gp-cover" src="https://cdn.cloudflare.steamstatic.com/steam/apps/${a.steam_appid}/header.jpg" alt="" width="460" height="215" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : '';
+    ? `<img class="gp-cover" src="${esc(a.image || `https://cdn.cloudflare.steamstatic.com/steam/apps/${a.steam_appid}/header.jpg`)}" alt="" width="460" height="215" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : '';
   return `<div class="steam gp-steam${strong ? ' strong' : ''}">${img}<div><p>A PC version of this game is sold on Steam. That is the easiest and safest way to play it on PC.</p><p><a class="steam-link" href="${esc(a.source)}" rel="noopener noreferrer">See ${esc(title)} on Steam</a></p></div></div>`;
 }
 

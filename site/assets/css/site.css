@@ -260,13 +260,37 @@ button { font-family: inherit; }
 .fc:hover { border-color: var(--accent); }
 .fc[aria-pressed="true"] { background: rgba(179,161,255,.18); border-color: var(--accent); }
 .pnl-ctl { display: flex; flex-wrap: wrap; gap: .75rem; margin-bottom: .75rem; }
-.gsearch, .gsort { font: inherit; font-size: 1rem; color: var(--text); background: var(--panel-2); border: 1px solid #333a49; border-radius: 14px; padding: .7rem 1rem; min-height: 2.9rem; }
+.gsearch { font: inherit; font-size: 1rem; color: var(--text); background: var(--panel-2); border: 1px solid #333a49; border-radius: 14px; padding: .7rem 1rem; min-height: 2.9rem; }
 .gsearch { flex: 1 1 14rem; min-width: 0; }
 .gsearch.big { width: 100%; font-size: 1.15rem; padding: 1rem 1.25rem; border-radius: 18px; }
 .gsearch::placeholder { color: #7f8694; }
-.gsearch:focus-visible, .gsort:focus-visible { outline-offset: 1px; border-color: var(--accent); }
-.gsort { appearance: none; -webkit-appearance: none; color-scheme: dark; cursor: pointer; padding-right: 2.6rem; background: var(--panel-2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1.5 1.5l4.5 4.5 4.5-4.5' fill='none' stroke='%23b3a1ff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 1rem center / .8rem .55rem; }
-.gsort:hover { border-color: var(--accent); }
+.gsearch:focus-visible { outline-offset: 1px; border-color: var(--accent); }
+
+/* custom dropdown (one component: app.js dropdown()). The open list is position: fixed so the
+   panel's overflow: hidden (needed for its open/close animation) can never clip it. */
+.dd { position: relative; flex: none; }
+.dd-btn { display: inline-flex; align-items: center; justify-content: space-between; gap: .8rem; min-width: 9.5rem; min-height: 2.9rem; padding: .7rem 1rem; font: inherit; font-size: 1rem; color: var(--text); background: var(--panel-2); border: 1px solid #333a49; border-radius: 14px; cursor: pointer; text-align: left; transition: border-color .2s; }
+.dd-btn:hover, .dd-btn[aria-expanded="true"] { border-color: var(--accent); }
+.dd-btn:focus-visible { outline-offset: 1px; border-color: var(--accent); }
+.dd-chev { width: .55rem; height: .55rem; flex: none; border-right: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(45deg) translateY(-2px); transition: transform .2s ease; }
+.dd-btn[aria-expanded="true"] .dd-chev { transform: rotate(-135deg) translateY(-2px); }
+.dd-list { position: fixed; z-index: 1000; top: 0; left: 0; margin: 0; padding: .35rem; list-style: none; overflow-y: auto; overscroll-behavior: contain; background: var(--panel-2); border: 1px solid #3a4152; border-radius: 14px; box-shadow: 0 18px 40px -12px rgba(0,0,0,.75), 0 2px 8px rgba(0,0,0,.4); animation: ddin .14s ease; }
+.dd-list:focus-visible { outline: none; }
+.dd-list[hidden] { display: none; }
+@keyframes ddin { from { opacity: 0; transform: translateY(-4px); } }
+.dd-opt { position: relative; padding: .6rem 2.4rem .6rem .85rem; border-radius: 10px; color: var(--text); white-space: nowrap; cursor: pointer; user-select: none; }
+.dd-opt.act { background: rgba(179,161,255,.14); }
+.dd-opt[aria-selected="true"] { color: var(--accent); font-weight: 700; }
+.dd-opt[aria-selected="true"]::after { content: ""; position: absolute; right: 1rem; top: 50%; width: .32rem; height: .65rem; margin-top: -.42rem; border-right: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(45deg); }
+.dd-list:focus-visible .dd-opt.act { outline: 2px solid var(--focus); outline-offset: -2px; }
+
+/* the "All games" view of the home page Games section */
+.gtools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; margin-top: .75rem; }
+.gtools[hidden] { display: none; }
+.linkb { padding: .5rem .25rem; border: 0; background: none; color: var(--accent); font: inherit; font-size: .95rem; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.linkb:hover { text-decoration-thickness: 2px; }
+.gh { scroll-margin-top: 5rem; }
+.gh:focus { outline: none; } /* focus lands here after "Show all" (tabindex -1); it is not a control */
 .gall { margin: .75rem 0 0; font-size: .95rem; color: var(--muted); }
 .gall a { font-weight: 700; }
 .tlink { color: inherit; text-decoration: underline; text-decoration-color: #4a5164; text-decoration-thickness: 2px; text-underline-offset: 4px; }

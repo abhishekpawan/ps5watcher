@@ -9186,11 +9186,17 @@
   "art": {
     "007 First Light": {
       "steam_appid": 3768760,
-      "source": "https://store.steampowered.com/app/3768760/"
+      "source": "https://store.steampowered.com/app/3768760/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg"
     },
     "1348 Ex Voto": {
       "steam_appid": 1895900,
-      "source": "https://store.steampowered.com/app/1895900/"
+      "source": "https://store.steampowered.com/app/1895900/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1895900/e2406ff9c7687c9a2a4775092208d8691b04738b/header.jpg"
+    },
+    "3D MiniGolf - Makeover-Edition": {
+      "steam_appid": 362830,
+      "source": "https://store.steampowered.com/app/362830/"
     },
     "3DMiniGolf": {
       "steam_appid": 362830,
@@ -9200,6 +9206,10 @@
       "steam_appid": 1358020,
       "source": "https://store.steampowered.com/app/1358020/"
     },
+    "7 Days To Die - Console Edition": {
+      "steam_appid": 251570,
+      "source": "https://store.steampowered.com/app/251570/"
+    },
     "A Game About Digging A Hole": {
       "steam_appid": 3244220,
       "source": "https://store.steampowered.com/app/3244220/"
@@ -9207,6 +9217,14 @@
     "A Memoir Blue": {
       "steam_appid": 1497450,
       "source": "https://store.steampowered.com/app/1497450/"
+    },
+    "A Plague Tale: Innocence": {
+      "steam_appid": 752590,
+      "source": "https://store.steampowered.com/app/752590/"
+    },
+    "A Plague Tale: Requiem": {
+      "steam_appid": 1182900,
+      "source": "https://store.steampowered.com/app/1182900/"
     },
     "A Quiet Place: The Road Ahead": {
       "steam_appid": 2233120,
@@ -9227,6 +9245,16 @@
     "Abyssus": {
       "steam_appid": 1721110,
       "source": "https://store.steampowered.com/app/1721110/"
+    },
+    "ACE COMBAT 8": {
+      "steam_appid": 2288340,
+      "source": "https://store.steampowered.com/app/2288340/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/eafc0bd06e9872144cfe3ec344ee697c24532775/header_alt_assets_0.jpg"
+    },
+    "ACE COMBAT 8: WINGS OF THEVE": {
+      "steam_appid": 2288340,
+      "source": "https://store.steampowered.com/app/2288340/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/eafc0bd06e9872144cfe3ec344ee697c24532775/header_alt_assets_0.jpg"
     },
     "Achilles Legends Untold": {
       "steam_appid": 1314000,
@@ -9262,7 +9290,8 @@
     },
     "Alien: Rogue Incursion Evolved Edition": {
       "steam_appid": 3655390,
-      "source": "https://store.steampowered.com/app/3655390/"
+      "source": "https://store.steampowered.com/app/3655390/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3655390/0e501987ea970bd9aab9c2959b37f2e442d2079d/header.jpg"
     },
     "Aliens: Dark Descent": {
       "steam_appid": 1150440,
@@ -9292,6 +9321,10 @@
       "steam_appid": 3274580,
       "source": "https://store.steampowered.com/app/3274580/"
     },
+    "Anno 1800 Console Edition": {
+      "steam_appid": 916440,
+      "source": "https://store.steampowered.com/app/916440/"
+    },
     "ANNO: Mutationem": {
       "steam_appid": 1368030,
       "source": "https://store.steampowered.com/app/1368030/"
@@ -9302,7 +9335,8 @@
     },
     "Aphelion": {
       "steam_appid": 1966410,
-      "source": "https://store.steampowered.com/app/1966410/"
+      "source": "https://store.steampowered.com/app/1966410/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966410/9c9058d6e3baa986ca5d3ac94a2d55c6c47f692e/header.jpg"
     },
     "Apsulov: End of Gods": {
       "steam_appid": 960980,
@@ -9346,7 +9380,8 @@
     },
     "Assassin's Creed Black Flag Resynced": {
       "steam_appid": 3751950,
-      "source": "https://store.steampowered.com/app/3751950/"
+      "source": "https://store.steampowered.com/app/3751950/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751950/9b046115b1663a4be2b252712328e4f6c162da68/header.jpg"
     },
     "Assassin's Creed Mirage": {
       "steam_appid": 3035570,
@@ -9367,6 +9402,11 @@
     "Asterigos: Curse of the Stars": {
       "steam_appid": 1731070,
       "source": "https://store.steampowered.com/app/1731070/"
+    },
+    "Asterix & Obelix - Mission Babylon": {
+      "steam_appid": 3489240,
+      "source": "https://store.steampowered.com/app/3489240/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3489240/7e07c6e201d22a15d52ba21bd232c0b860c7deeb/header.jpg"
     },
     "Asterix & Obelix Slap them All!": {
       "steam_appid": 1492310,
@@ -9403,6 +9443,14 @@
     "Atari 50th Anniversary Celebration": {
       "steam_appid": 1919470,
       "source": "https://store.steampowered.com/app/1919470/"
+    },
+    "Atelier Yumia: The Alchemist of Memories & the Envisioned Land": {
+      "steam_appid": 3123410,
+      "source": "https://store.steampowered.com/app/3123410/"
+    },
+    "Atlas Fallen: Reign Of Sand": {
+      "steam_appid": 1230530,
+      "source": "https://store.steampowered.com/app/1230530/"
     },
     "Atomfall": {
       "steam_appid": 801800,
@@ -9442,15 +9490,25 @@
     },
     "Ball X Pit": {
       "steam_appid": 2062430,
-      "source": "https://store.steampowered.com/app/2062430/"
+      "source": "https://store.steampowered.com/app/2062430/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2062430/a157aa8de4bd9070194ddffb27c31636355dca05/header.jpg"
     },
     "Banishers: Ghosts of New Eden": {
       "steam_appid": 1493640,
       "source": "https://store.steampowered.com/app/1493640/"
     },
+    "Bassmaster Fishing 2022 PS4 and PS5": {
+      "steam_appid": 1449500,
+      "source": "https://store.steampowered.com/app/1449500/"
+    },
     "Beast of Reincarnation": {
       "steam_appid": 2001760,
-      "source": "https://store.steampowered.com/app/2001760/"
+      "source": "https://store.steampowered.com/app/2001760/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001760/d068139fe039e26a6a9d9f57ac5d89785b984d33/header.jpg"
+    },
+    "Beat Saber": {
+      "steam_appid": 620980,
+      "source": "https://store.steampowered.com/app/620980/"
     },
     "Bendy and the Dark Revival": {
       "steam_appid": 1063660,
@@ -9502,7 +9560,8 @@
     },
     "Blades of Fire": {
       "steam_appid": 2091020,
-      "source": "https://store.steampowered.com/app/2091020/"
+      "source": "https://store.steampowered.com/app/2091020/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2091020/93a6cdd9e770fcfbc50272de78c1e48f0cfe47e3/header.jpg"
     },
     "Blasphemous 2": {
       "steam_appid": 2114740,
@@ -9528,6 +9587,11 @@
       "steam_appid": 1569580,
       "source": "https://store.steampowered.com/app/1569580/"
     },
+    "BLUE REFLECTION Quartet": {
+      "steam_appid": 3825390,
+      "source": "https://store.steampowered.com/app/3825390/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3825390/9a5bc55299ab11f82ef6187b9d9fd452d7cad8ed/header.jpg"
+    },
     "Borderlands 3": {
       "steam_appid": 397540,
       "source": "https://store.steampowered.com/app/397540/"
@@ -9544,6 +9608,14 @@
       "steam_appid": 1623940,
       "source": "https://store.steampowered.com/app/1623940/"
     },
+    "Breathedge": {
+      "steam_appid": 738520,
+      "source": "https://store.steampowered.com/app/738520/"
+    },
+    "Broken Sword - Shadow of the Templars: Reforged": {
+      "steam_appid": 2544110,
+      "source": "https://store.steampowered.com/app/2544110/"
+    },
     "Brothers: A Tale of Two Sons Remake": {
       "steam_appid": 2153350,
       "source": "https://store.steampowered.com/app/2153350/"
@@ -9551,6 +9623,10 @@
     "BUBBLE BOBBLE Sugar Dungeons Boosted": {
       "steam_appid": 2937770,
       "source": "https://store.steampowered.com/app/2937770/"
+    },
+    "Bud Spencer & Terence Hill - Slaps And Beans 2": {
+      "steam_appid": 2142330,
+      "source": "https://store.steampowered.com/app/2142330/"
     },
     "Bugsnax": {
       "steam_appid": 674140,
@@ -9576,13 +9652,23 @@
       "steam_appid": 202970,
       "source": "https://store.steampowered.com/app/202970/"
     },
+    "Call of Duty: Modern Warfare 3": {
+      "steam_appid": 3595270,
+      "source": "https://store.steampowered.com/app/3595270/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3595270/7d0f21912a075c33bbb5ea558100e187ceb234ac/header.jpg"
+    },
     "Call of Duty: Modern Warfare II": {
       "steam_appid": 3595230,
-      "source": "https://store.steampowered.com/app/3595230/"
+      "source": "https://store.steampowered.com/app/3595230/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3595230/ce4d5e53b36cb9d3c4309d1df72bf8663bbbc7ef/header.jpg"
     },
     "Call of The Sea": {
       "steam_appid": 1042490,
       "source": "https://store.steampowered.com/app/1042490/"
+    },
+    "Card Shop Simulator": {
+      "steam_appid": 3070070,
+      "source": "https://store.steampowered.com/app/3070070/"
     },
     "Carmen Sandiego": {
       "steam_appid": 2475300,
@@ -9598,7 +9684,8 @@
     },
     "Castlevania: Belmont's Curse": {
       "steam_appid": 4231820,
-      "source": "https://store.steampowered.com/app/4231820/"
+      "source": "https://store.steampowered.com/app/4231820/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231820/6b65aec2c398006aea8b76e1463cc34d0e4ba68b/header.jpg"
     },
     "Cat Quest III": {
       "steam_appid": 2305840,
@@ -9610,7 +9697,8 @@
     },
     "CLADUN X3": {
       "steam_appid": 3812660,
-      "source": "https://store.steampowered.com/app/3812660/"
+      "source": "https://store.steampowered.com/app/3812660/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3812660/5472472a9318e2deb8dfeb310c843d1eef1155de/header.jpg"
     },
     "Clair Obscur: Expedition 33": {
       "steam_appid": 1903340,
@@ -9646,7 +9734,12 @@
     },
     "CONTROL Resonant": {
       "steam_appid": 3669870,
-      "source": "https://store.steampowered.com/app/3669870/"
+      "source": "https://store.steampowered.com/app/3669870/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/dea88cff595dbbf2bf6eb2a306dca9b80c6871ee/header_alt_assets_0.jpg"
+    },
+    "Cookie Cutter": {
+      "steam_appid": 1924430,
+      "source": "https://store.steampowered.com/app/1924430/"
     },
     "Coral Island": {
       "steam_appid": 1158160,
@@ -9660,9 +9753,17 @@
       "steam_appid": 3321460,
       "source": "https://store.steampowered.com/app/3321460/"
     },
+    "Crimson Desert Enhanced": {
+      "steam_appid": 3321460,
+      "source": "https://store.steampowered.com/app/3321460/"
+    },
     "Crimson Spires": {
       "steam_appid": 1292520,
       "source": "https://store.steampowered.com/app/1292520/"
+    },
+    "CRISIS CORE –FINAL FANTASY VII– REUNION PS4 & PS5": {
+      "steam_appid": 1608070,
+      "source": "https://store.steampowered.com/app/1608070/"
     },
     "Cronos: The New Dawn": {
       "steam_appid": 2101960,
@@ -9718,7 +9819,8 @@
     },
     "DEATH STRANDING 2: ON THE BEACH": {
       "steam_appid": 3280350,
-      "source": "https://store.steampowered.com/app/3280350/"
+      "source": "https://store.steampowered.com/app/3280350/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3280350/6270c77b0729e2df0a17d660286eeddfd9169386/header.jpg"
     },
     "DEATHLOOP": {
       "steam_appid": 1252330,
@@ -9735,6 +9837,23 @@
     "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2": {
       "steam_appid": 2928600,
       "source": "https://store.steampowered.com/app/2928600/"
+    },
+    "Devil May Cry 5 Series": {
+      "steam_appid": 601150,
+      "source": "https://store.steampowered.com/app/601150/"
+    },
+    "Devil May Cry 5 Special Edition": {
+      "steam_appid": 601150,
+      "source": "https://store.steampowered.com/app/601150/"
+    },
+    "Diablo II: Resurrected": {
+      "steam_appid": 2536520,
+      "source": "https://store.steampowered.com/app/2536520/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2536520/8cfd8f0d73075b10b3b58d9eccfee799baffab79/header.jpg"
+    },
+    "Disco Elysium - The Final Cut": {
+      "steam_appid": 632470,
+      "source": "https://store.steampowered.com/app/632470/"
     },
     "Disgaea 6 Complete": {
       "steam_appid": 1749750,
@@ -9768,6 +9887,10 @@
       "steam_appid": 1791660,
       "source": "https://store.steampowered.com/app/1791660/"
     },
+    "Don't Starve Together: Console Edition": {
+      "steam_appid": 322330,
+      "source": "https://store.steampowered.com/app/322330/"
+    },
     "Don't Touch this Button!": {
       "steam_appid": 1593950,
       "source": "https://store.steampowered.com/app/1593950/"
@@ -9775,6 +9898,10 @@
     "DOOM + DOOM II": {
       "steam_appid": 2280,
       "source": "https://store.steampowered.com/app/2280/"
+    },
+    "DOOM Eternal": {
+      "steam_appid": 782330,
+      "source": "https://store.steampowered.com/app/782330/"
     },
     "DORAEMON STORY OF SEASONS: Friends of the Great Kingdom": {
       "steam_appid": 1492730,
@@ -9798,7 +9925,8 @@
     },
     "DRAGON QUEST VII Reimagined": {
       "steam_appid": 2499860,
-      "source": "https://store.steampowered.com/app/2499860/"
+      "source": "https://store.steampowered.com/app/2499860/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2499860/ea0c655407c078a8994b7e91256c79d90169133a/header.jpg"
     },
     "Dreamcore": {
       "steam_appid": 2453060,
@@ -9832,9 +9960,20 @@
       "steam_appid": 2669320,
       "source": "https://store.steampowered.com/app/2669320/"
     },
+    "EA SPORTS FC 26": {
+      "steam_appid": 3405690,
+      "source": "https://store.steampowered.com/app/3405690/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405690/2d96aa1b06e453cd62dae9029d412f19e61932c3/header.jpg"
+    },
     "EA SPORTS FC 27": {
       "steam_appid": 4080220,
-      "source": "https://store.steampowered.com/app/4080220/"
+      "source": "https://store.steampowered.com/app/4080220/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg"
+    },
+    "EA SPORTS Madden NFL 26": {
+      "steam_appid": 3230400,
+      "source": "https://store.steampowered.com/app/3230400/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230400/979a5bffcde6f49d7e56ca9db6980256d3a96ad6/header.jpg"
     },
     "EA SPORTS WRC": {
       "steam_appid": 1849250,
@@ -9842,11 +9981,13 @@
     },
     "Earthion": {
       "steam_appid": 3597580,
-      "source": "https://store.steampowered.com/app/3597580/"
+      "source": "https://store.steampowered.com/app/3597580/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3597580/0efdf4c531f6fafbb30baf2539146b65af29477d/header.jpg"
     },
     "Echoes of Aincrad": {
       "steam_appid": 2244210,
-      "source": "https://store.steampowered.com/app/2244210/"
+      "source": "https://store.steampowered.com/app/2244210/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2244210/25fb6350451b21ca824562c8d1eebe89091347cc/header.jpg"
     },
     "ELDEN RING": {
       "steam_appid": 1245620,
@@ -9862,7 +10003,8 @@
     },
     "EVERYBODY'S GOLF HOT SHOTS": {
       "steam_appid": 2730810,
-      "source": "https://store.steampowered.com/app/2730810/"
+      "source": "https://store.steampowered.com/app/2730810/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2730810/fc0dcea45adde5a32dcb1111192a68034c1e37c4/header.jpg"
     },
     "Evil Inside": {
       "steam_appid": 1243880,
@@ -9880,6 +10022,10 @@
       "steam_appid": 612820,
       "source": "https://store.steampowered.com/app/612820/"
     },
+    "Far Cry 6": {
+      "steam_appid": 2369390,
+      "source": "https://store.steampowered.com/app/2369390/"
+    },
     "FAR: Changing Tides": {
       "steam_appid": 1570010,
       "source": "https://store.steampowered.com/app/1570010/"
@@ -9892,13 +10038,28 @@
       "steam_appid": 2300320,
       "source": "https://store.steampowered.com/app/2300320/"
     },
+    "FATAL FRAME II: Crimson Butterfly REMAKE": {
+      "steam_appid": 3920610,
+      "source": "https://store.steampowered.com/app/3920610/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3920610/f0ca97688410ecb4effbde0b77431443a5172cf8/header.jpg"
+    },
+    "FATAL FRAME: Maiden of Black Water": {
+      "steam_appid": 1732190,
+      "source": "https://store.steampowered.com/app/1732190/"
+    },
     "FIFA 22": {
       "steam_appid": 1506830,
       "source": "https://store.steampowered.com/app/1506830/"
     },
     "FINAL FANTASY RESONANCE": {
       "steam_appid": 3259780,
-      "source": "https://store.steampowered.com/app/3259780/"
+      "source": "https://store.steampowered.com/app/3259780/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3259780/710da43babb2043f9f6ad0e50023e31167d94708/header.jpg"
+    },
+    "FINAL FANTASY TACTICS - The Ivalice Chronicles": {
+      "steam_appid": 1004640,
+      "source": "https://store.steampowered.com/app/1004640/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004640/2d8e4389e157b62f07bdc7c9468bf04010d574c0/header.jpg"
     },
     "FINAL FANTASY VII REBIRTH": {
       "steam_appid": 2909400,
@@ -9908,13 +10069,18 @@
       "steam_appid": 1891090,
       "source": "https://store.steampowered.com/app/1891090/"
     },
+    "Five Nights at Freddy's VR: Help Wanted": {
+      "steam_appid": 732690,
+      "source": "https://store.steampowered.com/app/732690/"
+    },
     "Five Nights at Freddy's: Help Wanted 2": {
       "steam_appid": 2287520,
       "source": "https://store.steampowered.com/app/2287520/"
     },
     "Five Nights at Freddy's: Secret of the Mimic": {
       "steam_appid": 2215390,
-      "source": "https://store.steampowered.com/app/2215390/"
+      "source": "https://store.steampowered.com/app/2215390/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215390/527bbebaa5764de58528487b3f2142c44a58b267/header.jpg"
     },
     "Five Nights at Freddy's: Security Breach": {
       "steam_appid": 747660,
@@ -9927,6 +10093,14 @@
     "Flashback 2": {
       "steam_appid": 2008420,
       "source": "https://store.steampowered.com/app/2008420/"
+    },
+    "Fobia - St. Dinfna Hotel": {
+      "steam_appid": 1298140,
+      "source": "https://store.steampowered.com/app/1298140/"
+    },
+    "Formula Retro Racing: World Tour – Special Edition": {
+      "steam_appid": 2141040,
+      "source": "https://store.steampowered.com/app/2141040/"
     },
     "Forza Horizon 5": {
       "steam_appid": 1551360,
@@ -9947,6 +10121,10 @@
     "Gamedec: Definitive Edition": {
       "steam_appid": 917720,
       "source": "https://store.steampowered.com/app/917720/"
+    },
+    "Gang Beasts (PS4) (PS4)": {
+      "steam_appid": 285900,
+      "source": "https://store.steampowered.com/app/285900/"
     },
     "Gear.Club Unlimited 2 Ultimate Edition": {
       "steam_appid": 1557860,
@@ -10002,11 +10180,24 @@
     },
     "Goosebumps Terror in Little Creek": {
       "steam_appid": 3080510,
-      "source": "https://store.steampowered.com/app/3080510/"
+      "source": "https://store.steampowered.com/app/3080510/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3080510/f7453a5bc138993b4518e14072c0fd3654fc8561/header.jpg"
+    },
+    "Grand Theft Auto III – The Definitive Edition": {
+      "steam_appid": 1546970,
+      "source": "https://store.steampowered.com/app/1546970/"
     },
     "Grand Theft Auto V": {
       "steam_appid": 3240220,
       "source": "https://store.steampowered.com/app/3240220/"
+    },
+    "Grand Theft Auto: San Andreas – The Definitive Edition": {
+      "steam_appid": 1547000,
+      "source": "https://store.steampowered.com/app/1547000/"
+    },
+    "Grand Theft Auto: Vice City – The Definitive Edition": {
+      "steam_appid": 1546990,
+      "source": "https://store.steampowered.com/app/1546990/"
     },
     "GRAVEN": {
       "steam_appid": 1371690,
@@ -10014,7 +10205,8 @@
     },
     "Graveyard Keeper 2": {
       "steam_appid": 4358690,
-      "source": "https://store.steampowered.com/app/4358690/"
+      "source": "https://store.steampowered.com/app/4358690/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4358690/d63c37d6289ef7c48d89c0521fb82ac51d7f5ce8/header.jpg"
     },
     "Greak: Memories of Azur": {
       "steam_appid": 1311070,
@@ -10038,7 +10230,8 @@
     },
     "Halloween: The Game": {
       "steam_appid": 3219630,
-      "source": "https://store.steampowered.com/app/3219630/"
+      "source": "https://store.steampowered.com/app/3219630/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219630/153ed105c4b409fe689783e4f9b6aad72c152646/header.jpg"
     },
     "Hamster Playground": {
       "steam_appid": 1442670,
@@ -10068,6 +10261,11 @@
       "steam_appid": 1321680,
       "source": "https://store.steampowered.com/app/1321680/"
     },
+    "Heretic + Hexen": {
+      "steam_appid": 3286930,
+      "source": "https://store.steampowered.com/app/3286930/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3286930/af11a57f074bf3f1b901bb96f9ea519a0928c80c/header.jpg"
+    },
     "Hi-Fi RUSH": {
       "steam_appid": 1817230,
       "source": "https://store.steampowered.com/app/1817230/"
@@ -10078,7 +10276,8 @@
     },
     "High On Life 2": {
       "steam_appid": 2069250,
-      "source": "https://store.steampowered.com/app/2069250/"
+      "source": "https://store.steampowered.com/app/2069250/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2069250/14a0a45da992ca33d59eb318b5cb9598c070e1c1/header.jpg"
     },
     "Hoa": {
       "steam_appid": 1484900,
@@ -10110,11 +10309,13 @@
     },
     "HOT WHEELS Infinite Rush": {
       "steam_appid": 2821390,
-      "source": "https://store.steampowered.com/app/2821390/"
+      "source": "https://store.steampowered.com/app/2821390/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2821390/fcc8da12187b981034dd54170d47b45db8e22b8e/header.jpg"
     },
     "Hot Wheels Let's Race: Ultimate Speed": {
       "steam_appid": 3040910,
-      "source": "https://store.steampowered.com/app/3040910/"
+      "source": "https://store.steampowered.com/app/3040910/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3040910/1edd2951e6e2eeb08a4aca514ebb2ea70fca68d3/header.jpg"
     },
     "Human Fall Flat": {
       "steam_appid": 477160,
@@ -10132,13 +10333,30 @@
       "steam_appid": 1315210,
       "source": "https://store.steampowered.com/app/1315210/"
     },
+    "In Sound Mind": {
+      "steam_appid": 1119980,
+      "source": "https://store.steampowered.com/app/1119980/"
+    },
     "INAZUMA ELEVEN: Victory Road": {
       "steam_appid": 2799860,
       "source": "https://store.steampowered.com/app/2799860/"
     },
+    "Infliction: Extended Cut": {
+      "steam_appid": 692100,
+      "source": "https://store.steampowered.com/app/692100/"
+    },
+    "Inscryption": {
+      "steam_appid": 1092790,
+      "source": "https://store.steampowered.com/app/1092790/"
+    },
     "Insomnis": {
       "steam_appid": 1000700,
       "source": "https://store.steampowered.com/app/1000700/"
+    },
+    "Invincible VS": {
+      "steam_appid": 2353060,
+      "source": "https://store.steampowered.com/app/2353060/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2353060/8cd8eff0576c0503650c611cd0ef76faf905d13d/header.jpg"
     },
     "Iron Lung": {
       "steam_appid": 1846170,
@@ -10147,6 +10365,10 @@
     "Is This Seat Taken?": {
       "steam_appid": 3035120,
       "source": "https://store.steampowered.com/app/3035120/"
+    },
+    "It Takes Two PS4 & PS5": {
+      "steam_appid": 1426210,
+      "source": "https://store.steampowered.com/app/1426210/"
     },
     "Jay and Silent Bob: Chronic Blunt Punch": {
       "steam_appid": 1346290,
@@ -10174,7 +10396,8 @@
     },
     "Jurassic World Evolution 3": {
       "steam_appid": 2958130,
-      "source": "https://store.steampowered.com/app/2958130/"
+      "source": "https://store.steampowered.com/app/2958130/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/e2ee818c1321037457a44e4868e16c0841be7e5e/header_alt_assets_1.jpg"
     },
     "Jusant": {
       "steam_appid": 1977170,
@@ -10183,6 +10406,10 @@
     "Kaku Ancient Seal": {
       "steam_appid": 1179580,
       "source": "https://store.steampowered.com/app/1179580/"
+    },
+    "Kao the Kangaroo": {
+      "steam_appid": 1370140,
+      "source": "https://store.steampowered.com/app/1370140/"
     },
     "Kena: Bridge of Spirits": {
       "steam_appid": 1954200,
@@ -10214,7 +10441,8 @@
     },
     "LEGO Batman: Legacy of the Dark Knight": {
       "steam_appid": 2215200,
-      "source": "https://store.steampowered.com/app/2215200/"
+      "source": "https://store.steampowered.com/app/2215200/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215200/a07a9a6c0c9c1225f5b260b4f29fe40e6f099f6b/header.jpg"
     },
     "LEGO Brawls": {
       "steam_appid": 1731460,
@@ -10234,11 +10462,13 @@
     },
     "LEGO Party!": {
       "steam_appid": 1969370,
-      "source": "https://store.steampowered.com/app/1969370/"
+      "source": "https://store.steampowered.com/app/1969370/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1969370/bdd135d96ca368b1e1cb4f221052adcd0cfbff61/header.jpg"
     },
     "LEGO Voyagers": {
       "steam_appid": 1538550,
-      "source": "https://store.steampowered.com/app/1538550/"
+      "source": "https://store.steampowered.com/app/1538550/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1538550/db718ae2be60558df2ef9fcd65302ad87a6045d4/header.jpg"
     },
     "Let's Build a Zoo": {
       "steam_appid": 1547890,
@@ -10250,9 +10480,26 @@
     },
     "Life is Strange: Reunion": {
       "steam_appid": 2624870,
-      "source": "https://store.steampowered.com/app/2624870/"
+      "source": "https://store.steampowered.com/app/2624870/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2624870/09c486f1ebf7c30ebf3abf5df054833b03c3367d/header.jpg"
+    },
+    "Like a Dragon: Infinite Wealth PS4 & PS5": {
+      "steam_appid": 2072450,
+      "source": "https://store.steampowered.com/app/2072450/"
+    },
+    "LIMBO (PS4) (PS4)": {
+      "steam_appid": 48000,
+      "source": "https://store.steampowered.com/app/48000/"
+    },
+    "Little Big Adventure – Twinsen's Quest": {
+      "steam_appid": 2318070,
+      "source": "https://store.steampowered.com/app/2318070/"
     },
     "Little Nightmares": {
+      "steam_appid": 424840,
+      "source": "https://store.steampowered.com/app/424840/"
+    },
+    "Little Nightmares Enhanced Edition": {
       "steam_appid": 424840,
       "source": "https://store.steampowered.com/app/424840/"
     },
@@ -10268,6 +10515,10 @@
       "steam_appid": 2330430,
       "source": "https://store.steampowered.com/app/2330430/"
     },
+    "Lost Judgment": {
+      "steam_appid": 2058190,
+      "source": "https://store.steampowered.com/app/2058190/"
+    },
     "Love is all around": {
       "steam_appid": 2322560,
       "source": "https://store.steampowered.com/app/2322560/"
@@ -10278,7 +10529,8 @@
     },
     "Madden NFL 27": {
       "steam_appid": 3940610,
-      "source": "https://store.steampowered.com/app/3940610/"
+      "source": "https://store.steampowered.com/app/3940610/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3940610/8933188ca9465728dad0828372d5126f459205c1/header_alt_assets_1.jpg"
     },
     "Mafia: The Old Country": {
       "steam_appid": 1941540,
@@ -10292,13 +10544,19 @@
       "steam_appid": 629820,
       "source": "https://store.steampowered.com/app/629820/"
     },
+    "Marsupilami 2 - Salsa Palombia": {
+      "steam_appid": 3650170,
+      "source": "https://store.steampowered.com/app/3650170/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3650170/a19c8f25ba08f13fc2088f6106365189fb0158e8/header.jpg"
+    },
     "Marsupilami: Hoobadventure": {
       "steam_appid": 1586700,
       "source": "https://store.steampowered.com/app/1586700/"
     },
     "MARVEL Cosmic Invasion": {
       "steam_appid": 2753970,
-      "source": "https://store.steampowered.com/app/2753970/"
+      "source": "https://store.steampowered.com/app/2753970/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/84079d361d6ca4d1298066a5f5d2355de4be5d68/header_alt_assets_2.jpg"
     },
     "Marvel's Guardians of the Galaxy": {
       "steam_appid": 1088850,
@@ -10332,17 +10590,33 @@
       "steam_appid": 1129580,
       "source": "https://store.steampowered.com/app/1129580/"
     },
+    "METAL GEAR SOLID - Master Collection Version": {
+      "steam_appid": 2131630,
+      "source": "https://store.steampowered.com/app/2131630/"
+    },
+    "METAL GEAR SOLID 4: Guns of the Patriots - Master Collection Version": {
+      "steam_appid": 2492670,
+      "source": "https://store.steampowered.com/app/2492670/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2492670/458033bb7aad4e6b8a61af0f7798d23db2683864/header.jpg"
+    },
     "METAL GEAR SOLID Δ: SNAKE EATER": {
       "steam_appid": 2417610,
       "source": "https://store.steampowered.com/app/2417610/"
     },
     "METAL GEAR SOLID: MASTER COLLECTION Vol.2": {
       "steam_appid": 3859630,
-      "source": "https://store.steampowered.com/app/3859630/"
+      "source": "https://store.steampowered.com/app/3859630/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3859630/31d5f5ef4a143bf915429e307f37cab6e2939678/header.jpg"
     },
     "METAL GEAR SOLID: MASTER COLLECTION Vol.2 BONUS CONTENT": {
       "steam_appid": 3036720,
-      "source": "https://store.steampowered.com/app/3036720/"
+      "source": "https://store.steampowered.com/app/3036720/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3036720/3213fdd6e7063c85d4f1e6cd975210781bcb7973/header.jpg"
+    },
+    "METAL GEAR SOLID: Peace Walker - Master Collection Version": {
+      "steam_appid": 2492660,
+      "source": "https://store.steampowered.com/app/2492660/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2492660/10e02aa27ee50aadd8be3e0fbd45badf17ce5234/header.jpg"
     },
     "Metal Slug Tactics": {
       "steam_appid": 1590760,
@@ -10350,7 +10624,8 @@
     },
     "Minecraft Dungeons II": {
       "steam_appid": 1912410,
-      "source": "https://store.steampowered.com/app/1912410/"
+      "source": "https://store.steampowered.com/app/1912410/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/251a51ddafa6cca66b7b434e96479a8d437a52db/header_alt_assets_1.jpg"
     },
     "Minecraft Legends": {
       "steam_appid": 1928870,
@@ -10363,6 +10638,15 @@
     "Monster Boy and the Cursed Kingdom": {
       "steam_appid": 449610,
       "source": "https://store.steampowered.com/app/449610/"
+    },
+    "Monster Energy Supercross - The Official Videogame 5 PS4 & PS5": {
+      "steam_appid": 1610460,
+      "source": "https://store.steampowered.com/app/1610460/"
+    },
+    "Monster Hunter Stories 3: Twisted Reflection": {
+      "steam_appid": 2852190,
+      "source": "https://store.steampowered.com/app/2852190/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2852190/de3717096a093d7bf9ab504563621bc17e37ccf4/header.jpg"
     },
     "Monster Hunter Wilds": {
       "steam_appid": 2246340,
@@ -10380,13 +10664,18 @@
       "steam_appid": 3132930,
       "source": "https://store.steampowered.com/app/3132930/"
     },
+    "Mortal Kombat 1": {
+      "steam_appid": 1971870,
+      "source": "https://store.steampowered.com/app/1971870/"
+    },
     "Mortal Kombat 11": {
       "steam_appid": 976310,
       "source": "https://store.steampowered.com/app/976310/"
     },
     "Mortal Kombat: Legacy Kollection": {
       "steam_appid": 3454980,
-      "source": "https://store.steampowered.com/app/3454980/"
+      "source": "https://store.steampowered.com/app/3454980/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3454980/24fece3b770962ade1a94dfb3f134befe97469b9/header.jpg"
     },
     "Mortal Shell": {
       "steam_appid": 1110910,
@@ -10394,23 +10683,39 @@
     },
     "Mortal Shell II": {
       "steam_appid": 2584270,
-      "source": "https://store.steampowered.com/app/2584270/"
+      "source": "https://store.steampowered.com/app/2584270/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/0a4c23b70ced29fac344186ea564dae67c80cfd6/header.jpg"
     },
     "Moss: The Forgotten Relic": {
       "steam_appid": 3914860,
-      "source": "https://store.steampowered.com/app/3914860/"
+      "source": "https://store.steampowered.com/app/3914860/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3914860/0559b495ccbdcca5ff81fdd0b3e06db05c3c3a8e/header.jpg"
+    },
+    "MotoGP23 PS4 & PS5": {
+      "steam_appid": 2100160,
+      "source": "https://store.steampowered.com/app/2100160/"
     },
     "MOUSE: P.I. For Hire": {
       "steam_appid": 2416450,
       "source": "https://store.steampowered.com/app/2416450/"
     },
+    "MX vs ATV Legends": {
+      "steam_appid": 1205970,
+      "source": "https://store.steampowered.com/app/1205970/"
+    },
     "MXGP 26": {
       "steam_appid": 3634190,
-      "source": "https://store.steampowered.com/app/3634190/"
+      "source": "https://store.steampowered.com/app/3634190/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3634190/92e6ac99739bd346ec51d8a02744fe1b8b7e8386/header.jpg"
     },
     "MXGP 26: The Official Game": {
       "steam_appid": 3634190,
-      "source": "https://store.steampowered.com/app/3634190/"
+      "source": "https://store.steampowered.com/app/3634190/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3634190/92e6ac99739bd346ec51d8a02744fe1b8b7e8386/header.jpg"
+    },
+    "My Friend Peppa Pig: Complete Edition": {
+      "steam_appid": 1635590,
+      "source": "https://store.steampowered.com/app/1635590/"
     },
     "My Little Puppy": {
       "steam_appid": 2102040,
@@ -10432,6 +10737,14 @@
       "steam_appid": 2420660,
       "source": "https://store.steampowered.com/app/2420660/"
     },
+    "NEW Joe & Mac - Caveman Ninja": {
+      "steam_appid": 1492320,
+      "source": "https://store.steampowered.com/app/1492320/"
+    },
+    "New Super Lucky's Tale": {
+      "steam_appid": 1038300,
+      "source": "https://store.steampowered.com/app/1038300/"
+    },
     "Nice Day for Fishing": {
       "steam_appid": 2393160,
       "source": "https://store.steampowered.com/app/2393160/"
@@ -10450,15 +10763,25 @@
     },
     "OCTOPATH TRAVELER 0": {
       "steam_appid": 3014320,
-      "source": "https://store.steampowered.com/app/3014320/"
+      "source": "https://store.steampowered.com/app/3014320/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014320/64e57769c968124451e35898eae64217f99bd9c4/header.jpg"
     },
     "OCTOPATH TRAVELER II": {
+      "steam_appid": 1971650,
+      "source": "https://store.steampowered.com/app/1971650/"
+    },
+    "OCTOPATH TRAVELER II PS4＆PS5": {
       "steam_appid": 1971650,
       "source": "https://store.steampowered.com/app/1971650/"
     },
     "Oddworld: Soulstorm": {
       "steam_appid": 619390,
       "source": "https://store.steampowered.com/app/619390/"
+    },
+    "Once Upon A KATAMARI": {
+      "steam_appid": 1880620,
+      "source": "https://store.steampowered.com/app/1880620/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1880620/3130e431c760a34165ee6f40e1896e54fbb1eccb/header.jpg"
     },
     "One Night Stand": {
       "steam_appid": 549860,
@@ -10479,6 +10802,10 @@
     "Override 2: Super Mech League": {
       "steam_appid": 1329790,
       "source": "https://store.steampowered.com/app/1329790/"
+    },
+    "Oxide Room 104": {
+      "steam_appid": 1819180,
+      "source": "https://store.steampowered.com/app/1819180/"
     },
     "PAC-MAN WORLD 2 Re-PAC": {
       "steam_appid": 2324290,
@@ -10524,7 +10851,15 @@
       "steam_appid": 739630,
       "source": "https://store.steampowered.com/app/739630/"
     },
+    "Pistol Whip": {
+      "steam_appid": 1079800,
+      "source": "https://store.steampowered.com/app/1079800/"
+    },
     "Planet Coaster": {
+      "steam_appid": 493340,
+      "source": "https://store.steampowered.com/app/493340/"
+    },
+    "Planet Coaster: Console Edition": {
       "steam_appid": 493340,
       "source": "https://store.steampowered.com/app/493340/"
     },
@@ -10536,9 +10871,19 @@
       "steam_appid": 703080,
       "source": "https://store.steampowered.com/app/703080/"
     },
+    "Planet Zoo 2": {
+      "steam_appid": 3219030,
+      "source": "https://store.steampowered.com/app/3219030/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219030/a5131aa4b84d04a55e3b9c561d7c886cc22bbe1c/header.jpg"
+    },
     "Plants vs. Zombies: Replanted": {
       "steam_appid": 3654560,
-      "source": "https://store.steampowered.com/app/3654560/"
+      "source": "https://store.steampowered.com/app/3654560/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3654560/2a3015b525e5d4da6d2c1a517d0a8c1504b1eee8/header.jpg"
+    },
+    "Platform 8": {
+      "steam_appid": 2903560,
+      "source": "https://store.steampowered.com/app/2903560/"
     },
     "Poppy Playtime: Chapter 1": {
       "steam_appid": 1721470,
@@ -10548,9 +10893,14 @@
       "steam_appid": 1024650,
       "source": "https://store.steampowered.com/app/1024650/"
     },
+    "Potionomics: Masterwork Edition": {
+      "steam_appid": 1874490,
+      "source": "https://store.steampowered.com/app/1874490/"
+    },
     "PRAGMATA": {
       "steam_appid": 3357650,
-      "source": "https://store.steampowered.com/app/3357650/"
+      "source": "https://store.steampowered.com/app/3357650/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg"
     },
     "Prince of Persia The Lost Crown": {
       "steam_appid": 2751000,
@@ -10568,9 +10918,17 @@
       "steam_appid": 1707710,
       "source": "https://store.steampowered.com/app/1707710/"
     },
+    "Pure Pool Pro": {
+      "steam_appid": 3456930,
+      "source": "https://store.steampowered.com/app/3456930/"
+    },
     "Puyo Puyo Tetris 2": {
       "steam_appid": 1259790,
       "source": "https://store.steampowered.com/app/1259790/"
+    },
+    "Q.U.B.E. 2 Ultimate Edition": {
+      "steam_appid": 359100,
+      "source": "https://store.steampowered.com/app/359100/"
     },
     "Quake": {
       "steam_appid": 2310,
@@ -10579,6 +10937,19 @@
     "Quake II": {
       "steam_appid": 2320,
       "source": "https://store.steampowered.com/app/2320/"
+    },
+    "R-Type Delta: HD Boosted PS4 & PS5": {
+      "steam_appid": 3072620,
+      "source": "https://store.steampowered.com/app/3072620/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3072620/806658e7065b6f21477169823c193fccf914d89b/header.jpg"
+    },
+    "R-Type Final 2": {
+      "steam_appid": 1442820,
+      "source": "https://store.steampowered.com/app/1442820/"
+    },
+    "Raiden III × MIKADO MANIAX": {
+      "steam_appid": 2002860,
+      "source": "https://store.steampowered.com/app/2002860/"
     },
     "Raiden IV x MIKADO remix": {
       "steam_appid": 2002850,
@@ -10594,15 +10965,21 @@
     },
     "Rayman Legends Retold": {
       "steam_appid": 4084710,
-      "source": "https://store.steampowered.com/app/4084710/"
+      "source": "https://store.steampowered.com/app/4084710/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/4fc23980ce04f33d7dc91bf38d74591ec00015cb/header.jpg"
     },
     "Rayman: 30th Anniversary Edition": {
       "steam_appid": 4094670,
-      "source": "https://store.steampowered.com/app/4094670/"
+      "source": "https://store.steampowered.com/app/4094670/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4094670/e8a9b8ebdc48c9efc79458627c7880093957ae93/header.jpg"
     },
     "Ready or Not": {
       "steam_appid": 1144200,
       "source": "https://store.steampowered.com/app/1144200/"
+    },
+    "RealFarm": {
+      "steam_appid": 1321220,
+      "source": "https://store.steampowered.com/app/1321220/"
     },
     "REANIMAL": {
       "steam_appid": 2129530,
@@ -10615,6 +10992,10 @@
     "Red Dead Redemption": {
       "steam_appid": 2668510,
       "source": "https://store.steampowered.com/app/2668510/"
+    },
+    "Red Matter": {
+      "steam_appid": 966680,
+      "source": "https://store.steampowered.com/app/966680/"
     },
     "Remnant 2": {
       "steam_appid": 1282100,
@@ -10636,9 +11017,14 @@
       "steam_appid": 418370,
       "source": "https://store.steampowered.com/app/418370/"
     },
+    "RESIDENT EVIL 7 biohazard Gold Edition": {
+      "steam_appid": 418370,
+      "source": "https://store.steampowered.com/app/418370/"
+    },
     "RESIDENT EVIL requiem": {
       "steam_appid": 3764200,
-      "source": "https://store.steampowered.com/app/3764200/"
+      "source": "https://store.steampowered.com/app/3764200/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg"
     },
     "Resident Evil Village": {
       "steam_appid": 1196590,
@@ -10646,7 +11032,8 @@
     },
     "Resonance: A Plague Tale Legacy": {
       "steam_appid": 2713000,
-      "source": "https://store.steampowered.com/app/2713000/"
+      "source": "https://store.steampowered.com/app/2713000/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2713000/fd497979801c646561040243e1aa64a73d11f13a/header.jpg"
     },
     "Return To Monkey Island": {
       "steam_appid": 2060130,
@@ -10666,7 +11053,12 @@
     },
     "RIDE 6": {
       "steam_appid": 2815070,
-      "source": "https://store.steampowered.com/app/2815070/"
+      "source": "https://store.steampowered.com/app/2815070/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2815070/4be2d85724afab7ccd40187b0d920dd03754991b/header.jpg"
+    },
+    "Rise of the Ronin": {
+      "steam_appid": 1340990,
+      "source": "https://store.steampowered.com/app/1340990/"
     },
     "Risk of Rain 2": {
       "steam_appid": 632360,
@@ -10688,6 +11080,10 @@
       "steam_appid": 1681430,
       "source": "https://store.steampowered.com/app/1681430/"
     },
+    "RoboCop: Rogue City - Unfinished Business": {
+      "steam_appid": 3527760,
+      "source": "https://store.steampowered.com/app/3527760/"
+    },
     "Rugrats: Adventures in Gameland": {
       "steam_appid": 2633950,
       "source": "https://store.steampowered.com/app/2633950/"
@@ -10698,7 +11094,8 @@
     },
     "RuneScape: Dragonwilds": {
       "steam_appid": 1374490,
-      "source": "https://store.steampowered.com/app/1374490/"
+      "source": "https://store.steampowered.com/app/1374490/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1374490/247639e2b2512f68a0f9b456145b1dd89020f5f4/header_alt_assets_5.jpg"
     },
     "S.T.A.L.K.E.R. 2: Heart of Chornobyl": {
       "steam_appid": 1643320,
@@ -10712,9 +11109,17 @@
       "steam_appid": 2094550,
       "source": "https://store.steampowered.com/app/2094550/"
     },
+    "Saints Row": {
+      "steam_appid": 742420,
+      "source": "https://store.steampowered.com/app/742420/"
+    },
     "SAMURAI MAIDEN": {
       "steam_appid": 1952250,
       "source": "https://store.steampowered.com/app/1952250/"
+    },
+    "Saturnalia PS4 & PS5": {
+      "steam_appid": 916350,
+      "source": "https://store.steampowered.com/app/916350/"
     },
     "Scars Above": {
       "steam_appid": 1196090,
@@ -10723,6 +11128,15 @@
     "Scorn": {
       "steam_appid": 698670,
       "source": "https://store.steampowered.com/app/698670/"
+    },
+    "Scott Pilgrim EX": {
+      "steam_appid": 2640950,
+      "source": "https://store.steampowered.com/app/2640950/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2640950/8c040ff56403fb179ef2d4310300d154aa443944/header.jpg"
+    },
+    "Sea of Stars": {
+      "steam_appid": 1244090,
+      "source": "https://store.steampowered.com/app/1244090/"
     },
     "Seeker: My Shadow": {
       "steam_appid": 1253930,
@@ -10743,6 +11157,10 @@
     "Shadows of the Damned: Hella Remastered": {
       "steam_appid": 2535440,
       "source": "https://store.steampowered.com/app/2535440/"
+    },
+    "Sherlock Holmes Chapter One": {
+      "steam_appid": 1137300,
+      "source": "https://store.steampowered.com/app/1137300/"
     },
     "Ship of Fools": {
       "steam_appid": 1286580,
@@ -10770,7 +11188,8 @@
     },
     "SILENT HILL: Townfall": {
       "steam_appid": 1636440,
-      "source": "https://store.steampowered.com/app/1636440/"
+      "source": "https://store.steampowered.com/app/1636440/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1636440/0ed1cb4bc30631f95b92f7f13bb06c15d49b4afa/header.jpg"
     },
     "SILT": {
       "steam_appid": 1325890,
@@ -10780,13 +11199,26 @@
       "steam_appid": 2097890,
       "source": "https://store.steampowered.com/app/2097890/"
     },
+    "Skyrim": {
+      "steam_appid": 489830,
+      "source": "https://store.steampowered.com/app/489830/"
+    },
     "SNIPER GHOST WARRIOR CONTRACTS 2": {
       "steam_appid": 1338770,
       "source": "https://store.steampowered.com/app/1338770/"
     },
     "Snoopy & The Great Mystery Club": {
       "steam_appid": 3328180,
-      "source": "https://store.steampowered.com/app/3328180/"
+      "source": "https://store.steampowered.com/app/3328180/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3328180/5c8ef4eecab6217b622413f52b8568311d337cf6/header.jpg"
+    },
+    "Sonic Frontiers PS4 & PS5": {
+      "steam_appid": 1237320,
+      "source": "https://store.steampowered.com/app/1237320/"
+    },
+    "Sonic Origins Plus": {
+      "steam_appid": 1794960,
+      "source": "https://store.steampowered.com/app/1794960/"
     },
     "Sonic Racing: CrossWorlds": {
       "steam_appid": 2486820,
@@ -10812,13 +11244,22 @@
       "steam_appid": 1214650,
       "source": "https://store.steampowered.com/app/1214650/"
     },
+    "Space Adventure Cobra - The Awakening": {
+      "steam_appid": 2878220,
+      "source": "https://store.steampowered.com/app/2878220/"
+    },
+    "Spirit of the North: Enhanced Edition": {
+      "steam_appid": 1213700,
+      "source": "https://store.steampowered.com/app/1213700/"
+    },
     "Split Fiction": {
       "steam_appid": 2001120,
       "source": "https://store.steampowered.com/app/2001120/"
     },
     "SpongeBob SquarePants: Titans of the Tide": {
       "steam_appid": 2479650,
-      "source": "https://store.steampowered.com/app/2479650/"
+      "source": "https://store.steampowered.com/app/2479650/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2479650/f8d8218dfd7c0e2012459a0580cd908a8938a267/header.jpg"
     },
     "Squirrel with a Gun": {
       "steam_appid": 2067050,
@@ -10832,13 +11273,23 @@
       "steam_appid": 1774580,
       "source": "https://store.steampowered.com/app/1774580/"
     },
+    "Star Wars Outlaws": {
+      "steam_appid": 2842040,
+      "source": "https://store.steampowered.com/app/2842040/"
+    },
+    "STAR WARS Zero Company": {
+      "steam_appid": 2075800,
+      "source": "https://store.steampowered.com/app/2075800/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2075800/2c7d5dad080c4888faaa03c4a955136c50f5bfae/header.jpg"
+    },
     "STAR WARS: Dark Forces Remaster": {
       "steam_appid": 2292260,
       "source": "https://store.steampowered.com/app/2292260/"
     },
     "STAR WARS: Galactic Racer": {
       "steam_appid": 4078430,
-      "source": "https://store.steampowered.com/app/4078430/"
+      "source": "https://store.steampowered.com/app/4078430/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/e1017a02f2a3747c9059d255136fa1331e189b16/header_alt_assets_0.jpg"
     },
     "Steelrising": {
       "steam_appid": 1283400,
@@ -10870,7 +11321,13 @@
     },
     "Sudden Strike 5": {
       "steam_appid": 2808550,
-      "source": "https://store.steampowered.com/app/2808550/"
+      "source": "https://store.steampowered.com/app/2808550/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2808550/33601287ec9f54fc97162d068667287586cc572e/header_alt_assets_1.jpg"
+    },
+    "Suika Game": {
+      "steam_appid": 4572790,
+      "source": "https://store.steampowered.com/app/4572790/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4572790/1fa97470e0addbc7e035d1cf87d72d26b8ff0002/header.jpg"
     },
     "Suikoden I&II HD Remaster Gate Rune and Dunan Unification Wars": {
       "steam_appid": 1932640,
@@ -10882,7 +11339,8 @@
     },
     "Super Meat Boy 3D": {
       "steam_appid": 3288210,
-      "source": "https://store.steampowered.com/app/3288210/"
+      "source": "https://store.steampowered.com/app/3288210/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3288210/2e13226847bb546625411aed75e74471f6705b18/header.jpg"
     },
     "Super Monkey Ball Banana Mania": {
       "steam_appid": 1316910,
@@ -10892,6 +11350,10 @@
       "steam_appid": 1049410,
       "source": "https://store.steampowered.com/app/1049410/"
     },
+    "Survival: Fountain of Youth - Captain's Edition": {
+      "steam_appid": 1967630,
+      "source": "https://store.steampowered.com/app/1967630/"
+    },
     "SWORD ART ONLINE Last Recollection": {
       "steam_appid": 1566880,
       "source": "https://store.steampowered.com/app/1566880/"
@@ -10900,6 +11362,11 @@
       "steam_appid": 2453160,
       "source": "https://store.steampowered.com/app/2453160/"
     },
+    "Syberia - Remastered": {
+      "steam_appid": 3660220,
+      "source": "https://store.steampowered.com/app/3660220/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660220/841ef7d079d333750594ee5d9f3be2d8d07f5d10/header.jpg"
+    },
     "Taiko no Tatsujin: Rhythm Festival": {
       "steam_appid": 2288630,
       "source": "https://store.steampowered.com/app/2288630/"
@@ -10907,6 +11374,11 @@
     "Tails of Iron": {
       "steam_appid": 1283410,
       "source": "https://store.steampowered.com/app/1283410/"
+    },
+    "Tales of Berseria Remastered": {
+      "steam_appid": 2331020,
+      "source": "https://store.steampowered.com/app/2331020/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2331020/687ea9888c0c0dac268c88ab97d60038518cded8/header.jpg"
     },
     "Taxi Life: A City Driving Simulator": {
       "steam_appid": 1351240,
@@ -10944,6 +11416,10 @@
       "steam_appid": 1718460,
       "source": "https://store.steampowered.com/app/1718460/"
     },
+    "Terminator: Resistance Enhanced": {
+      "steam_appid": 954740,
+      "source": "https://store.steampowered.com/app/954740/"
+    },
     "Terrifier: The ARTcade Game": {
       "steam_appid": 3130400,
       "source": "https://store.steampowered.com/app/3130400/"
@@ -10958,19 +11434,29 @@
     },
     "The Adventures of Elliot: The Millennium Tales": {
       "steam_appid": 3483510,
-      "source": "https://store.steampowered.com/app/3483510/"
+      "source": "https://store.steampowered.com/app/3483510/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3483510/3c96b19255b69aa9b2e131dda3e19d622b0d6562/header.jpg"
     },
     "The Beast Inside": {
       "steam_appid": 792300,
       "source": "https://store.steampowered.com/app/792300/"
     },
+    "The Binding of Isaac: Repentance": {
+      "steam_appid": 250900,
+      "source": "https://store.steampowered.com/app/250900/"
+    },
     "The Blood of Dawnwalker": {
       "steam_appid": 3751260,
-      "source": "https://store.steampowered.com/app/3751260/"
+      "source": "https://store.steampowered.com/app/3751260/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751260/a7062f3b59d491c2678e3fd7ce2672858e480641/header.jpg"
     },
     "The Callisto Protocol": {
       "steam_appid": 1544020,
       "source": "https://store.steampowered.com/app/1544020/"
+    },
+    "The Elder Scrolls V: Skyrim Special Edition": {
+      "steam_appid": 489830,
+      "source": "https://store.steampowered.com/app/489830/"
     },
     "The Eternal Cylinder": {
       "steam_appid": 865680,
@@ -10979,6 +11465,10 @@
     "The Exit 8": {
       "steam_appid": 2653790,
       "source": "https://store.steampowered.com/app/2653790/"
+    },
+    "The Grinch: Christmas Adventures": {
+      "steam_appid": 1978210,
+      "source": "https://store.steampowered.com/app/1978210/"
     },
     "THE HOUSE OF THE DEAD: Remake": {
       "steam_appid": 1694600,
@@ -11003,6 +11493,14 @@
     "The Last of Us Part I": {
       "steam_appid": 1888930,
       "source": "https://store.steampowered.com/app/1888930/"
+    },
+    "The Last of Us Part II": {
+      "steam_appid": 2531310,
+      "source": "https://store.steampowered.com/app/2531310/"
+    },
+    "The Last of Us Part II Remastered": {
+      "steam_appid": 2531310,
+      "source": "https://store.steampowered.com/app/2531310/"
     },
     "The Last Stand: Aftermath": {
       "steam_appid": 1266840,
@@ -11044,6 +11542,10 @@
       "steam_appid": 1492680,
       "source": "https://store.steampowered.com/app/1492680/"
     },
+    "The Persistence": {
+      "steam_appid": 1140100,
+      "source": "https://store.steampowered.com/app/1140100/"
+    },
     "The Quarry": {
       "steam_appid": 1577120,
       "source": "https://store.steampowered.com/app/1577120/"
@@ -11052,9 +11554,22 @@
       "steam_appid": 2717880,
       "source": "https://store.steampowered.com/app/2717880/"
     },
+    "The Smurfs – Dreams": {
+      "steam_appid": 2602020,
+      "source": "https://store.steampowered.com/app/2602020/"
+    },
     "The Thing: Remastered": {
       "steam_appid": 2958970,
       "source": "https://store.steampowered.com/app/2958970/"
+    },
+    "The Walking Dead: Streets of Survival": {
+      "steam_appid": 3777850,
+      "source": "https://store.steampowered.com/app/3777850/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3777850/937ee385cc56abc9884b8a372ce8dd44935aec43/header.jpg"
+    },
+    "The Witcher 3: Wild Hunt - Complete Edition": {
+      "steam_appid": 292030,
+      "source": "https://store.steampowered.com/app/292030/"
     },
     "Thymesia": {
       "steam_appid": 1343240,
@@ -11063,6 +11578,10 @@
     "TOEM": {
       "steam_appid": 1307580,
       "source": "https://store.steampowered.com/app/1307580/"
+    },
+    "Tokyo Xtreme Racer": {
+      "steam_appid": 2634950,
+      "source": "https://store.steampowered.com/app/2634950/"
     },
     "Tomb Raider I-III Remastered Starring Lara Croft": {
       "steam_appid": 2478970,
@@ -11075,6 +11594,14 @@
     "Tomb Raider: Legend": {
       "steam_appid": 7000,
       "source": "https://store.steampowered.com/app/7000/"
+    },
+    "Tony Hawk's Pro Skater 1 + 2": {
+      "steam_appid": 2395210,
+      "source": "https://store.steampowered.com/app/2395210/"
+    },
+    "Tony Hawk's Pro Skater 3 + 4": {
+      "steam_appid": 2545710,
+      "source": "https://store.steampowered.com/app/2545710/"
     },
     "TopSpin 2K25": {
       "steam_appid": 1785650,
@@ -11098,11 +11625,13 @@
     },
     "Touhou Koumakyou: New Classic": {
       "steam_appid": 4659620,
-      "source": "https://store.steampowered.com/app/4659620/"
+      "source": "https://store.steampowered.com/app/4659620/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659620/e1fc78d7ff003b772b8637de6440c541c25fa0b9/header.jpg"
     },
     "Touhou Koumakyou: New Classic - the Embodiment of Scarlet Devil": {
       "steam_appid": 4659620,
-      "source": "https://store.steampowered.com/app/4659620/"
+      "source": "https://store.steampowered.com/app/4659620/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659620/e1fc78d7ff003b772b8637de6440c541c25fa0b9/header.jpg"
     },
     "Tour de France 2023": {
       "steam_appid": 2062690,
@@ -11114,15 +11643,30 @@
     },
     "Toy Story 3 Complete Edition": {
       "steam_appid": 4049180,
-      "source": "https://store.steampowered.com/app/4049180/"
+      "source": "https://store.steampowered.com/app/4049180/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4049180/8d4e4c2c303b6bca383f7d3473400236096fbca2/header.jpg"
     },
     "Toy Story: Retro Roundup!": {
       "steam_appid": 4049170,
-      "source": "https://store.steampowered.com/app/4049170/"
+      "source": "https://store.steampowered.com/app/4049170/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4049170/678f17396b23817c2b9a61deff6aa067b6b28a8a/header.jpg"
+    },
+    "Trackmania": {
+      "steam_appid": 2225070,
+      "source": "https://store.steampowered.com/app/2225070/"
     },
     "Trails in the Sky 1st Chapter": {
       "steam_appid": 3375780,
       "source": "https://store.steampowered.com/app/3375780/"
+    },
+    "Trails in the Sky 2nd Chapter": {
+      "steam_appid": 4225980,
+      "source": "https://store.steampowered.com/app/4225980/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4225980/4d0a1769f70fbdd8d1d84d0ce06c21bb5c2d0790/header.jpg"
+    },
+    "Transport Fever 2: Console Edition": {
+      "steam_appid": 1066780,
+      "source": "https://store.steampowered.com/app/1066780/"
     },
     "Treasures of the Aegean": {
       "steam_appid": 1607530,
@@ -11190,7 +11734,13 @@
     },
     "Valor Mortis": {
       "steam_appid": 2828710,
-      "source": "https://store.steampowered.com/app/2828710/"
+      "source": "https://store.steampowered.com/app/2828710/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828710/62f6064a7f59aef836f5cb8931f8f55fd15c6d41/header_alt_assets_3.jpg"
+    },
+    "Vampire Crawlers": {
+      "steam_appid": 3265700,
+      "source": "https://store.steampowered.com/app/3265700/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3265700/5590e42cab09dacabee973dd2c3e27ef12ed4950/header.jpg"
     },
     "Vampire Survivors": {
       "steam_appid": 1794680,
@@ -11209,6 +11759,10 @@
       "source": "https://store.steampowered.com/app/594330/"
     },
     "Warhammer 40,000: Boltgun": {
+      "steam_appid": 2005010,
+      "source": "https://store.steampowered.com/app/2005010/"
+    },
+    "Warhammer 40,000: Boltgun (PS4 & PS5)": {
       "steam_appid": 2005010,
       "source": "https://store.steampowered.com/app/2005010/"
     },
@@ -11240,6 +11794,10 @@
       "steam_appid": 543260,
       "source": "https://store.steampowered.com/app/543260/"
     },
+    "Worms Armageddon: Anniversary Edition": {
+      "steam_appid": 217200,
+      "source": "https://store.steampowered.com/app/217200/"
+    },
     "Wreckfest": {
       "steam_appid": 228380,
       "source": "https://store.steampowered.com/app/228380/"
@@ -11250,11 +11808,13 @@
     },
     "WWE 2K26": {
       "steam_appid": 3717070,
-      "source": "https://store.steampowered.com/app/3717070/"
+      "source": "https://store.steampowered.com/app/3717070/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/6e590c37107f7306ab9e42cc07d2aa92327625d1/header.jpg"
     },
     "Yakuza 0 Director's Cut": {
       "steam_appid": 2988580,
-      "source": "https://store.steampowered.com/app/2988580/"
+      "source": "https://store.steampowered.com/app/2988580/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988580/aaceda0f5c16fce191e63f7342d07323e86a1156/header.jpg"
     },
     "Yakuza: Like A Dragon": {
       "steam_appid": 1235140,
@@ -11266,7 +11826,8 @@
     },
     "Ys X: Proud Nordics": {
       "steam_appid": 3949290,
-      "source": "https://store.steampowered.com/app/3949290/"
+      "source": "https://store.steampowered.com/app/3949290/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3949290/c2db050ba6f7e65a5437ffc24e94951b59b74ebd/header.jpg"
     },
     "Zombie Cure Lab": {
       "steam_appid": 1620290,

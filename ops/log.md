@@ -8,6 +8,7 @@
 4. Weekly content pass: news, firmware, the dated "In short" sentence (About), game lists (by hand; automating the three official list imports is a later option). Re-render the share image when the headline numbers change (`node ../MarketingStudio/visuals/render.mjs marketing/thumbs/og.json`).
 5. Launch round through the marketing studio (`marketing-onboard` first); posts go out only with Abhishek's yes.
 6. Check Search Console and Bing in a few days: indexed pages, queries, any errors.
+8. **Covers for games not on Steam (Abhishek chose IGDB + a nicer fallback tile, 2026-12-14):** 93 titles still have no cover (PS5 exclusives: Ghost of Yōtei, Demon's Souls, ASTRO BOT, Gran Turismo 7...). Needs Abhishek to create a free Twitch developer app (client id + secret into the repo's gitignored `.env`, never chat); then a one-time lookup script stores IGDB image ids in `games.json` art, the page loads them from IGDB's image server, credit "Covers: IGDB". Read IGDB's Images section and terms first (the docs page came back truncated). Also replace the initials tile with a designed title tile.
 7. Scout schedule: GitHub ran the 3-hourly cron only once between 2026-12-13 13:50 and 2026-12-14 11:40 UTC (normal for young repos; stars move slowly). Look again next session; if it stays sparse, consider a second cron minute or a daily run.
 
 ## 2026-12-13
@@ -52,3 +53,8 @@
   - Interface: `app.js` `ix()` gives each title `slug` and `page` by the same rule as `build-pages.mjs` (wantsPage, Latin slug, first wins); comments in both say to change them together. Parity checked: 674 titles = 674 built pages.
 - `dev/serve.mjs --root build` serves the built site, so game/project pages can be checked locally (README updated).
 - News check (web search): nothing newer than the data; 14.40 jailbreak still unverified (already `confirmed: false`).
+- **Custom sort dropdown** (Abhishek: the native list still showed): one accessible `dropdown()` component in `app.js` (button + listbox, `aria-activedescendant`, arrows/Home/End/Enter/Space/Escape/Tab, type-ahead), open list `position: fixed` so the panel's `overflow: hidden` can't clip it (checked with a 0-result search). Used in the race-card lists and the new all-games view. Header link renamed "All games".
+- **"Show all 732 games"** under Most promising: all-games view, 48 at a time, sort Best first / A to Z / Newest first, "Back to most promising"; search still wins over the view.
+- **Covers:** 117 missed Steam matches added (Sonnet agent; 5 ids spot-checked against Steam, all right): 639 of 732 titles now have art. Found and fixed a live bug: 90 Steam app ids (old and new) 404 at the old `cdn.cloudflare.steamstatic.com/steam/apps/<id>/header.jpg` address (newer apps keep art under a hashed folder), so those cards showed empty boxes. New optional `art.image` (contract, checker, page, build, CSP `shared.akamai.steamstatic.com`) filled from Steam's `appdetails` `header_image` for exactly those 90 ids (93 entries); all return 200.
+- Checks: data check OK (19 warnings: 12 new "same Steam app" pairs of one game under two titles, like the 4 before), build OK, Chrome on the local build: dropdown mouse and keyboard, all-games view and sorts, every card image in the newest-first view loads, no console errors.
+

@@ -267,7 +267,7 @@ else if (games) {
           for (const [title, a] of Object.entries(games.art)) {
             const ap = `$.art[${JSON.stringify(title)}]`;
             if (!titles.has(title)) err(f, ap, 'key is not a title in games');
-            if (!checkKeys(f, ap, a, ['steam_appid', 'source'])) continue;
+            if (!checkKeys(f, ap, a, ['steam_appid', 'source'], ['image'])) continue;
             if (!Number.isInteger(a.steam_appid) || a.steam_appid <= 0) err(f, ap + '.steam_appid', 'must be a positive integer');
             else {
               if (appids.has(a.steam_appid)) warn(f, ap, `same Steam app ${a.steam_appid} as "${appids.get(a.steam_appid)}"`);
@@ -275,6 +275,7 @@ else if (games) {
               if (a.source !== `https://store.steampowered.com/app/${a.steam_appid}/`) warn(f, ap + '.source', 'source is not https://store.steampowered.com/app/<id>/');
             }
             checkUrl(f, ap + '.source', a.source);
+            if ('image' in a && !(typeof a.image === 'string' && a.image.startsWith(`https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${a.steam_appid}/`) && !/["'<>\s?#]/.test(a.image))) err(f, ap + '.image', 'must be https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/<steam_appid>/... with no query');
           }
         }
       }
