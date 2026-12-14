@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T05:41:00Z",
+  "generated_at": "2026-12-14T13:46:22Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "stars": 13125,
-      "forks": 1717,
-      "open_issues": 1253,
+      "stars": 13127,
+      "forks": 1720,
+      "open_issues": 1263,
       "pushed_at": "2026-12-04T01:23:55Z",
       "last_commit": {
         "date": "2026-12-04T00:48:50Z",
@@ -79,14 +79,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 63931,
+      "stars": 63927,
       "forks": 6222,
-      "open_issues": 1218,
-      "pushed_at": "2026-12-14T05:04:03Z",
+      "open_issues": 1201,
+      "pushed_at": "2026-12-14T12:43:55Z",
       "last_commit": {
-        "date": "2026-12-14T05:04:02Z",
-        "message": "Merge pull request #30789 from karahanjustin/feat/libwebrtc-network-manager-get-networks",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/e2066fdf72d8d57353be76e13f41e2bb8044d129"
+        "date": "2026-12-14T12:43:55Z",
+        "message": "Merge pull request #30780 from HorizonCoding/perf/libscengs2-render-graph-scratch",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/dabcaa23672fb45d22e814e27cac9fc8c34614fe"
       },
       "commits_7d": 3034,
       "commits_30d": 16701,
@@ -116,7 +116,7 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/sharpemu/sharpemu",
-      "stars": 6765,
+      "stars": 6764,
       "forks": 608,
       "open_issues": 129,
       "pushed_at": "2026-12-13T19:40:18Z",
