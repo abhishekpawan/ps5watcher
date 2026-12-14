@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14",
-  "source_note": "Every game comes from the projects' own public compatibility lists, read on 2026-12-14: SharpEmu (sharpemu.app/compatibility), KytyPS5 (kytyps5.github.io/compatibility) and AnyPS5 (anyps5.gg/compatibility). These are reports from testers, not lab results, and each list uses its own labels. We turn them into our six steps: no picture or crash is step 0, a logo, intro or menu is step 2, reaching gameplay is step 3, marked playable is step 4. KytyPS5's list has no playable label, so its best step is 3.",
+  "updated": "2026-12-15",
+  "source_note": "Every game comes from the projects' own public compatibility lists, read on 2026-12-15: SharpEmu (sharpemu.app/compatibility), KytyPS5 (kytyps5.github.io/compatibility) and AnyPS5 (anyps5.gg/compatibility). These are reports from testers, not lab results, and each list uses its own labels. We turn them into our six steps: no picture or crash is step 0, a logo, intro or menu is step 2, reaching gameplay is step 3, marked playable is step 4. KytyPS5's list has no playable label, so its best step is 3.",
   "games": [
     {
       "title": "007 First Light",
@@ -7997,10 +7997,10 @@
     {
       "title": "Teardown",
       "project": "sharpemu",
-      "level": 0,
+      "level": 3,
       "fps": null,
-      "notes": "Loads, but stops because two system parts are missing.",
-      "date": "2026-08-07",
+      "notes": "Reaches gameplay.",
+      "date": "2026-12-14",
       "source": "https://sharpemu.app/game/PPSA15246/?os=windows"
     },
     {

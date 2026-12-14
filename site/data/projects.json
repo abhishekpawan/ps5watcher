@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "headline": {
     "question": "Can you play PS5 games on a PC yet?",
     "answer": "Barely.",
@@ -75,10 +75,10 @@
       "started": "2026",
       "stats": {
         "tested": 145,
-        "in_game": 117,
+        "in_game": 118,
         "playable": 74,
         "smooth": 1,
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-15",
         "source": "https://sharpemu.app/compatibility/"
       },
       "milestones": [

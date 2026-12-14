@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "explainer": "A PS5 is locked down: it only runs software Sony has approved, and it will not let you copy its games off to another device. PC projects like SharpEmu and AnyPS5 need the game files, so someone has to copy them from a PS5 first. A jailbreak is a hack that removes those locks. Sony patches each hole quickly with a system update, so the scene moves in short bursts. Hacking a console can get it banned from PlayStation Network, and the projects say you should only use games you own. We do not link to any jailbreak or game files.",
   "latest_firmware": { "version": "14.40", "date": "2026-12-03", "source": "https://savepointmag.com/2026/12/04/ps5-firmware-14-40-security/" },
   "summary": "Only consoles on system software 13.60 or older have a public jailbreak that can copy games. Newer versions have none public: one developer says he has cracked 14.40, but nothing has been released and nobody has checked it.",
@@ -9,7 +9,7 @@
       "status": "claimed",
       "exploit": "Not named; a developer called Mansour and his team",
       "date": "2026-12-09",
-      "plain": "A developer says even the newest update is cracked and shared a short video of games starting. Other hackers back him, but the video does not show the update's version number, nothing is public, and the team talks of a release by 1 January 2027 (GameGPU), sooner if Sony patches. As of 14 December, no outlet has tested it. Sites offering a \"14.40 jailbreak\" download are scams.",
+      "plain": "A developer says even the newest update is cracked and shared a short video of games starting. Other hackers back him, but the video does not show the update's version number, nothing is public, and the team talks of a release by 1 January 2027 (GameGPU), sooner if Sony patches. As of 15 December, no outlet has tested it. Sites offering a \"14.40 jailbreak\" download are scams.",
       "confirmed": false,
       "source": "https://tech.yahoo.com/gaming/articles/ps5s-latest-firmware-jailbroken-claimed-152235025.html"
     },
