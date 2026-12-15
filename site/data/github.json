@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:47:27Z",
+  "generated_at": "2026-12-15T23:05:03Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
@@ -7,7 +7,7 @@
       "url": "https://github.com/KytyPS5/KytyPS5",
       "stars": 13132,
       "forks": 1723,
-      "open_issues": 1261,
+      "open_issues": 1268,
       "pushed_at": "2026-12-04T01:23:55Z",
       "last_commit": {
         "date": "2026-12-04T00:48:50Z",
@@ -79,14 +79,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 63946,
-      "forks": 6226,
-      "open_issues": 1229,
-      "pushed_at": "2026-12-15T10:44:16Z",
+      "stars": 63953,
+      "forks": 6223,
+      "open_issues": 1235,
+      "pushed_at": "2026-12-15T21:48:31Z",
       "last_commit": {
-        "date": "2026-12-15T10:44:16Z",
-        "message": "Merge pull request #30959 from klosixgaming-arch/test/systemservice-loadexec-path-boundary-sentinel",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/13af36206fbd1aaaf8e3ab1cdb0ff3d1259af2c2"
+        "date": "2026-12-15T21:48:30Z",
+        "message": "Merge pull request #31043 from oneandonlydean/fix/overlay-sensor-thread",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/1f7b6956a7602deaca50444d68899a66a7061591"
       },
       "commits_7d": 2758,
       "commits_30d": 15741,
@@ -116,8 +116,8 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/sharpemu/sharpemu",
-      "stars": 6764,
-      "forks": 608,
+      "stars": 6762,
+      "forks": 607,
       "open_issues": 129,
       "pushed_at": "2026-12-14T18:18:03Z",
       "last_commit": {
