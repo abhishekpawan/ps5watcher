@@ -336,12 +336,23 @@
       if (!r || typeof r.title !== 'string' || typeof r.level !== 'number') return;
       (byP[r.project] = byP[r.project] || []).push(r);
       var t = byT.get(r.title);
-      if (!t) { var nn = norm(r.title); t = { title: r.title, n: nn, w: nn.split(' '), rows: [], best: 0, date: '' }; byT.set(r.title, t); }
+      if (!t) { var nn = norm(r.title); t = { title: r.title, n: nn, w: nn.split(' '), rows: [], best: 0, date: '', fps: -1, agree: 0, names: [] }; byT.set(r.title, t); }
       t.rows.push(r);
       if (r.level > t.best) t.best = r.level;
       if (typeof r.date === 'string' && r.date > t.date) t.date = r.date; // newest row date across projects
+      var f = fpsLow(r.fps);
+      if (f !== null && f > t.fps) t.fps = f;
+      if (r.level >= 3) t.agree++; // projects that get it to gameplay or better
     });
     var titles = Array.from(byT.values());
+    // Every name a title can be found by: its own, plus the "aliases" listed in games.json (GTA 5, FF7, ...).
+    titles.forEach(function (t) {
+      var al = g.aliases && Array.isArray(g.aliases[t.title]) ? g.aliases[t.title] : [];
+      t.names = [t.title].concat(al.filter(function (a) { return typeof a === 'string'; })).map(function (nm) {
+        var fn = fold(norm(nm));
+        return { n: fn, w: fn.split(' ') };
+      });
+    });
     // Which titles have their own page (/games/<slug>/), so the page only links where one exists.
     // Same rule as tools/build-pages.mjs (wantsPage, Latin slug, first wins).
     var taken = Object.create(null);
@@ -1123,9 +1134,10 @@
 
   function searchTitles(q) { return askSearch(q); }
 
-  // Best first: highest step, then has cover art, then listed by more projects, then title.
+  // Best first: highest step, then the best speed a tester stated (60 fps beats nothing), then more projects that
+  // reach gameplay with it, then listed by more projects, then has cover art, then title.
   function byPromise(a, b) {
-    return (b.best - a.best) || ((hasArt(b.title) ? 1 : 0) - (hasArt(a.title) ? 1 : 0)) || (b.rows.length - a.rows.length) || a.title.localeCompare(b.title);
+    return (b.best - a.best) || (b.fps - a.fps) || (b.agree - a.agree) || (b.rows.length - a.rows.length) || ((hasArt(b.title) ? 1 : 0) - (hasArt(a.title) ? 1 : 0)) || a.title.localeCompare(b.title);
   }
 
   // Every game title in the chosen order (cached per games.json). Newest first = most recent row date
@@ -1212,8 +1224,10 @@
     showAll2.hidden = true;
     var all = searchTitles(ui.gq);
     list = all.slice(0, ui.gshown);
-    head.textContent = 'Results';
-    cnt2.textContent = all.length ? all.length.toLocaleString('en') + ' game' + (all.length === 1 ? '' : 's') + ' match “' + ui.gq + '”, best first.' : 'No game matches “' + ui.gq + '”. It may not be on any project’s list yet. Try a shorter word.';
+    var near = all.length ? [] : askClosest(ui.gq);
+    if (near.length) list = near;
+    head.textContent = near.length ? 'Closest matches' : 'Results';
+    cnt2.textContent = all.length ? all.length.toLocaleString('en') + ' game' + (all.length === 1 ? '' : 's') + ' match “' + ui.gq + '”, best first.' : 'No game matches “' + ui.gq + '”. ' + (near.length ? 'It may not be on any project’s list yet. These are the closest.' : 'It may not be on any project’s list yet. Try a shorter word.');
     more2.hidden = all.length <= list.length;
     out2.replaceChildren.apply(out2, list.map(gameCard));
   }
@@ -1375,24 +1389,63 @@
   }
   function slugOf(t) { var s = norm(t).replace(/ /g, '-'); return s || encodeURIComponent(t); }
 
-  // exact > starts with > every word starts a word > contains
+  // Roman numerals match digits ("GTA V" = "GTA 5", "Hades II" = "Hades 2") and "and" is ignored ("Ratchet and Clank").
+  // I, V and X count as numerals only after the first word. Both the typed text and every title and alias go through this.
+  var ROMAN = { ii: '2', iii: '3', iv: '4', vi: '6', vii: '7', viii: '8', ix: '9', xi: '11', xii: '12', xiii: '13', xiv: '14', xv: '15' };
+  var ROMAN_LATE = { i: '1', v: '5', x: '10' };
+  function fold(n) {
+    var out = [];
+    n.split(' ').forEach(function (w) {
+      if (!w || w === 'and') return;
+      if (ROMAN[w]) w = ROMAN[w];
+      else if (out.length && ROMAN_LATE[w]) w = ROMAN_LATE[w];
+      out.push(w);
+    });
+    return out.join(' ');
+  }
+  // The lowest number in a speed note like "45-60", "~30" or "4-7"; null when it has none.
+  function fpsLow(v) {
+    var m = typeof v === 'string' && v.match(/\d+(?:\.\d+)?/g);
+    return m ? Math.min.apply(null, m.map(Number)) : null;
+  }
+
+  // exact > starts with > every word starts a word > contains, over the title and its aliases
   function askSearch(q) {
-    var nq = norm(q), x = ix();
+    var nq = fold(norm(q)), x = ix();
     if (!nq || !x) return [];
     var toks = nq.split(' '), hits = [];
     x.titles.forEach(function (t) {
-      var s;
-      if (t.n === nq) s = 0;
-      else if (t.n.indexOf(nq) === 0) s = 1;
-      else if (toks.every(function (k) { return t.w.some(function (w) { return w.indexOf(k) === 0; }); })) s = 2;
-      else if (toks.every(function (k) { return t.n.indexOf(k) > -1; })) s = 3;
-      else return;
+      var s = 9;
+      t.names.forEach(function (nm) {
+        var k;
+        if (nm.n === nq) k = 0;
+        else if (nm.n.indexOf(nq) === 0) k = 1;
+        else if (toks.every(function (w1) { return nm.w.some(function (w) { return w.indexOf(w1) === 0; }); })) k = 2;
+        else if (toks.every(function (w1) { return nm.n.indexOf(w1) > -1; })) k = 3;
+        else return;
+        if (k < s) s = k;
+      });
+      if (s === 9) return;
       hits.push({ t: t, s: s });
     });
     hits.sort(function (a, b) {
       return (a.s - b.s) || (b.t.best - a.t.best) || ((hasArt(b.t.title) ? 1 : 0) - (hasArt(a.t.title) ? 1 : 0)) || (a.t.n.length - b.t.n.length) || a.t.title.localeCompare(b.t.title);
     });
     return hits.map(function (h2) { return h2.t; });
+  }
+
+  // When nothing matches: titles that share a word with what was typed (3+ letters, or a number), most shared words first.
+  function askClosest(q) {
+    var x = ix(), toks = fold(norm(q)).split(' ').filter(function (w) { return w.length >= 3 && !/^\d+$/.test(w); });
+    if (!x || !toks.length) return [];
+    var hits = [];
+    x.titles.forEach(function (t) {
+      var c = toks.filter(function (k) { return t.names.some(function (nm) { return nm.w.some(function (w) { return w.indexOf(k) === 0; }); }); }).length;
+      if (c) hits.push({ t: t, c: c });
+    });
+    hits.sort(function (a, b) { return (b.c - a.c) || (b.t.best - a.t.best) || (a.t.n.length - b.t.n.length) || a.t.title.localeCompare(b.t.title); });
+    if (hits.length && hits[0].c >= 2) hits = hits.filter(function (h2) { return h2.c >= 2; }); // several words shared: drop the one-word accidents
+    return hits.slice(0, 5).map(function (h2) { return h2.t; });
   }
 
   function joinNames(a) { return a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]; }
@@ -1617,6 +1670,18 @@
       p2.appendChild(gl);
       p2.appendChild(document.createTextNode('. No news is not good news: it only means nobody has listed it.'));
       body.appendChild(p2);
+      var near = ask.query ? askClosest(ask.query) : [];
+      if (near.length) {
+        var dm = h('p', 'ac-none');
+        dm.appendChild(document.createTextNode('Closest matches: '));
+        near.forEach(function (c, k) {
+          var b = h('button', 'linkb', c.title); b.type = 'button';
+          b.addEventListener('click', function () { pickTitle(c.title); });
+          if (k) dm.appendChild(document.createTextNode(' · '));
+          dm.appendChild(b);
+        });
+        body.appendChild(dm);
+      }
       body.appendChild(safetyList(null, true, true));
     }
   }

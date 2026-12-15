@@ -3,7 +3,7 @@
   "headline": {
     "question": "Can you play PS5 games on a PC yet?",
     "answer": "Barely.",
-    "detail": "About 80 games, mostly small ones, can be played through. Big 3D games like Demon's Souls still run badly, and every game must first be copied off a hacked PS5.",
+    "detail": "About 80 games can be played through, mostly small ones, though one tester reports GTA V at 45 to 60 fps. Most big 3D games, like Demon's Souls, still run badly, and every game must first be copied off a hacked PS5.",
     "overall_progress": 2,
     "progress_explainer": "100% would mean half of all 9,648 PS5 games play well on a PC. Today 79 are marked playable."
   },
@@ -66,7 +66,7 @@
         }
       ],
       "level": 4,
-      "status_text": "Testers mark 74 of 145 tested games as playable, mostly smaller 2D and indie games, while big 3D games like Demon's Souls reach gameplay but run very slowly.",
+      "status_text": "Testers mark 74 of 145 tested games as playable, mostly smaller 2D and indie games (one tester reports GTA V at 45 to 60 fps), while most big 3D games like Demon's Souls reach gameplay but run very slowly.",
       "platforms": [
         "Windows",
         "Linux"

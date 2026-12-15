@@ -116,6 +116,8 @@ One row per game × project. `project` is a `projects[].id`. `fps` is a string l
   - Written by `tools/igdb-covers.mjs` (needs `IGDB_CLIENT_ID` / `IGDB_CLIENT_SECRET` in the gitignored `.env`). Rerun it in the weekly content pass: IGDB removes replaced images after 30 days.
   - Licence: IGDB ids and every cover image belong to IGDB and the games' publishers. They are **not** part of this repo's CC BY 4.0 data licence. The page credits "Cover art: Steam and IGDB.com" in the footer (IGDB asks for a visible credit in a fixed place).
 
+- `aliases` (added 2026-12-15): optional top-level object, keyed by the exact `title` of a game, listing other names people type for it, for search only: `"aliases": { "Grand Theft Auto V": ["GTA 5", "GTAV"] }`. Short names and spellings (GTA, FF7, RE4, Spiderman), never invented ones. Every key must be an existing `title`. The page matches aliases like titles; the build writes them on the game's page. Not facts, no `source` needed. The page also folds Roman numerals to digits (V = 5, VII = 7; I, V and X only after the first word) and ignores the word "and", so "Ratchet and Clank" and "Hades 2" match without aliases.
+
 ## `site/data/firmware.json` (jailbreak watch)
 
 ```json

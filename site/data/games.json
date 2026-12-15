@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-15",
-  "source_note": "Every game comes from the projects' own public compatibility lists, read on 2026-12-15: SharpEmu (sharpemu.app/compatibility), KytyPS5 (kytyps5.github.io/compatibility) and AnyPS5 (anyps5.gg/compatibility). These are reports from testers, not lab results, and each list uses its own labels. We turn them into our six steps: no picture or crash is step 0, a logo, intro or menu is step 2, reaching gameplay is step 3, marked playable is step 4. KytyPS5's list has no playable label, so its best step is 3.",
+  "source_note": "Every game comes from the projects' own public compatibility lists, read on 2026-12-15: SharpEmu (sharpemu.app/compatibility), KytyPS5 (kytyps5.github.io/compatibility) and AnyPS5 (anyps5.gg/compatibility). These are reports from testers, not lab results, and each list uses its own labels. We turn them into our six steps: no picture or a crash is Started, a logo, intro or menu is Starts games, reaching gameplay is In-game, marked playable is Playable, and 60 fps with no issues is Smooth. KytyPS5's list has no playable label, so its best step is In-game.",
   "games": [
     {
       "title": "007 First Light",
@@ -12696,5 +12696,134 @@
       "steam_appid": 1620290,
       "source": "https://store.steampowered.com/app/1620290/"
     }
+  },
+  "aliases": {
+    "Grand Theft Auto V": [
+      "GTA 5",
+      "GTAV"
+    ],
+    "Grand Theft Auto III – The Definitive Edition": [
+      "GTA 3"
+    ],
+    "Grand Theft Auto: Vice City – The Definitive Edition": [
+      "GTA Vice City",
+      "GTA VC"
+    ],
+    "Grand Theft Auto: San Andreas – The Definitive Edition": [
+      "GTA San Andreas",
+      "GTA SA"
+    ],
+    "Red Dead Redemption": [
+      "RDR",
+      "RDR1"
+    ],
+    "FINAL FANTASY VII REBIRTH": [
+      "FF7 Rebirth",
+      "FFVII Rebirth"
+    ],
+    "CRISIS CORE –FINAL FANTASY VII– REUNION PS4 & PS5": [
+      "FF7 Crisis Core"
+    ],
+    "FINAL FANTASY TACTICS - The Ivalice Chronicles": [
+      "FFT",
+      "FF Tactics"
+    ],
+    "Resident Evil 2": [
+      "RE2"
+    ],
+    "RESIDENT EVIL 3": [
+      "RE3"
+    ],
+    "Resident Evil 4": [
+      "RE4"
+    ],
+    "RESIDENT EVIL 7 biohazard": [
+      "RE7"
+    ],
+    "Resident Evil Village": [
+      "RE8",
+      "RE Village"
+    ],
+    "God of War Ragnarök": [
+      "GoW Ragnarok"
+    ],
+    "God of War: Sons of Sparta": [
+      "GoW Sons of Sparta"
+    ],
+    "Marvel's Spider-Man": [
+      "Spiderman"
+    ],
+    "Marvel's Spider-Man 2": [
+      "Spiderman 2"
+    ],
+    "Marvel's Spider-Man Remastered": [
+      "Spiderman Remastered"
+    ],
+    "Marvel's Spider-Man: Miles Morales": [
+      "Spiderman Miles Morales"
+    ],
+    "The Last of Us Part I": [
+      "TLOU",
+      "TLOU1"
+    ],
+    "The Last of Us Part II": [
+      "TLOU2",
+      "TLOU 2"
+    ],
+    "The Last of Us Part II Remastered": [
+      "TLOU2 Remastered"
+    ],
+    "Horizon Zero Dawn": [
+      "HZD"
+    ],
+    "Horizon Forbidden West": [
+      "HFW"
+    ],
+    "Call of Duty: Modern Warfare II": [
+      "MW2",
+      "COD MW2"
+    ],
+    "Call of Duty: Modern Warfare 3": [
+      "MW3",
+      "COD MW3"
+    ],
+    "Call of Duty: Black Ops": [
+      "COD Black Ops",
+      "BO1"
+    ],
+    "Call of Duty: Black Ops II": [
+      "COD Black Ops 2",
+      "BO2"
+    ],
+    "Call of Duty": [
+      "COD"
+    ],
+    "Persona 5 Royal": [
+      "P5R"
+    ],
+    "Persona 3 Reload": [
+      "P3R"
+    ],
+    "Mortal Kombat 1": [
+      "MK1"
+    ],
+    "Mortal Kombat 11": [
+      "MK11"
+    ],
+    "Street Fighter 6": [
+      "SF6"
+    ],
+    "Gran Turismo 7": [
+      "GT7"
+    ],
+    "DRAGON BALL Z: KAKAROT": [
+      "DBZ Kakarot"
+    ],
+    "DRAGON BALL XENOVERSE 2": [
+      "DBXV2"
+    ],
+    "The Witcher 3: Wild Hunt - Complete Edition": [
+      "TW3"
+    ]
   }
 }

@@ -595,3 +595,18 @@ a.pchip { text-decoration: none; } a.pchip:hover { border-color: var(--text); }
 .gp-table { min-width: 36rem; }
 .gp-table tbody th { min-width: 8rem; }
 .gp-table td:first-of-type { white-space: nowrap; }
+
+/* Phones and tablets: the section links stay, as a row you can swipe under the logo (the jailbreak status is a tap away). */
+@media (max-width: 63.99rem) {
+  html { scroll-padding-top: 6.5rem; }
+  .row { scroll-margin-top: 6.5rem; }
+  .gh { scroll-margin-top: 7rem; }
+  .top-row { flex-wrap: wrap; row-gap: .1rem; min-height: 0; padding-top: .6rem; }
+  .top.compact .top-row { min-height: 0; }
+  .nav { display: flex; order: 3; flex: 0 0 100%; flex-wrap: nowrap; gap: .35rem; overflow-x: auto; padding: .3rem 0 .55rem; scrollbar-width: none; -webkit-overflow-scrolling: touch; -webkit-mask-image: linear-gradient(90deg, #000 92%, transparent); mask-image: linear-gradient(90deg, #000 92%, transparent); }
+  .nav::-webkit-scrollbar { display: none; }
+  .nav a { flex: none; white-space: nowrap; font-size: .88rem; padding: .4rem .8rem; background: rgba(255,255,255,.8); border: 1px solid #fff; }
+  .top.compact .nav a { background: rgba(255,255,255,.08); border-color: transparent; }
+  .shell { padding-top: 6.75rem; }
+  .gp { padding-top: 7.5rem; }
+}

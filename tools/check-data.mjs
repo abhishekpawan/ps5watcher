@@ -201,7 +201,7 @@ const games = load('games.json');
 if (games === null) err('games.json', '', 'file is missing');
 else if (games) {
   const f = 'games.json';
-  if (checkKeys(f, '$', games, ['updated', 'source_note', 'games'], ['art'])) {
+  if (checkKeys(f, '$', games, ['updated', 'source_note', 'games'], ['art', 'aliases'])) {
     checkDate(f, '$.updated', games.updated);
     if (!isStr(games.source_note)) err(f, '$.source_note', 'must be a non-empty string');
     if (!Array.isArray(games.games)) err(f, '$.games', 'must be an array');
@@ -294,6 +294,26 @@ else if (games) {
             checkUrl(f, ap + '.source', a.source);
             if ('image' in a && !(typeof a.image === 'string' && a.image.startsWith(`https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${a.steam_appid}/`) && !/["'<>\s?#]/.test(a.image))) err(f, ap + '.image', 'must be https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/<steam_appid>/... with no query');
           }
+        }
+      }
+      // aliases: optional map title -> other names people type (search only)
+      if ('aliases' in games) {
+        if (!isObj(games.aliases)) err(f, '$.aliases', 'must be an object keyed by game title');
+        else {
+          const titles = new Set(games.games.map((g) => g.title));
+          const seen = new Map();
+          for (const [title, list] of Object.entries(games.aliases)) {
+            const ap = `$.aliases[${JSON.stringify(title)}]`;
+            if (!titles.has(title)) err(f, ap, 'key is not a title in games');
+            if (!Array.isArray(list) || !list.length) { err(f, ap, 'must be a non-empty array of strings'); continue; }
+            list.forEach((a, i) => {
+              if (typeof a !== 'string' || !a.trim() || a !== a.trim() || a.length > 40 || /[<>"]|https?:/i.test(a)) { err(f, ap + `[${i}]`, 'must be a short plain name (no web addresses, no markup, max 40 characters)'); return; }
+              const k = a.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+              if (seen.has(k) && seen.get(k) !== title) warn(f, ap + `[${i}]`, `alias "${a}" is also an alias of "${seen.get(k)}"`);
+              seen.set(k, title);
+            });
+          }
+          counts.aliases = Object.keys(games.aliases).length;
         }
       }
     }

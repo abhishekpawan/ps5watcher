@@ -300,6 +300,12 @@ function beforeList(bestProject) {
 </ul>`;
 }
 
+// "Also searched as GTA 5, GTAV": the other names people type for a game (games.json "aliases"), written on its page.
+function aliasLine(title) {
+  const al = gamesData.aliases && Array.isArray(gamesData.aliases[title]) ? gamesData.aliases[title].filter((a) => typeof a === 'string') : [];
+  return al.length ? `<p class="gp-sub-block">Also searched as ${al.map(esc).join(', ')}.</p>` : '';
+}
+
 function gamePage(t) {
   const rows = t.rows;
   const lv = clamp(t.best);
@@ -337,6 +343,7 @@ function gamePage(t) {
 <p class="gp-date">As of <time datetime="${gamesUpdated}">${longDate(gamesUpdated)}</time>. Based on each project's own public compatibility list.</p>
 <div class="verdict gp-verdict" data-vl="${lv}"><p class="v-main">${esc(verdict)}</p></div>
 <p class="gp-sum">${esc(sum)}</p>
+${aliasLine(name)}
 ${ib}
 ${lv <= 3 ? sb : ''}
 <h2>Where it runs</h2>
