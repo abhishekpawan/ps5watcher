@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:42:39Z",
+  "generated_at": "2026-12-15T10:47:27Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
@@ -7,7 +7,7 @@
       "url": "https://github.com/KytyPS5/KytyPS5",
       "stars": 13132,
       "forks": 1723,
-      "open_issues": 1258,
+      "open_issues": 1261,
       "pushed_at": "2026-12-04T01:23:55Z",
       "last_commit": {
         "date": "2026-12-04T00:48:50Z",
@@ -79,14 +79,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 63936,
-      "forks": 6224,
-      "open_issues": 1226,
-      "pushed_at": "2026-12-14T19:42:59Z",
+      "stars": 63946,
+      "forks": 6226,
+      "open_issues": 1229,
+      "pushed_at": "2026-12-15T10:44:16Z",
       "last_commit": {
-        "date": "2026-12-14T19:42:58Z",
-        "message": "Merge pull request #30766 from MertCtn/fix/kernel-raise-socket-waits",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/a58a10363d2370be76dbde51b677956c7e48513b"
+        "date": "2026-12-15T10:44:16Z",
+        "message": "Merge pull request #30959 from klosixgaming-arch/test/systemservice-loadexec-path-boundary-sentinel",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/13af36206fbd1aaaf8e3ab1cdb0ff3d1259af2c2"
       },
       "commits_7d": 2758,
       "commits_30d": 15741,
