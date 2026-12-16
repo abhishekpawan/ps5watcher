@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T11:44:40Z",
+  "generated_at": "2026-12-16T16:32:16Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "stars": 13134,
-      "forks": 1722,
-      "open_issues": 1266,
+      "stars": 13133,
+      "forks": 1721,
+      "open_issues": 1262,
       "pushed_at": "2026-12-04T01:23:55Z",
       "last_commit": {
         "date": "2026-12-04T00:48:50Z",
@@ -79,14 +79,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 63958,
+      "stars": 63957,
       "forks": 6222,
-      "open_issues": 1239,
-      "pushed_at": "2026-12-16T11:19:30Z",
+      "open_issues": 1278,
+      "pushed_at": "2026-12-16T14:43:06Z",
       "last_commit": {
-        "date": "2026-12-16T11:19:30Z",
-        "message": "Merge pull request #31038 from karahanjustin/fix/libc-macos-host-unwind-resume",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/3291471f176e66057ad2813e5c2f09bed8a99df6"
+        "date": "2026-12-16T14:43:05Z",
+        "message": "Merge pull request #31017 from sheriffmohammed/feat/libscelibressl-ec-key-set-private-key",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/988147f2221d23eb0df2cb6f2718fda71203e765"
       },
       "commits_7d": 2354,
       "commits_30d": 14929,
