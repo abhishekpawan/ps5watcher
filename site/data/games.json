@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15",
-  "source_note": "Every game comes from the projects' own public compatibility lists, read on 2026-12-15: SharpEmu (sharpemu.app/compatibility), KytyPS5 (kytyps5.github.io/compatibility) and AnyPS5 (anyps5.gg/compatibility). These are reports from testers, not lab results, and each list uses its own labels. We turn them into our six steps: no picture or a crash is Started, a logo, intro or menu is Starts games, reaching gameplay is In-game, marked playable is Playable, and 60 fps with no issues is Smooth. KytyPS5's list has no playable label, so its best step is In-game.",
+  "updated": "2026-12-16",
+  "source_note": "Every game comes from the projects' own public compatibility lists, read on 2026-12-16: SharpEmu (sharpemu.app/compatibility), KytyPS5 (kytyps5.github.io/compatibility) and AnyPS5 (anyps5.gg/compatibility). These are reports from testers, not lab results, and each list uses its own labels. We turn them into our six steps: no picture or a crash is Started, a logo, intro or menu is Starts games, reaching gameplay is In-game, marked playable is Playable, and 60 fps with no issues is Smooth. KytyPS5's list has no playable label, so its best step is In-game.",
   "games": [
     {
       "title": "007 First Light",
@@ -858,6 +858,15 @@
       "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/asterix-obelix-heroes-windows.md"
     },
     {
+      "title": "Asterix & Obelix - Mission Babylon",
+      "project": "anyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Reaches gameplay. Tested on Windows · NVIDIA.",
+      "date": "2026-12-16",
+      "source": "https://anyps5.gg/compatibility/asterix-and-obelix-mission-babylon"
+    },
+    {
       "title": "Astria Ascending",
       "project": "kytyps5",
       "level": 3,
@@ -1614,6 +1623,15 @@
       "source": "https://anyps5.gg/compatibility/bugsnax"
     },
     {
+      "title": "Burnhouse Lane",
+      "project": "kytyps5",
+      "level": 3,
+      "fps": null,
+      "notes": "Windows: in game.",
+      "date": "2026-12-07",
+      "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/burnhouse-lane-windows.md"
+    },
+    {
       "title": "Bye Sweet Carole",
       "project": "sharpemu",
       "level": 4,
@@ -2231,7 +2249,7 @@
       "level": 3,
       "fps": null,
       "notes": "Reaches gameplay. Tested on Windows · NVIDIA.",
-      "date": "2026-10-14",
+      "date": "2026-12-15",
       "source": "https://anyps5.gg/compatibility/dave-the-diver"
     },
     {
@@ -8202,6 +8220,15 @@
       "source": "https://github.com/KytyPS5/kytyps5.github.io/blob/main/src/content/compat/the-adventures-of-elliot-the-millennium-tales-windows.md"
     },
     {
+      "title": "The Adventures of Elliot: The Millennium Tales",
+      "project": "anyps5",
+      "level": 2,
+      "fps": null,
+      "notes": "Reaches a menu or title screen. Tested on Windows · NVIDIA.",
+      "date": "2026-12-16",
+      "source": "https://anyps5.gg/compatibility/the-adventures-of-elliot-the-millennium-tales"
+    },
+    {
       "title": "The Alighieri Circle: Dante's Bloodline",
       "project": "kytyps5",
       "level": 3,
@@ -9440,7 +9467,7 @@
       "level": 2,
       "fps": null,
       "notes": "Shows logos, loading screens or video, no further.",
-      "date": null,
+      "date": "2026-12-16",
       "source": "https://anyps5.gg/compatibility/wwe-2k26"
     },
     {
@@ -10080,6 +10107,11 @@
     "Bugsnax": {
       "steam_appid": 674140,
       "source": "https://store.steampowered.com/app/674140/"
+    },
+    "Burnhouse Lane": {
+      "igdb_image_id": "co5cf2",
+      "igdb_game_id": 192731,
+      "source": "https://www.igdb.com/games/burnhouse-lane"
     },
     "Bye Sweet Carole": {
       "steam_appid": 2428980,
