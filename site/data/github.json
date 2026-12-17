@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T09:48:59Z",
+  "generated_at": "2026-12-17T17:55:23Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
       "stars": 13129,
-      "forks": 1723,
+      "forks": 1724,
       "open_issues": 1264,
       "pushed_at": "2026-12-04T01:23:55Z",
       "last_commit": {
@@ -81,12 +81,12 @@
       "url": "https://github.com/boykopovar/AnyPS5",
       "stars": 63964,
       "forks": 6220,
-      "open_issues": 1313,
-      "pushed_at": "2026-12-17T07:56:46Z",
+      "open_issues": 1328,
+      "pushed_at": "2026-12-17T17:51:09Z",
       "last_commit": {
-        "date": "2026-12-17T07:56:46Z",
-        "message": "Merge pull request #31138 from sheriffmohammed/test/tools-debt-report-empty-paths",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/4ef9c13dde9290603120cf1cae38f28397d701bb"
+        "date": "2026-12-17T17:51:09Z",
+        "message": "Merge pull request #31306 from sheriffmohammed/fix/tools-inspect-self-closed-stdout",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/4ef1c473801080dc688757a93bb988e2659a44b2"
       },
       "commits_7d": 2074,
       "commits_30d": 14181,
@@ -116,9 +116,9 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/sharpemu/sharpemu",
-      "stars": 6762,
+      "stars": 6759,
       "forks": 605,
-      "open_issues": 129,
+      "open_issues": 130,
       "pushed_at": "2026-12-16T19:16:13Z",
       "last_commit": {
         "date": "2026-12-16T19:12:26Z",
