@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T01:46:54Z",
+  "generated_at": "2026-12-17T09:48:59Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "stars": 13130,
-      "forks": 1724,
-      "open_issues": 1263,
+      "stars": 13129,
+      "forks": 1723,
+      "open_issues": 1264,
       "pushed_at": "2026-12-04T01:23:55Z",
       "last_commit": {
         "date": "2026-12-04T00:48:50Z",
@@ -42,7 +42,7 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/RPCSX/rpcsx",
-      "stars": 2046,
+      "stars": 2047,
       "forks": 139,
       "open_issues": 7,
       "pushed_at": "2026-06-29T21:12:31Z",
@@ -79,17 +79,17 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 63962,
-      "forks": 6222,
-      "open_issues": 1293,
-      "pushed_at": "2026-12-16T23:14:04Z",
+      "stars": 63964,
+      "forks": 6220,
+      "open_issues": 1313,
+      "pushed_at": "2026-12-17T07:56:46Z",
       "last_commit": {
-        "date": "2026-12-16T23:14:03Z",
-        "message": "Merge pull request #31077 from karahanjustin/fix/libscefreetypeot-glyphslot-embolden-2411",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/43eda566df35f00ca3bad1ba1c05a0fd2b47f0b1"
+        "date": "2026-12-17T07:56:46Z",
+        "message": "Merge pull request #31138 from sheriffmohammed/test/tools-debt-report-empty-paths",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/4ef9c13dde9290603120cf1cae38f28397d701bb"
       },
-      "commits_7d": 2062,
-      "commits_30d": 14169,
+      "commits_7d": 2074,
+      "commits_30d": 14181,
       "weekly_commits": [
         590,
         1823,
@@ -102,7 +102,7 @@
         6023,
         2451,
         3633,
-        2062
+        2074
       ],
       "avatar_url": "https://avatars.githubusercontent.com/u/184076081?v=4",
       "latest_release": {
@@ -116,8 +116,8 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/sharpemu/sharpemu",
-      "stars": 6763,
-      "forks": 606,
+      "stars": 6762,
+      "forks": 605,
       "open_issues": 129,
       "pushed_at": "2026-12-16T19:16:13Z",
       "last_commit": {
