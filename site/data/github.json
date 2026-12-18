@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T12:44:23Z",
+  "generated_at": "2026-12-18T19:45:25Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "stars": 13134,
+      "stars": 13136,
       "forks": 1726,
       "open_issues": 1271,
       "pushed_at": "2026-12-04T01:23:55Z",
@@ -80,13 +80,13 @@
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
       "stars": 63968,
-      "forks": 6222,
-      "open_issues": 1397,
-      "pushed_at": "2026-12-18T06:14:25Z",
+      "forks": 6217,
+      "open_issues": 1393,
+      "pushed_at": "2026-12-18T19:42:43Z",
       "last_commit": {
-        "date": "2026-12-18T06:14:25Z",
-        "message": "Merge pull request #31280 from upipibi/feat/libressl3-crl-issuing-dist-point",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/20ef3cb2014c38297bba76c116ab9ce5f1b48ae6"
+        "date": "2026-12-18T19:42:43Z",
+        "message": "Merge pull request #31309 from sheriffmohammed/fix/libscelibressl-ssl-verify-result-read",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/437310a67e9a7553af723c9c417925677737e1c9"
       },
       "commits_7d": 1749,
       "commits_30d": 13398,
@@ -117,7 +117,7 @@
       "error": null,
       "url": "https://github.com/sharpemu/sharpemu",
       "stars": 6760,
-      "forks": 605,
+      "forks": 606,
       "open_issues": 129,
       "pushed_at": "2026-12-18T12:02:49Z",
       "last_commit": {
