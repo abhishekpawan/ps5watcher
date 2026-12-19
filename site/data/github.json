@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T19:07:06Z",
+  "generated_at": "2026-12-19T23:52:15Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "stars": 13150,
-      "forks": 1730,
-      "open_issues": 1289,
+      "stars": 13152,
+      "forks": 1729,
+      "open_issues": 1292,
       "pushed_at": "2026-12-04T01:23:55Z",
       "last_commit": {
         "date": "2026-12-04T00:48:50Z",
@@ -79,14 +79,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 63975,
+      "stars": 63973,
       "forks": 6213,
-      "open_issues": 1169,
-      "pushed_at": "2026-12-19T19:04:58Z",
+      "open_issues": 1184,
+      "pushed_at": "2026-12-19T23:26:34Z",
       "last_commit": {
-        "date": "2026-12-19T19:04:58Z",
-        "message": "fix(libkernel): report module unwind names longer than MAX_PATH on Windows (#24819)",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/5a1bfbc4e959d5fee603e5182945ac07f94e4070"
+        "date": "2026-12-19T23:26:34Z",
+        "message": "Merge pull request #31627 from jordips14/test/rosetta-flag-checks",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/a635318ed14f3bf14f53548635c8ddd1e18488c6"
       },
       "commits_7d": 1531,
       "commits_30d": 12772,
@@ -116,8 +116,8 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/sharpemu/sharpemu",
-      "stars": 6764,
-      "forks": 606,
+      "stars": 6765,
+      "forks": 605,
       "open_issues": 129,
       "pushed_at": "2026-12-19T19:03:28Z",
       "last_commit": {
