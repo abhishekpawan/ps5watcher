@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T00:29:51Z",
+  "generated_at": "2026-12-19T09:12:51Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "stars": 13139,
+      "stars": 13145,
       "forks": 1727,
-      "open_issues": 1272,
+      "open_issues": 1281,
       "pushed_at": "2026-12-04T01:23:55Z",
       "last_commit": {
         "date": "2026-12-04T00:48:50Z",
@@ -79,14 +79,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 63966,
-      "forks": 6218,
-      "open_issues": 1270,
-      "pushed_at": "2026-12-19T00:29:14Z",
+      "stars": 63970,
+      "forks": 6216,
+      "open_issues": 1154,
+      "pushed_at": "2026-12-19T09:07:55Z",
       "last_commit": {
-        "date": "2026-12-19T00:29:54Z",
-        "message": "Merge pull request #31312 from upipibi/feat/libc-classic-numpunct-collate",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/d352fd59c3066b1e9befabc0efffd2c861cd28cc"
+        "date": "2026-12-19T09:07:55Z",
+        "message": "Merge pull request #31529 from Dr-Coconut/fix/libscertc-checkvalid-tickadd-fault",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/46331430f00cf6ca2a87e9c6f5f92786c04ba180"
       },
       "commits_7d": 1531,
       "commits_30d": 12772,
