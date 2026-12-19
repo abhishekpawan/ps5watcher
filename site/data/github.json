@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T09:12:51Z",
+  "generated_at": "2026-12-19T14:59:46Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "stars": 13145,
-      "forks": 1727,
-      "open_issues": 1281,
+      "stars": 13147,
+      "forks": 1729,
+      "open_issues": 1287,
       "pushed_at": "2026-12-04T01:23:55Z",
       "last_commit": {
         "date": "2026-12-04T00:48:50Z",
@@ -79,14 +79,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 63970,
-      "forks": 6216,
-      "open_issues": 1154,
-      "pushed_at": "2026-12-19T09:07:55Z",
+      "stars": 63971,
+      "forks": 6214,
+      "open_issues": 1150,
+      "pushed_at": "2026-12-19T14:51:37Z",
       "last_commit": {
-        "date": "2026-12-19T09:07:55Z",
-        "message": "Merge pull request #31529 from Dr-Coconut/fix/libscertc-checkvalid-tickadd-fault",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/46331430f00cf6ca2a87e9c6f5f92786c04ba180"
+        "date": "2026-12-19T14:51:37Z",
+        "message": "Merge pull request #31549 from dereoalex/fix/ctest-signal-outcomes",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/8a4a6a327091def5512a8addc0414c825445ba55"
       },
       "commits_7d": 1531,
       "commits_30d": 12772,
@@ -116,7 +116,7 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/sharpemu/sharpemu",
-      "stars": 6761,
+      "stars": 6764,
       "forks": 606,
       "open_issues": 129,
       "pushed_at": "2026-12-18T12:02:49Z",
