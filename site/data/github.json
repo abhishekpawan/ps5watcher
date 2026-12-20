@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T17:23:12Z",
+  "generated_at": "2026-12-20T21:36:29Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "stars": 13156,
-      "forks": 1731,
-      "open_issues": 1300,
+      "stars": 13158,
+      "forks": 1732,
+      "open_issues": 1302,
       "pushed_at": "2026-12-04T01:23:55Z",
       "last_commit": {
         "date": "2026-12-04T00:48:50Z",
@@ -79,14 +79,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 63981,
-      "forks": 6216,
-      "open_issues": 1194,
-      "pushed_at": "2026-12-20T17:08:26Z",
+      "stars": 63983,
+      "forks": 6215,
+      "open_issues": 1199,
+      "pushed_at": "2026-12-20T21:20:42Z",
       "last_commit": {
-        "date": "2026-12-20T17:08:26Z",
-        "message": "Merge pull request #31772 from sheriffmohammed/fix/tools-isa-profiles-forms-decode-path",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/d557b111b3b0125c3389693627c50090e42728cc"
+        "date": "2026-12-20T21:20:42Z",
+        "message": "Merge pull request #31501 from klosixgaming-arch/perf/agc-multisegment-storage-upload",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/14e99575b0ae9eca2f934779d2ba21ab4b74cda8"
       },
       "commits_7d": 1646,
       "commits_30d": 12255,
@@ -116,7 +116,7 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/sharpemu/sharpemu",
-      "stars": 6764,
+      "stars": 6765,
       "forks": 605,
       "open_issues": 129,
       "pushed_at": "2026-12-20T11:46:41Z",
