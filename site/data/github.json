@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T12:15:33Z",
+  "generated_at": "2026-12-20T17:23:12Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "stars": 13153,
-      "forks": 1729,
-      "open_issues": 1301,
+      "stars": 13156,
+      "forks": 1731,
+      "open_issues": 1300,
       "pushed_at": "2026-12-04T01:23:55Z",
       "last_commit": {
         "date": "2026-12-04T00:48:50Z",
@@ -42,7 +42,7 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/RPCSX/rpcsx",
-      "stars": 2047,
+      "stars": 2048,
       "forks": 140,
       "open_issues": 7,
       "pushed_at": "2026-06-29T21:12:31Z",
@@ -79,14 +79,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 63976,
+      "stars": 63981,
       "forks": 6216,
-      "open_issues": 1209,
-      "pushed_at": "2026-12-20T11:31:08Z",
+      "open_issues": 1194,
+      "pushed_at": "2026-12-20T17:08:26Z",
       "last_commit": {
-        "date": "2026-12-20T11:31:08Z",
-        "message": "Merge pull request #31348 from magnub/test/agc-draw-pipeline-trace-shutdown",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/df9db10c993b1c369984828de7403e710d9efefb"
+        "date": "2026-12-20T17:08:26Z",
+        "message": "Merge pull request #31772 from sheriffmohammed/fix/tools-isa-profiles-forms-decode-path",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/d557b111b3b0125c3389693627c50090e42728cc"
       },
       "commits_7d": 1646,
       "commits_30d": 12255,
