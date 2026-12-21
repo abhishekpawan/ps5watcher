@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T05:39:31Z",
+  "generated_at": "2026-12-21T15:19:14Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "stars": 13157,
+      "stars": 13156,
       "forks": 1730,
-      "open_issues": 1302,
+      "open_issues": 1299,
       "pushed_at": "2026-12-04T01:23:55Z",
       "last_commit": {
         "date": "2026-12-04T00:48:50Z",
@@ -79,14 +79,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 63989,
+      "stars": 63993,
       "forks": 6213,
-      "open_issues": 1213,
-      "pushed_at": "2026-12-21T03:39:40Z",
+      "open_issues": 1171,
+      "pushed_at": "2026-12-21T14:38:54Z",
       "last_commit": {
-        "date": "2026-12-21T03:39:40Z",
-        "message": "Merge pull request #31849 from oneandonlydean/lead/revert-30712",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/9a197fde77ce55830191bfe42155cee58b5cf761"
+        "date": "2026-12-21T07:47:40Z",
+        "message": "Merge pull request #31588 from 17bryen/claude/agc-item-hit-fixups",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/f8eb50667e39522b51ac691f8b6c197f1998167a"
       },
       "commits_7d": 1567,
       "commits_30d": 11580,
@@ -116,9 +116,9 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/sharpemu/sharpemu",
-      "stars": 6767,
+      "stars": 6768,
       "forks": 605,
-      "open_issues": 130,
+      "open_issues": 131,
       "pushed_at": "2026-12-20T11:46:41Z",
       "last_commit": {
         "date": "2026-12-20T11:46:18Z",
