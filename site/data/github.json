@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T00:35:21Z",
+  "generated_at": "2026-12-22T10:12:59Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "stars": 13160,
+      "stars": 13162,
       "forks": 1735,
       "open_issues": 1301,
       "pushed_at": "2026-12-04T01:23:55Z",
@@ -79,14 +79,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 63989,
-      "forks": 6213,
-      "open_issues": 1192,
-      "pushed_at": "2026-12-22T00:32:06Z",
+      "stars": 63997,
+      "forks": 6215,
+      "open_issues": 1172,
+      "pushed_at": "2026-12-22T09:23:52Z",
       "last_commit": {
-        "date": "2026-12-22T00:32:05Z",
-        "message": "Merge pull request #21247 from gurtgg/feat/libressl-pkey-ec-lifecycle",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/5e009ac0273a52822de25867396202543a802775"
+        "date": "2026-12-22T08:57:31Z",
+        "message": "Merge pull request #31957 from boykopovar/fix/agc-vulkan-device-loss",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/c8d17ac48d5f0e7fe7e6e4be458ff4b77926611a"
       },
       "commits_7d": 1474,
       "commits_30d": 10996,
@@ -116,7 +116,7 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/sharpemu/sharpemu",
-      "stars": 6769,
+      "stars": 6770,
       "forks": 605,
       "open_issues": 129,
       "pushed_at": "2026-12-21T18:05:59Z",
