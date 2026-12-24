@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T10:22:24Z",
+  "generated_at": "2026-12-24T18:44:01Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
       "stars": 13165,
-      "forks": 1740,
+      "forks": 1741,
       "open_issues": 1316,
       "pushed_at": "2026-12-04T01:23:55Z",
       "last_commit": {
@@ -79,14 +79,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 64024,
-      "forks": 6217,
-      "open_issues": 1044,
-      "pushed_at": "2026-12-24T09:59:51Z",
+      "stars": 64032,
+      "forks": 6218,
+      "open_issues": 987,
+      "pushed_at": "2026-12-24T18:32:46Z",
       "last_commit": {
-        "date": "2026-12-24T09:59:51Z",
-        "message": "Merge pull request #32108 from zaryabzip/fix/audioout2-host-device",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/69a2b3b787446d7f671052b93d61ca6a33e50971"
+        "date": "2026-12-24T18:32:46Z",
+        "message": "Merge pull request #32389 from olegon85/refactor/name-round9-stub-exports",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/dd29ec3d5809e54e4d646728d50a23f520820bfa"
       },
       "commits_7d": 1995,
       "commits_30d": 10856,
@@ -116,14 +116,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/sharpemu/sharpemu",
-      "stars": 6769,
+      "stars": 6771,
       "forks": 603,
       "open_issues": 129,
-      "pushed_at": "2026-12-24T09:59:32Z",
+      "pushed_at": "2026-12-24T14:57:41Z",
       "last_commit": {
-        "date": "2026-12-24T09:59:03Z",
-        "message": "[GUI] Offer recommended patches when a game first starts",
-        "url": "https://github.com/sharpemu/sharpemu/commit/25b0e69f8fa2262e01fe05b08a4436369fb334be"
+        "date": "2026-12-24T14:55:59Z",
+        "message": "[ShaderCompiler] Implement PS5 S_SEXT_I32_I16",
+        "url": "https://github.com/sharpemu/sharpemu/commit/895300e7717bb264594f69cc95b8e142156b1c04"
       },
       "commits_7d": 19,
       "commits_30d": 127,
