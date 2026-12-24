@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T01:28:52Z",
+  "generated_at": "2026-12-24T10:22:24Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "stars": 13164,
-      "forks": 1738,
+      "stars": 13165,
+      "forks": 1740,
       "open_issues": 1316,
       "pushed_at": "2026-12-04T01:23:55Z",
       "last_commit": {
@@ -42,7 +42,7 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/RPCSX/rpcsx",
-      "stars": 2048,
+      "stars": 2047,
       "forks": 140,
       "open_issues": 7,
       "pushed_at": "2026-06-29T21:12:31Z",
@@ -79,14 +79,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 64015,
-      "forks": 6216,
-      "open_issues": 1127,
-      "pushed_at": "2026-12-24T01:02:04Z",
+      "stars": 64024,
+      "forks": 6217,
+      "open_issues": 1044,
+      "pushed_at": "2026-12-24T09:59:51Z",
       "last_commit": {
-        "date": "2026-12-24T01:02:03Z",
-        "message": "Merge pull request #28487 from 17bryen/perf/agc-mesh-heap-tables",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/4f1f0cd28b247ff0ff1e1d086e467a530bf479ab"
+        "date": "2026-12-24T09:59:51Z",
+        "message": "Merge pull request #32108 from zaryabzip/fix/audioout2-host-device",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/69a2b3b787446d7f671052b93d61ca6a33e50971"
       },
       "commits_7d": 1995,
       "commits_30d": 10856,
@@ -119,11 +119,11 @@
       "stars": 6769,
       "forks": 603,
       "open_issues": 129,
-      "pushed_at": "2026-12-23T21:40:45Z",
+      "pushed_at": "2026-12-24T09:59:32Z",
       "last_commit": {
-        "date": "2026-12-23T21:40:44Z",
-        "message": "[GPU] Reduce stutter from shader first use and texture streaming (#1264)",
-        "url": "https://github.com/sharpemu/sharpemu/commit/69915a91734df0f30b4870c2445f13238116cc63"
+        "date": "2026-12-24T09:59:03Z",
+        "message": "[GUI] Offer recommended patches when a game first starts",
+        "url": "https://github.com/sharpemu/sharpemu/commit/25b0e69f8fa2262e01fe05b08a4436369fb334be"
       },
       "commits_7d": 19,
       "commits_30d": 127,
