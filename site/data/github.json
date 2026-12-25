@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T01:20:23Z",
+  "generated_at": "2026-12-25T10:30:36Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "stars": 13165,
-      "forks": 1741,
+      "stars": 13168,
+      "forks": 1742,
       "open_issues": 1319,
       "pushed_at": "2026-12-04T01:23:55Z",
       "last_commit": {
@@ -79,14 +79,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 64029,
-      "forks": 6217,
-      "open_issues": 1012,
-      "pushed_at": "2026-12-25T00:56:32Z",
+      "stars": 64042,
+      "forks": 6221,
+      "open_issues": 954,
+      "pushed_at": "2026-12-25T10:23:13Z",
       "last_commit": {
-        "date": "2026-12-25T00:56:32Z",
-        "message": "Merge pull request #32516 from paulk161/feat/pad-stick-saturation",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/b9f6700dcf9e23a3e82caa5463a661c21da6aed3"
+        "date": "2026-12-25T10:23:13Z",
+        "message": "Merge pull request #32616 from paulk161/feat/frame-timing-outliers",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/24cb0b86e93ee61a27e85814203cbf4683c13cc9"
       },
       "commits_7d": 2503,
       "commits_30d": 11285,
@@ -119,11 +119,11 @@
       "stars": 6774,
       "forks": 603,
       "open_issues": 129,
-      "pushed_at": "2026-12-24T14:57:41Z",
+      "pushed_at": "2026-12-25T02:03:28Z",
       "last_commit": {
-        "date": "2026-12-24T14:55:59Z",
-        "message": "[ShaderCompiler] Implement PS5 S_SEXT_I32_I16",
-        "url": "https://github.com/sharpemu/sharpemu/commit/895300e7717bb264594f69cc95b8e142156b1c04"
+        "date": "2026-12-25T02:03:15Z",
+        "message": "chore: bump version to 0.0.10-release.2 (#1266)",
+        "url": "https://github.com/sharpemu/sharpemu/commit/4bec27bac0e991831c6804dfab76cb90a07ff832"
       },
       "commits_7d": 20,
       "commits_30d": 126,
@@ -143,10 +143,10 @@
       ],
       "avatar_url": "https://avatars.githubusercontent.com/u/305455046?v=4",
       "latest_release": {
-        "tag": "v0.0.10-obsidian",
-        "name": "SharpEmu v0.0.10-obsidian",
-        "date": "2026-12-20T11:54:07Z",
-        "url": "https://github.com/sharpemu/sharpemu/releases/tag/v0.0.10-obsidian"
+        "tag": "v0.0.10-release.2",
+        "name": "SharpEmu v0.0.10-release.2",
+        "date": "2026-12-25T02:10:28Z",
+        "url": "https://github.com/sharpemu/sharpemu/releases/tag/v0.0.10-release.2"
       }
     }
   }
