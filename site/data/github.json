@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T09:57:57Z",
+  "generated_at": "2026-12-26T17:40:27Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "stars": 13176,
-      "forks": 1748,
-      "open_issues": 1321,
+      "stars": 13173,
+      "forks": 1747,
+      "open_issues": 1322,
       "pushed_at": "2026-12-04T01:23:55Z",
       "last_commit": {
         "date": "2026-12-04T00:48:50Z",
@@ -79,14 +79,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 64056,
-      "forks": 6221,
-      "open_issues": 967,
-      "pushed_at": "2026-12-26T09:57:31Z",
+      "stars": 64059,
+      "forks": 6218,
+      "open_issues": 1105,
+      "pushed_at": "2026-12-26T17:35:58Z",
       "last_commit": {
-        "date": "2026-12-26T09:57:31Z",
-        "message": "Merge pull request #32801 from smecherucarbarou/fix/mapper-controller-diagnostics",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/a650fa67b33c3d8798d1169ed2fd4ae226cb0336"
+        "date": "2026-12-26T17:35:58Z",
+        "message": "Merge pull request #32773 from zaryabzip/fix/bug-report-controller-serials",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/a1ccaabbaf18a24bba096660c3872c154823a54f"
       },
       "commits_7d": 2987,
       "commits_30d": 11516,
@@ -116,14 +116,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/sharpemu/sharpemu",
-      "stars": 6775,
+      "stars": 6776,
       "forks": 604,
       "open_issues": 129,
-      "pushed_at": "2026-12-26T03:32:42Z",
+      "pushed_at": "2026-12-26T16:53:21Z",
       "last_commit": {
-        "date": "2026-12-26T03:32:42Z",
-        "message": "[GPU] Take work off the render thread and clean up the log warnings (#1276)",
-        "url": "https://github.com/sharpemu/sharpemu/commit/51c3fca5f1b09ce66c121fd2387e182682381466"
+        "date": "2026-12-26T16:53:10Z",
+        "message": "[GPU] Resolve sparse motion vectors so games without PSSR can be upscaled",
+        "url": "https://github.com/sharpemu/sharpemu/commit/958cbe9b479a5f04111b9342fc12939086b2c277"
       },
       "commits_7d": 26,
       "commits_30d": 125,
