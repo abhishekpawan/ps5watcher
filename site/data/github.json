@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-26T17:40:27Z",
+  "generated_at": "2026-12-26T21:49:26Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "stars": 13173,
+      "stars": 13177,
       "forks": 1747,
       "open_issues": 1322,
       "pushed_at": "2026-12-04T01:23:55Z",
@@ -79,14 +79,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 64059,
+      "stars": 64060,
       "forks": 6218,
-      "open_issues": 1105,
-      "pushed_at": "2026-12-26T17:35:58Z",
+      "open_issues": 1142,
+      "pushed_at": "2026-12-26T21:48:40Z",
       "last_commit": {
-        "date": "2026-12-26T17:35:58Z",
-        "message": "Merge pull request #32773 from zaryabzip/fix/bug-report-controller-serials",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/a1ccaabbaf18a24bba096660c3872c154823a54f"
+        "date": "2026-12-26T21:48:40Z",
+        "message": "Merge pull request #32638 from Nawid3333/fix/avplayer-extended-frame-width",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/5028aa9ff52b336cfba97e163687c7bd0daab681"
       },
       "commits_7d": 2987,
       "commits_30d": 11516,
@@ -116,14 +116,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/sharpemu/sharpemu",
-      "stars": 6776,
+      "stars": 6780,
       "forks": 604,
       "open_issues": 129,
-      "pushed_at": "2026-12-26T16:53:21Z",
+      "pushed_at": "2026-12-26T19:08:34Z",
       "last_commit": {
-        "date": "2026-12-26T16:53:10Z",
-        "message": "[GPU] Resolve sparse motion vectors so games without PSSR can be upscaled",
-        "url": "https://github.com/sharpemu/sharpemu/commit/958cbe9b479a5f04111b9342fc12939086b2c277"
+        "date": "2026-12-26T19:08:34Z",
+        "message": "[HLE] Release the cold pages of the guest memory alias again (#1277)",
+        "url": "https://github.com/sharpemu/sharpemu/commit/242d0a07a2822187089166f1c844ea8238ff9d3a"
       },
       "commits_7d": 26,
       "commits_30d": 125,
