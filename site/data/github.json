@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T01:10:51Z",
+  "generated_at": "2026-12-26T09:57:57Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "stars": 13171,
-      "forks": 1746,
+      "stars": 13176,
+      "forks": 1748,
       "open_issues": 1321,
       "pushed_at": "2026-12-04T01:23:55Z",
       "last_commit": {
@@ -43,7 +43,7 @@
       "error": null,
       "url": "https://github.com/RPCSX/rpcsx",
       "stars": 2047,
-      "forks": 140,
+      "forks": 142,
       "open_issues": 7,
       "pushed_at": "2026-06-29T21:12:31Z",
       "last_commit": {
@@ -79,30 +79,30 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 64049,
+      "stars": 64056,
       "forks": 6221,
-      "open_issues": 937,
-      "pushed_at": "2026-12-26T01:04:09Z",
+      "open_issues": 967,
+      "pushed_at": "2026-12-26T09:57:31Z",
       "last_commit": {
-        "date": "2026-12-26T01:04:08Z",
-        "message": "Merge pull request #32574 from magnub/test/net-epoll-fairness-arrival",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/fd67a5410eaeea963f4e97e51947f93242528f26"
+        "date": "2026-12-26T09:57:31Z",
+        "message": "Merge pull request #32801 from smecherucarbarou/fix/mapper-controller-diagnostics",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/a650fa67b33c3d8798d1169ed2fd4ae226cb0336"
       },
-      "commits_7d": 2905,
-      "commits_30d": 11425,
+      "commits_7d": 2987,
+      "commits_30d": 11516,
       "weekly_commits": [
         2766,
         6297,
         7719,
         10208,
-        7363,
-        6265,
-        7480,
-        5645,
+        7365,
+        6267,
+        7484,
+        5650,
         2254,
-        4258,
-        2008,
-        2905
+        4262,
+        2013,
+        2987
       ],
       "avatar_url": "https://avatars.githubusercontent.com/u/184076081?v=4",
       "latest_release": {
@@ -117,13 +117,13 @@
       "error": null,
       "url": "https://github.com/sharpemu/sharpemu",
       "stars": 6775,
-      "forks": 603,
+      "forks": 604,
       "open_issues": 129,
-      "pushed_at": "2026-12-26T00:04:41Z",
+      "pushed_at": "2026-12-26T03:32:42Z",
       "last_commit": {
-        "date": "2026-12-26T00:04:41Z",
-        "message": "[GPU] Let workers record longer parts of a frame without stopping. (#1275)",
-        "url": "https://github.com/sharpemu/sharpemu/commit/3bc646d2369a67f7b39c5e91de08d78e57ce9772"
+        "date": "2026-12-26T03:32:42Z",
+        "message": "[GPU] Take work off the render thread and clean up the log warnings (#1276)",
+        "url": "https://github.com/sharpemu/sharpemu/commit/51c3fca5f1b09ce66c121fd2387e182682381466"
       },
       "commits_7d": 26,
       "commits_30d": 125,
