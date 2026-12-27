@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T13:15:36Z",
+  "generated_at": "2026-12-27T19:46:25Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "stars": 13183,
+      "stars": 13181,
       "forks": 1749,
       "open_issues": 1321,
       "pushed_at": "2026-12-04T01:23:55Z",
@@ -44,7 +44,7 @@
       "url": "https://github.com/RPCSX/rpcsx",
       "stars": 2047,
       "forks": 142,
-      "open_issues": 7,
+      "open_issues": 8,
       "pushed_at": "2026-06-29T21:12:31Z",
       "last_commit": {
         "date": "2026-06-29T21:12:30Z",
@@ -79,14 +79,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 64070,
-      "forks": 6216,
-      "open_issues": 1100,
-      "pushed_at": "2026-12-27T13:07:15Z",
+      "stars": 64076,
+      "forks": 6217,
+      "open_issues": 1098,
+      "pushed_at": "2026-12-27T19:45:56Z",
       "last_commit": {
-        "date": "2026-12-27T13:07:15Z",
-        "message": "Merge pull request #33015 from xXPBSXx/fix/libkernel-inet-text-pointer-faults",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/192941634f41bddf7708d3497bfc19f2e00804a0"
+        "date": "2026-12-27T19:45:55Z",
+        "message": "fix(tools): account for upstream-added lines in rebase verify (#26847)",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/d16cf11303072e2e59b4cf798950903904ad1c66"
       },
       "commits_7d": 3250,
       "commits_30d": 11989,
@@ -117,7 +117,7 @@
       "error": null,
       "url": "https://github.com/sharpemu/sharpemu",
       "stars": 6782,
-      "forks": 605,
+      "forks": 604,
       "open_issues": 129,
       "pushed_at": "2026-12-27T11:39:36Z",
       "last_commit": {
