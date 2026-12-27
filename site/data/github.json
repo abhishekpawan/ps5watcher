@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T05:44:38Z",
+  "generated_at": "2026-12-27T13:15:36Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "stars": 13181,
-      "forks": 1748,
+      "stars": 13183,
+      "forks": 1749,
       "open_issues": 1321,
       "pushed_at": "2026-12-04T01:23:55Z",
       "last_commit": {
@@ -79,14 +79,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 64067,
-      "forks": 6217,
-      "open_issues": 1153,
-      "pushed_at": "2026-12-27T05:40:12Z",
+      "stars": 64070,
+      "forks": 6216,
+      "open_issues": 1100,
+      "pushed_at": "2026-12-27T13:07:15Z",
       "last_commit": {
-        "date": "2026-12-27T05:40:11Z",
-        "message": "Merge pull request #32807 from oneandonlydean/build/ffmpeg-package-sha256",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/c112998cb484f97584aea97d4b0849ded1d21db6"
+        "date": "2026-12-27T13:07:15Z",
+        "message": "Merge pull request #33015 from xXPBSXx/fix/libkernel-inet-text-pointer-faults",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/192941634f41bddf7708d3497bfc19f2e00804a0"
       },
       "commits_7d": 3250,
       "commits_30d": 11989,
@@ -116,14 +116,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/sharpemu/sharpemu",
-      "stars": 6780,
-      "forks": 604,
+      "stars": 6782,
+      "forks": 605,
       "open_issues": 129,
-      "pushed_at": "2026-12-26T19:08:34Z",
+      "pushed_at": "2026-12-27T11:39:36Z",
       "last_commit": {
-        "date": "2026-12-26T19:08:34Z",
-        "message": "[HLE] Release the cold pages of the guest memory alias again (#1277)",
-        "url": "https://github.com/sharpemu/sharpemu/commit/242d0a07a2822187089166f1c844ea8238ff9d3a"
+        "date": "2026-12-27T11:39:36Z",
+        "message": "Direct vertex input (#1278)",
+        "url": "https://github.com/sharpemu/sharpemu/commit/0d1edf0fc0492b641e635425578e172fcde6fb34"
       },
       "commits_7d": 32,
       "commits_30d": 130,
