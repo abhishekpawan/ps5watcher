@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T11:29:00Z",
+  "generated_at": "2026-12-28T22:27:47Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
       "stars": 13181,
-      "forks": 1751,
+      "forks": 1755,
       "open_issues": 1321,
       "pushed_at": "2026-12-04T01:23:55Z",
       "last_commit": {
@@ -79,14 +79,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 64078,
+      "stars": 64088,
       "forks": 6217,
-      "open_issues": 1176,
-      "pushed_at": "2026-12-28T11:28:39Z",
+      "open_issues": 1112,
+      "pushed_at": "2026-12-28T22:23:43Z",
       "last_commit": {
-        "date": "2026-12-28T11:28:38Z",
-        "message": "Merge pull request #33606 from AlfaRojo/fix/libc-libcxx-istream-number-collection",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/5eca98fb696a178c6a272a10fe9e52be1741d6ed"
+        "date": "2026-12-28T22:23:42Z",
+        "message": "Merge pull request #33479 from ciurlaro/fix/oracle-buffer-range",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/b107efc60d431f44e8b8fc2d0faa899fa83b02bf"
       },
       "commits_7d": 3958,
       "commits_30d": 12911,
@@ -117,8 +117,8 @@
       "error": null,
       "url": "https://github.com/sharpemu/sharpemu",
       "stars": 6787,
-      "forks": 605,
-      "open_issues": 130,
+      "forks": 604,
+      "open_issues": 118,
       "pushed_at": "2026-12-27T11:39:36Z",
       "last_commit": {
         "date": "2026-12-27T11:39:36Z",
