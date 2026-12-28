@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-28T01:05:08Z",
+  "generated_at": "2026-12-28T11:29:00Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "stars": 13182,
+      "stars": 13181,
       "forks": 1751,
       "open_issues": 1321,
       "pushed_at": "2026-12-04T01:23:55Z",
@@ -81,12 +81,12 @@
       "url": "https://github.com/boykopovar/AnyPS5",
       "stars": 64078,
       "forks": 6217,
-      "open_issues": 1184,
-      "pushed_at": "2026-12-28T01:03:06Z",
+      "open_issues": 1176,
+      "pushed_at": "2026-12-28T11:28:39Z",
       "last_commit": {
-        "date": "2026-12-28T01:03:05Z",
-        "message": "Merge pull request #33710 from nubsrofl/cursor/fix-libscepngparser-readgueststring-prealloc",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/9e128290b7849df832d4d64f99652fdd48a36f75"
+        "date": "2026-12-28T11:28:38Z",
+        "message": "Merge pull request #33606 from AlfaRojo/fix/libc-libcxx-istream-number-collection",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/5eca98fb696a178c6a272a10fe9e52be1741d6ed"
       },
       "commits_7d": 3958,
       "commits_30d": 12911,
@@ -116,7 +116,7 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/sharpemu/sharpemu",
-      "stars": 6784,
+      "stars": 6787,
       "forks": 605,
       "open_issues": 130,
       "pushed_at": "2026-12-27T11:39:36Z",
