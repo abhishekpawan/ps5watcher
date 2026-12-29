@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-29T07:06:19Z",
+  "generated_at": "2026-12-29T17:15:47Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "stars": 13185,
-      "forks": 1757,
-      "open_issues": 1321,
+      "stars": 13188,
+      "forks": 1759,
+      "open_issues": 1318,
       "pushed_at": "2026-12-04T01:23:55Z",
       "last_commit": {
         "date": "2026-12-04T00:48:50Z",
@@ -79,14 +79,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 64098,
-      "forks": 6217,
-      "open_issues": 1045,
-      "pushed_at": "2026-12-29T06:59:48Z",
+      "stars": 64113,
+      "forks": 6219,
+      "open_issues": 1086,
+      "pushed_at": "2026-12-29T17:15:21Z",
       "last_commit": {
-        "date": "2026-12-29T06:59:48Z",
-        "message": "Merge pull request #33466 from beardsciences/feat/nkwebkit-transforms-filters",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/85cec7c5b20fe6fabdad06c929184003b0067f30"
+        "date": "2026-12-29T17:15:21Z",
+        "message": "fix(agc): keep the reason of refused bindless textures past the detail limit (#33690)",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/a4ecce4f0f828c7a0d2f3274753c885add57cebf"
       },
       "commits_7d": 5249,
       "commits_30d": 14124,
@@ -116,14 +116,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/sharpemu/sharpemu",
-      "stars": 6788,
+      "stars": 6790,
       "forks": 606,
       "open_issues": 119,
-      "pushed_at": "2026-12-29T03:32:29Z",
+      "pushed_at": "2026-12-29T16:09:29Z",
       "last_commit": {
-        "date": "2026-12-29T03:32:09Z",
-        "message": "[readme] update AB screenshot",
-        "url": "https://github.com/sharpemu/sharpemu/commit/620047a752e8e25dc75a413e25d29ec3a9eca98f"
+        "date": "2026-12-29T14:00:53Z",
+        "message": "[GPU] Speed up Ghost of Yōtei and fix rendering bugs and freezes (#1283)",
+        "url": "https://github.com/sharpemu/sharpemu/commit/5165bbdd53d9f5882ba1fb33c28acfb3ae2265c3"
       },
       "commits_7d": 27,
       "commits_30d": 112,
