@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-30T06:25:15Z",
+  "generated_at": "2026-12-30T20:39:37Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "stars": 13192,
-      "forks": 1763,
-      "open_issues": 1317,
+      "stars": 13200,
+      "forks": 1767,
+      "open_issues": 1318,
       "pushed_at": "2026-12-04T01:23:55Z",
       "last_commit": {
         "date": "2026-12-04T00:48:50Z",
@@ -79,14 +79,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 64122,
-      "forks": 6217,
-      "open_issues": 1086,
-      "pushed_at": "2026-12-30T06:16:59Z",
+      "stars": 64127,
+      "forks": 6215,
+      "open_issues": 1093,
+      "pushed_at": "2026-12-30T20:18:59Z",
       "last_commit": {
-        "date": "2026-12-30T06:16:58Z",
-        "message": "Merge pull request #34336 from discordbarca/fix/libressl3-x509-free-cert-guest-copy",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/ee5323c771a20b041a8a43c1041839e6eae71048"
+        "date": "2026-12-30T20:18:59Z",
+        "message": "Merge pull request #34462 from Aves-Knoot/fix/font-bidi-visual-order",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/d65f2bd398423d2a903bf24447ba9883099ccae4"
       },
       "commits_7d": 5636,
       "commits_30d": 14848,
@@ -117,13 +117,13 @@
       "error": null,
       "url": "https://github.com/sharpemu/sharpemu",
       "stars": 6793,
-      "forks": 606,
+      "forks": 605,
       "open_issues": 117,
-      "pushed_at": "2026-12-29T19:25:34Z",
+      "pushed_at": "2026-12-30T18:12:54Z",
       "last_commit": {
-        "date": "2026-12-29T19:25:33Z",
-        "message": "[GPU] Speed up Ghost of Yōtei with less waiting and image reloading (#1285)",
-        "url": "https://github.com/sharpemu/sharpemu/commit/a4d3125bed65257fc8492ebecb92fb7c1a456e40"
+        "date": "2026-12-30T13:21:04Z",
+        "message": "[GPU] Fix and speed up EA SPORTS UFC 6, with less GPU waiting and faster compute shaders (#1286)",
+        "url": "https://github.com/sharpemu/sharpemu/commit/f4b3db8e6fb0a11c1f3d496bcbad963683586656"
       },
       "commits_7d": 29,
       "commits_30d": 116,
