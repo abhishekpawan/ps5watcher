@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T20:39:37Z",
+  "generated_at": "2026-12-30T23:38:06Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "stars": 13200,
-      "forks": 1767,
+      "stars": 13199,
+      "forks": 1768,
       "open_issues": 1318,
       "pushed_at": "2026-12-04T01:23:55Z",
       "last_commit": {
@@ -42,7 +42,7 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/RPCSX/rpcsx",
-      "stars": 2047,
+      "stars": 2048,
       "forks": 143,
       "open_issues": 8,
       "pushed_at": "2026-06-29T21:12:31Z",
@@ -79,14 +79,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 64127,
+      "stars": 64128,
       "forks": 6215,
-      "open_issues": 1093,
-      "pushed_at": "2026-12-30T20:18:59Z",
+      "open_issues": 1073,
+      "pushed_at": "2026-12-30T23:32:01Z",
       "last_commit": {
-        "date": "2026-12-30T20:18:59Z",
-        "message": "Merge pull request #34462 from Aves-Knoot/fix/font-bidi-visual-order",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/d65f2bd398423d2a903bf24447ba9883099ccae4"
+        "date": "2026-12-30T23:32:01Z",
+        "message": "Merge pull request #33906 from beardsciences/feat/nkwebkit-elements-d",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/50aede98104f28f5efe417b86ce18deba3dee0e8"
       },
       "commits_7d": 5636,
       "commits_30d": 14848,
@@ -118,12 +118,12 @@
       "url": "https://github.com/sharpemu/sharpemu",
       "stars": 6793,
       "forks": 605,
-      "open_issues": 117,
-      "pushed_at": "2026-12-30T18:12:54Z",
+      "open_issues": 116,
+      "pushed_at": "2026-12-30T23:33:20Z",
       "last_commit": {
-        "date": "2026-12-30T13:21:04Z",
-        "message": "[GPU] Fix and speed up EA SPORTS UFC 6, with less GPU waiting and faster compute shaders (#1286)",
-        "url": "https://github.com/sharpemu/sharpemu/commit/f4b3db8e6fb0a11c1f3d496bcbad963683586656"
+        "date": "2026-12-30T23:33:20Z",
+        "message": "[GPU] Fix rendering and crashes in Until Then (#1287)",
+        "url": "https://github.com/sharpemu/sharpemu/commit/b0549e8b07f91014a650b43feb89451737b1fa22"
       },
       "commits_7d": 29,
       "commits_30d": 116,
