@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-31T06:20:49Z",
+  "generated_at": "2026-12-31T17:12:05Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "stars": 13200,
-      "forks": 1770,
-      "open_issues": 1318,
+      "stars": 13203,
+      "forks": 1773,
+      "open_issues": 1319,
       "pushed_at": "2026-12-04T01:23:55Z",
       "last_commit": {
         "date": "2026-12-04T00:48:50Z",
@@ -43,7 +43,7 @@
       "error": null,
       "url": "https://github.com/RPCSX/rpcsx",
       "stars": 2048,
-      "forks": 143,
+      "forks": 142,
       "open_issues": 8,
       "pushed_at": "2026-06-29T21:12:31Z",
       "last_commit": {
@@ -79,14 +79,14 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 64132,
+      "stars": 64139,
       "forks": 6215,
-      "open_issues": 1067,
-      "pushed_at": "2026-12-31T06:20:21Z",
+      "open_issues": 1053,
+      "pushed_at": "2026-12-31T17:11:51Z",
       "last_commit": {
-        "date": "2026-12-31T06:20:21Z",
-        "message": "Merge pull request #34671 from Remi-Bon/perf/agc-split-building-part-first",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/653695947e63f5147f975111cefcf3456e93abd6"
+        "date": "2026-12-31T17:11:51Z",
+        "message": "Merge pull request #33379 from SeyfullahGundogdu/fix/agc-keep-narrow-pin",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/d4d99fdb225b6dceb06bf77ed03d89d6d97f1220"
       },
       "commits_7d": 5764,
       "commits_30d": 15682,
@@ -118,12 +118,12 @@
       "url": "https://github.com/sharpemu/sharpemu",
       "stars": 6793,
       "forks": 605,
-      "open_issues": 115,
-      "pushed_at": "2026-12-31T00:13:50Z",
+      "open_issues": 116,
+      "pushed_at": "2026-12-31T16:25:53Z",
       "last_commit": {
-        "date": "2026-12-31T00:06:11Z",
-        "message": "[Vulkan] Use six render workers on 16 or more logical CPUs",
-        "url": "https://github.com/sharpemu/sharpemu/commit/82e41eff5420d83162be70a8695622ff11607003"
+        "date": "2026-12-31T16:25:53Z",
+        "message": "[GPU] Leave pages the guest rewrites every frame and no shader reads out of the device-address sweeps (#1293)",
+        "url": "https://github.com/sharpemu/sharpemu/commit/5bf7f996c88138312599382b908aa919c24b572c"
       },
       "commits_7d": 31,
       "commits_30d": 120,
