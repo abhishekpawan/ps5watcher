@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T06:54:00Z",
+  "generated_at": "2027-01-01T17:24:26Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "stars": 13204,
-      "forks": 1775,
+      "stars": 13207,
+      "forks": 1777,
       "open_issues": 1321,
       "pushed_at": "2026-12-04T01:23:55Z",
       "last_commit": {
@@ -79,17 +79,17 @@
       "ok": true,
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
-      "stars": 64139,
+      "stars": 64137,
       "forks": 6214,
-      "open_issues": 1038,
-      "pushed_at": "2027-01-01T04:58:36Z",
+      "open_issues": 1024,
+      "pushed_at": "2027-01-01T16:39:05Z",
       "last_commit": {
-        "date": "2027-01-01T04:58:36Z",
-        "message": "Merge pull request #35034 from ciurlaro/fix/nkwebkit-load-state-race",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/b1c5a4391a876ec957cc45e8d0527cb091961405"
+        "date": "2027-01-01T16:39:05Z",
+        "message": "Merge pull request #35087 from Nawid3333/fix/depth-clear-test-lock",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/04bf91aeb9c265c6f00f3cd2e366c6049fe7714a"
       },
-      "commits_7d": 5773,
-      "commits_30d": 16074,
+      "commits_7d": 5934,
+      "commits_30d": 16235,
       "weekly_commits": [
         6345,
         6885,
@@ -102,7 +102,7 @@
         4628,
         2503,
         3170,
-        5773
+        5934
       ],
       "avatar_url": "https://avatars.githubusercontent.com/u/184076081?v=4",
       "latest_release": {
@@ -118,12 +118,12 @@
       "url": "https://github.com/sharpemu/sharpemu",
       "stars": 6794,
       "forks": 605,
-      "open_issues": 115,
-      "pushed_at": "2026-12-31T20:40:40Z",
+      "open_issues": 116,
+      "pushed_at": "2027-01-01T13:39:06Z",
       "last_commit": {
-        "date": "2026-12-31T20:40:39Z",
-        "message": "[Ime] Open the on-screen keyboard for games that use the libSceIme panel (#1295)",
-        "url": "https://github.com/sharpemu/sharpemu/commit/72e23fe16829b67947eeac0471a7c2d5e3007869"
+        "date": "2027-01-01T13:39:06Z",
+        "message": "[GPU] Raise the interrupt a flip packet asks for (#1297)",
+        "url": "https://github.com/sharpemu/sharpemu/commit/8baa7b0da5cfb8b7b1f8a8b583b6bc00dae15e9f"
       },
       "commits_7d": 39,
       "commits_30d": 128,
