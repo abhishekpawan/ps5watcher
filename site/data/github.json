@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-02T06:12:39Z",
+  "generated_at": "2027-01-02T13:45:06Z",
   "repos": {
     "KytyPS5/KytyPS5": {
       "ok": true,
       "error": null,
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "stars": 13208,
-      "forks": 1778,
+      "stars": 13210,
+      "forks": 1779,
       "open_issues": 1321,
       "pushed_at": "2026-12-04T01:23:55Z",
       "last_commit": {
@@ -80,13 +80,13 @@
       "error": null,
       "url": "https://github.com/boykopovar/AnyPS5",
       "stars": 64136,
-      "forks": 6212,
-      "open_issues": 993,
-      "pushed_at": "2027-01-02T05:21:29Z",
+      "forks": 6216,
+      "open_issues": 996,
+      "pushed_at": "2027-01-02T12:59:15Z",
       "last_commit": {
-        "date": "2027-01-02T05:21:29Z",
-        "message": "Merge pull request #35262 from Aves-Knoot/fix/ime-crlf-editing",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/49eae278efc3cd909fbfc30cc322b4ff639ab790"
+        "date": "2027-01-02T12:59:15Z",
+        "message": "fix(tools): name invalid patch catalog fields (#33428)",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/4e4f7ecbfc109e2a7957d523e101173924cde8f2"
       },
       "commits_7d": 5835,
       "commits_30d": 16135,
@@ -117,13 +117,13 @@
       "error": null,
       "url": "https://github.com/sharpemu/sharpemu",
       "stars": 6794,
-      "forks": 606,
+      "forks": 604,
       "open_issues": 117,
-      "pushed_at": "2027-01-02T03:44:59Z",
+      "pushed_at": "2027-01-02T12:53:42Z",
       "last_commit": {
-        "date": "2027-01-01T13:39:06Z",
-        "message": "[GPU] Raise the interrupt a flip packet asks for (#1297)",
-        "url": "https://github.com/sharpemu/sharpemu/commit/8baa7b0da5cfb8b7b1f8a8b583b6bc00dae15e9f"
+        "date": "2027-01-02T12:53:41Z",
+        "message": "[GPU] Speed up Ghost of Yōtei and fix black patches in fog and shader freezes (#1296)",
+        "url": "https://github.com/sharpemu/sharpemu/commit/f18d70420e65b79bc02f1859d2085463f2b726ea"
       },
       "commits_7d": 30,
       "commits_30d": 120,
